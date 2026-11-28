@@ -17757,6 +17757,8 @@
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "friwo-categorie": {
+"errore_dal": "2026-11-28T21:31:17+00:00",
+"errori": 1,
 "lv0": {
 "https://www.friwo-shop.de/Ladegeraete/IT-Audio-Ladegeraete": {
 "assente": 0,
@@ -17883,9 +17885,12 @@
 "t": "USB Leitungen"
 }
 },
+"msg": "URLError: <urlopen error timed out>",
 "visto": "2026-11-16T15:37:43+00:00"
 },
 "friwo-prodotti": {
+"errore_dal": "2026-11-28T21:31:17+00:00",
+"errori": 1,
 "lv0": {
 "https://www.friwo-shop.de/DT12-M/1960077": {
 "assente": 0,
@@ -18816,6 +18821,7 @@
 "t": "UP6 · 1891508"
 }
 },
+"msg": "URLError: <urlopen error timed out>",
 "visto": "2026-11-16T15:37:43+00:00"
 },
 "fsp-prodotti": {
@@ -30271,8 +30277,6 @@
 "visto": "2026-11-16T15:37:43+00:00"
 },
 "https://www.lutronic.biz/en/news": {
-"errore_dal": "2026-11-28T21:01:24+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
 "visti": [
 "https://www.lutronic.biz/en/news/100-percent-quality-assurance-lutronic-offers-high-performance-measuring-cells",
@@ -31316,8 +31320,6 @@
 "t": "XSTO 1 RCA plug acc. to JEITA RC-5231, straight version, with bend protection and solder terminals"
 }
 },
-"errore_dal": "2026-11-28T21:01:24+00:00",
-"errori": 1,
 "finale": "https://www.lumberg.com/en/products/range/datacom",
 "lv0": {
 "https://www.lumberg.com/en/products/product/1501+02": {
@@ -31838,8 +31840,6 @@
 "visto": "2026-11-17T08:52:01+00:00"
 },
 "lumberg-news": {
-"errore_dal": "2026-11-28T21:01:24+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
 "visti": [
 "https://www.lumberg.com/en/news/a-first-in-shanghai-lumberg-rast-1-5-wins-its-first-international-award",
@@ -36310,6 +36310,8 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "neosid-prodotti": {
+"errore_dal": "2026-11-28T21:31:17+00:00",
+"errori": 1,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -45712,6 +45714,7 @@
 "t": "SM-E-8-8 · 30-12000-H"
 }
 },
+"msg": "URLError: <urlopen error timed out>",
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "stiebel-eltron-news": {
