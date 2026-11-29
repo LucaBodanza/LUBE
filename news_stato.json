@@ -17817,8 +17817,6 @@
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "friwo-categorie": {
-"errore_dal": "2026-11-29T11:31:19+00:00",
-"errori": 1,
 "lv0": {
 "https://www.friwo-shop.de/Ladegeraete/IT-Audio-Ladegeraete": {
 "assente": 0,
@@ -17949,8 +17947,6 @@
 "visto": "2026-11-16T15:37:43+00:00"
 },
 "friwo-prodotti": {
-"errore_dal": "2026-11-29T11:31:19+00:00",
-"errori": 1,
 "lv0": {
 "https://www.friwo-shop.de/DT12-M/1960077": {
 "assente": 0,
@@ -30365,8 +30361,6 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "https://www.micronel.com/feed/": {
-"errore_dal": "2026-11-29T11:31:19+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error timed out>",
 "visti": [
 "https://www.micronel.com/blowers-are-oxygen-fire-tested/",
@@ -31965,7 +31959,6 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-news": {
-"g_lv0": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/company/news/news-entry/battery-contacts": {
 "assente": 0,
@@ -32036,7 +32029,6 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-prodotti": {
-"g_lv0": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/products/battery-contacts": {
 "assente": 0,
@@ -36391,8 +36383,6 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "neosid-prodotti": {
-"errore_dal": "2026-11-29T11:31:19+00:00",
-"errori": 1,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
