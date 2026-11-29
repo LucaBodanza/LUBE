@@ -42,9 +42,9 @@ export async function scriviMolti(coll, docs) {
 export async function esporta() {
   const dati = {};
   for (const c of COLLEZIONI) dati[c] = await tutti(c);
-  return { app: 'ELSAP DSGN', versione: VERSIONE, esportato: new Date().toISOString(), dati };
+  return { app: 'ELSAP NEXUS', versione: VERSIONE, esportato: new Date().toISOString(), dati };
 }
 export async function importa(backup) {
-  if (!backup || backup.app !== 'ELSAP DSGN' || typeof backup.dati !== 'object') throw new Error('Backup non valido');
+  if (!backup || !['ELSAP DSGN', 'ELSAP NEXUS'].includes(backup.app) || typeof backup.dati !== 'object') throw new Error('Backup non valido');
   for (const c of COLLEZIONI) for (const doc of backup.dati[c] || []) await scrivi(c, doc);
 }

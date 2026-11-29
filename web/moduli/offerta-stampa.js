@@ -29,7 +29,7 @@ export function htmlOfferta(o, cliente, opz = {}) {
     .note { margin-top: 16px; white-space: pre-wrap; } .piede { margin-top: 18px; color: #555; font-size: 10px; }
     tr { page-break-inside: avoid; }
   </style></head><body>
-    <div class="testa"><div class="marchio">ELSAP <span>DSGN</span></div><div class="num"><b>${esc(opz.titolo || `Offerta`)} ${esc(o.id)}</b>del ${dataIt(o.creata)}${opz.riferimento ? `<br>${esc(opz.riferimento)}` : ``}</div></div>
+    <div class="testa"><div class="marchio">ELSAP <span>NEXUS</span></div><div class="num"><b>${esc(opz.titolo || `Offerta`)} ${esc(o.id)}</b>del ${dataIt(o.creata)}${opz.riferimento ? `<br>${esc(opz.riferimento)}` : ``}</div></div>
     <div class="blocchi">
       <div><h4>Cliente</h4><b>${esc(cliente?.ragione_sociale || `—`)}</b>${cliente?.piva ? `<br>P.IVA ${esc(cliente.piva)}` : ``}${cliente?.sede_legale ? `<br>${esc(cliente.sede_legale)}` : ``}</div>
       <div><h4>Condizioni</h4>Pagamento: ${esc(cond.pagamento || `—`)}<br>Resa: ${esc(cond.resa || `—`)}${o.valida_fino ? `<br>Valida fino al ${dataIt(o.valida_fino)}` : ``}${opz.consegna ? `<br>Consegna richiesta: ${dataIt(opz.consegna)}` : ``}</div>

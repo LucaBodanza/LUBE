@@ -18,7 +18,7 @@ const num = (v, d = 1) => v == null ? '—' : Number(v).toLocaleString('it-IT', 
 const WEB = !!window.ELSAP_WEB;
 async function apiWeb(u, body) {
   if (u === '/api/cataloghi') return (await fetch('dati/cataloghi.json')).json();
-  if (u === '/api/stato') return { app: 'ELSAP DSGN', web: true, pacchetto: true, versione: window.ELSAP_WEB.versione, dati: window.ELSAP_WEB.dati, db: true };
+  if (u === '/api/stato') return { app: 'ELSAP NEXUS', web: true, pacchetto: true, versione: window.ELSAP_WEB.versione, dati: window.ELSAP_WEB.dati, db: true };
   throw new Error('Disponibile solo nell\'app da scrivania');
 }
 const api = async (u, body) => {
@@ -100,7 +100,7 @@ function briciole() {
 
 // ================================================================ intro
 function intro() {
-  const t = 'ELSAP DSGN';
+  const t = 'ELSAP NEXUS';
   $('#introTit').innerHTML = [...t].map((ch, i) => `<span class="${i > 5 ? 'a' : ''}" style="animation-delay:${0.9 + i * 0.07}s">${ch === ' ' ? '&nbsp;' : ch}</span>`).join('');
   const entra = () => { if (S.vista === 'intro') vai('dashboard', { push: false }); };
   $('#salta').onclick = entra;

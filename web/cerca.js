@@ -1,14 +1,10 @@
-// ELSAP DSGN — Cerca codice (filtri su tutte le caratteristiche) e Interrogatore (dalle parole al prodotto)
+// ELSAP NEXUS — Cerca codice (filtri su tutte le caratteristiche) e Interrogatore (dalle parole al prodotto)
 // Tutto gira sul dispositivo: il database dei prodotti (prodotti.json) arriva con i dati dei cataloghi.
+
+import { codiciHtml, norm, senzaAccenti, numero, prepara, contesto, interpreta, risolvi, vincoloRisposta, nCat, numeroCat } from './core/ricerca.js';
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const norm = t => String(t).toUpperCase().replace(/[\s.\-_/–,+]/g, '');
-// numero del catalogo come si vede: Connessione «01», Elettronica Industriale «EI 01», Sistemi Elettromeccanici «SE 01»
-const SIGLA_CAT = { 'elettronica-industriale': 'EI', 'sistemi-elettromeccanici': 'SE' };
-const nCat = n => { const c = D.cat[n], s = c && SIGLA_CAT[c.comparto], v = c?.num ?? (n >= 100 ? n % 100 : n);
-  return (s ? s + ' ' : '') + String(v).padStart(2, '0'); };
-const senzaAccenti = t => String(t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 // ---------------------------------------------------------------- caratteristiche
 export const FACCETTE = [
@@ -16,12 +12,13 @@ export const FACCETTE = [
   { k: 'genere', nome: 'Genere' }, { k: 'uscita', nome: 'Uscita' }, { k: 'schermo', nome: 'Schermatura' }, { k: 'conn', nome: 'Connessione' },
   { k: 'ip', nome: 'Grado IP' }, { k: 'v', nome: 'Tensione', numerica: true }, { k: 'a', nome: 'Corrente', numerica: true },
   { k: 'lung', nome: 'Lunghezza cavo', numerica: true }, { k: 'mat', nome: 'Materiale' }, { k: 'proto', nome: 'Protocollo' },
+  { k: 'w', nome: 'Potenza', numerica: true }, { k: 'montaggio', nome: 'Montaggio' }, { k: 'uso', nome: 'Uso' }, { k: 'vin', nome: 'Ingresso' },
+  { k: 'chimica', nome: 'Chimica batteria' }, { k: 'celle', nome: 'Celle', numerica: true }, { k: 'paese', nome: 'Spina / paese' }, { k: 'colore', nome: 'Colore' },
   { k: 'marchio', nome: 'Marchio' }, { k: 'cat', nome: 'Catalogo' },
 ];
 const NOME_F = Object.fromEntries(FACCETTE.map(f => [f.k, f.nome]));
-const numero = v => { const m = /-?\d+(?:[.,]\d+)?/.exec(String(v)); return m ? parseFloat(m[0].replace(',', '.')) : Infinity; };
 
-const D = { pronti: false, carico: null, P: [], cat: {}, ctx: null };
+const D = { pronti: false, carico: null, P: [], cat: {}, x: null, ctx: null };    // x = contesto del motore (core/ricerca.js)
 
 async function prendiProdotti() {
   const url = D.ctx.WEB ? 'dati/prodotti.json' : '/api/prodotti';
@@ -48,12 +45,8 @@ async function carica() {
   if (!D.carico) D.carico = (async () => {
     const j = await prendiProdotti();
     for (const c of D.ctx.S.cataloghi) if (c.manifest) D.cat[c.numero] = c;
-    D.P = j.prodotti.filter(o => D.cat[o.n]);
-    for (const o of D.P) {
-      o.f.cat = `${nCat(o.n)} · ${D.cat[o.n].nome}`;
-      o._x = norm(o.c) + ' ' + o.a.map(norm).join(' ');
-      o._w = senzaAccenti([o.c, o.a.join(' '), o.t, o.b, o.d, o.s.join(' '), Object.values(o.f).join(' ')].join(' '));
-    }
+    D.P = prepara(j.prodotti, D.cat);
+    D.x = contesto(D.P, D.cat);
     D.pronti = true;
   })().catch(e => { D.carico = null; throw e; });       // la prossima volta si riprova
   return D.carico;
@@ -118,7 +111,7 @@ export async function schedaPdf(prodotti, nomeFile) {
     }
     if (!out.getPageCount()) throw new Error('nessuna pagina');
     out.setTitle(prodotti.length === 1 ? `${prodotti[0].c} — scheda tecnica ELSAP` : 'Schede tecniche ELSAP');
-    out.setProducer('ELSAP DSGN');
+    out.setProducer('ELSAP NEXUS');
     const blob = new Blob([await out.save()], { type: 'application/pdf' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
@@ -207,7 +200,7 @@ function aggiornaCerca() {
   const q = calcola();
   const nf = Object.values(C.filtri).reduce((s, x) => s + x.size, 0);
   $('#ccConta').innerHTML = `<b>${C.lista.length.toLocaleString('it-IT')}</b> ${C.lista.length === 1 ? 'codice' : 'codici'}` +
-    (C.pagina ? ` · <button class="lnk" data-azz="pagina">pagina ${C.pagina.p} del catalogo ${nCat(C.pagina.n)} ✕</button>` : '') +
+    (C.pagina ? ` · <button class="lnk" data-azz="pagina">pagina ${C.pagina.p} del catalogo ${nCat(C.pagina.n, D.cat)} ✕</button>` : '') +
     (nf ? ` · <button class="lnk" data-azz="tutti">azzera ${nf} ${nf === 1 ? 'filtro' : 'filtri'}</button>` : '');
   disegnaFiltri(q); disegnaLista(); barraScelti();
 }
@@ -258,108 +251,16 @@ function eventiCerca() {
 }
 
 // ================================================================ INTERROGATORE
-// Dalle parole alle caratteristiche. Ogni concetto: come si dice (in italiano e in inglese) → caratteristica e valori.
-// 'alt' = più strade equivalenti (basta una); 'peso' serve a decidere cosa togliere per ultimo se non si trova niente.
-const CONCETTI = [
-  // tipo
-  { rx: /\b(a|da) cablare\b|\bcablare\b|\bcablabil\w*|da montare|da assemblare|field (attachable|installable)|volante|sfus[oi]\b|senza cavo/, k: 'tipo', v: ['A cablare'], dico: 'a cablare (si monta sul cavo)' },
-  { rx: /\bcon cavo\b|precablat\w*|pre-?assemblat\w*|sovrastampat\w*|costampat\w*|moldizzat\w*|cordset|prolunga|\bcavett[oi]\b|cavo gia|patch/, k: 'tipo', v: ['Con cavo', 'Cavo con due connettori'], dico: 'già con cavo' },
-  { rx: /\bcav[oi]\b/, k: 'tipo', v: ['Con cavo', 'Cavo con due connettori'], dico: 'con cavo' },
-  { rx: /due connettori|doppio connettore|maschio[- ]femmina|double[- ]ended|da entrambi i lati|prolunga/, k: 'tipo', v: ['Cavo con due connettori'], dico: 'cavo con due connettori' },
-  { rx: /\bpannello\b|da incasso|incasso|flangia\w*|passaparete|\bpcb\b|circuito stampato|scheda elettronica|da scheda|receptacle|presa da quadro|a quadro|retro ?quadro/, k: 'tipo', v: ['Da pannello / PCB'], dico: 'da pannello o da scheda' },
-  { rx: /adattator\w*|sdoppiator\w*|splitter|derivazione a t|\ba t\b/, k: 'tipo', v: ['Adattatore'], dico: 'adattatore' },
-  { rx: /modul[oi] (i\/?o|di ingress\w+|remot\w+)|\bi\/o\b|ingressi e uscite|io-?link master|\bmaster\b/, k: 'tipo', v: ['Modulo I/O'], dico: 'modulo I/O' },
-  { rx: /distributor\w*|ripartitor\w*|scatola di derivazione|box passiv\w*|multipresa/, k: 'tipo', v: ['Distributore'], dico: 'distributore passivo' },
-  { rx: /accessori\w*|tapp[oi]\b|guarnizion\w*|cappucci\w*|ricambi\w*/, k: 'tipo', v: ['Accessori'], dico: 'accessori' },
-  // formato
-  { rx: /\bm ?(5|8|12|16|23|40)\b/, k: 'formato', v: m => ['M' + m[1]], dico: m => 'M' + m[1] },
-  { rx: /7\/8/, k: 'formato', v: ['7/8"'], dico: '7/8"' },
-  { rx: /\brj ?45\b/, k: 'formato', v: ['RJ45'], dico: 'RJ45' },
-  { rx: /\b(forma|form|tipo|type) ([abc])\b/, k: 'formato', v: m => ['Forma ' + m[2].toUpperCase()], dico: m => 'forma ' + m[2].toUpperCase() },
-  { rx: /x-?lok/, k: 'cat', v: () => catPerNumero(15), dico: 'X-Lok' },
-  { rx: /\b(large|standard|middle|mini|micro) size\b/, k: 'formato', v: m => ['X-Lok ' + m[1][0].toUpperCase() + m[1].slice(1)], dico: m => 'X-Lok ' + m[1] },
-  // codifica
-  { rx: /\b([abdxlykst])[- ]?(cod\w*|codifica)\b|\bcodifica ([abdxlykst])\b/, k: 'codifica', v: m => [(m[1] || m[3]).toUpperCase()], dico: m => 'codifica ' + (m[1] || m[3]).toUpperCase() },
-  // poli
-  { rx: /\b(\d{1,2})\s?(poli|pin|contatti|vie|pol\b|pos\w*|fili|conduttori)\b|\b(poli|pin|contatti) (\d{1,2})\b/, k: 'poli', v: m => { const n = String(+(m[1] || m[4])); return [n, n + '+PE', (n - 1) + '+PE']; }, dico: m => (m[1] || m[4]) + ' poli' },
-  // genere
-  { rx: /\bfemmin\w*|\bfemale\b|\bpresa\b|con (i )?fori|bussol\w*/, k: 'genere', v: ['Femmina', 'Maschio + Femmina'], dico: 'femmina' },
-  { rx: /\bmaschi\w*|\bmale\b|\bspina\b|spinott\w*|con (i )?pin\b/, k: 'genere', v: ['Maschio', 'Maschio + Femmina'], dico: 'maschio' },
-  // uscita
-  { rx: /90 ?°|90 gradi|\bangol\w*|a squadra|a gomito|\ba l\b|piegat\w*/, k: 'uscita', v: ['90°'], dico: 'uscita a 90°' },
-  { rx: /\bdiritt\w*|\bdritt\w*|assial\w*|\blinear\w*|straight/, k: 'uscita', v: ['Diritto'], dico: 'uscita diritta' },
-  // schermatura
-  { rx: /non schermat\w*|senza scherm\w*|unshielded/, k: 'schermo', v: ['Non schermato'], dico: 'non schermato' },
-  { rx: /schermat\w*|shielded|\bemc\b|disturbi (elettromagnetici|elettrici)|interferenz\w*/, k: 'schermo', v: ['Schermato'], dico: 'schermato' },
-  // connessione
-  { rx: /\ba vite\b|\bvite\b|morsett\w* a vite|screw/, k: 'conn', v: ['Vite'], dico: 'connessione a vite' },
-  { rx: /\bcrimp\w*|a crimpare/, k: 'conn', v: ['Crimp'], dico: 'a crimpare' },
-  { rx: /a saldare|saldatur\w*|\bsolder\w*/, k: 'conn', v: ['A saldare'], dico: 'a saldare' },
-  { rx: /a molla|push-?in|senza attrezzi|innesto rapido dei fili/, k: 'conn', v: ['A molla', 'IDC'], dico: 'a molla / senza attrezzi' },
-  { rx: /\bidc\b|perforazione/, k: 'conn', v: ['IDC'], dico: 'IDC' },
-  // IP
-  { rx: /\bip ?(\d{2}k?)\b/, k: 'ip', v: m => valoriCon('ip', 'IP' + m[1].toUpperCase()), dico: m => 'IP' + m[1].toUpperCase() },
-  { rx: /lavaggi\w*|alta pressione|idropulitric\w*|alimentare|food|washdown/, k: 'ip', v: () => valoriCon('ip', 'IP69K'), dico: 'lavaggi ad alta pressione (IP69K)' },
-  { rx: /imper?meabil\w*|stagn\w*|\bacqua\b|umid\w*|all'?aperto|esterno|pioggia|immersion\w*/, k: 'ip', v: () => [...valoriCon('ip', 'IP67'), ...valoriCon('ip', 'IP68'), ...valoriCon('ip', 'IP69K')], dico: 'protetto da acqua (IP67 o più)' },
-  // materiale
-  { rx: /\binox\b|acciaio inox|inossidabile/, k: 'mat', v: ['Inox'], dico: 'inox' },
-  { rx: /metall\w*|ghiera metall\w*|\bottone\b/, k: 'mat', v: ['Metallo'], dico: 'metallo' },
-  { rx: /plastic\w*/, k: 'mat', v: ['Plastica'], dico: 'plastica' },
-  // tensione, corrente, lunghezza
-  { rx: /\b(\d{2,4})\s?v(olt|ac|dc|cc|ca)?\b/, k: 'v', v: m => valoriNum('v', +m[1], 'min'), dico: m => `almeno ${m[1]} V` },
-  { rx: /\b(\d{1,3}(?:[.,]\d)?)(a\b|\s?amp\w*)/, k: 'a', v: m => valoriNum('a', parseFloat(m[1].replace(',', '.')), 'min'), dico: m => `almeno ${m[1]} A` },
-  { rx: /\b(\d{1,3}(?:[.,]\d+)?)\s?(m|mt|metri|metro)\b/, k: 'lung', v: m => valoriNum('lung', parseFloat(m[1].replace(',', '.')), 'uguale'), dico: m => `cavo da ${m[1]} m` },
-  // protocolli e mondi applicativi
-  { rx: /profibus/, alt: [{ k: 'proto', v: ['PROFIBUS'] }, { k: 'codifica', v: ['B'] }], dico: 'Profibus (codifica B)' },
-  { rx: /profinet|ethercat|ethernet\/?ip|industrial ethernet/, alt: [{ k: 'proto', v: ['PROFINET', 'EtherCAT', 'EtherNet/IP', 'Ethernet', 'Ethernet Cat.5e', 'Ethernet Cat.6A', 'Ethernet Cat.6'] }, { k: 'codifica', v: ['D', 'X'] }, { k: 'formato', v: ['RJ45'] }], dico: 'Ethernet industriale' },
-  { rx: /\bethernet\b|\bdati\b|\brete\b|\blan\b|trasmissione dati|\bcat\.? ?(5e?|6a?|7)\b|gigabit/, alt: [{ k: 'proto', v: ['Ethernet', 'Ethernet Cat.5e', 'Ethernet Cat.6A', 'Ethernet Cat.6', 'PROFINET', 'EtherCAT', 'EtherNet/IP', 'Single Pair Ethernet'] }, { k: 'codifica', v: ['D', 'X'] }, { k: 'formato', v: ['RJ45'] }], dico: 'dati / Ethernet' },
-  { rx: /single pair|\bspe\b|monocoppia|una coppia/, alt: [{ k: 'proto', v: ['Single Pair Ethernet'] }, { k: 'cat', v: () => catPerNumero(9) }], dico: 'Single Pair Ethernet' },
-  { rx: /io-?link/, alt: [{ k: 'proto', v: ['IO-Link'] }], dico: 'IO-Link' },
-  { rx: /canopen|devicenet|\bcan\b/, alt: [{ k: 'proto', v: ['CANopen', 'DeviceNet'] }, { k: 'codifica', v: ['A'] }], dico: 'CAN / DeviceNet' },
-  { rx: /\busb\b/, alt: [{ k: 'proto', v: ['USB'] }, { k: 'formato', v: ['USB'] }], dico: 'USB' },
-  { rx: /alimentazion\w*|\bpotenza\b|\bpower\b|\bmotor\w*|azionament\w*|inverter|carico elettrico|forza motrice/, alt: [{ k: 'cat', v: () => catPerNumero(3) }, { k: 'codifica', v: ['L', 'K', 'S', 'T'] }, { k: 'formato', v: ['7/8"', 'RD24', 'M23', 'M40'] }], dico: 'alimentazione / potenza' },
-  { rx: /sensor\w*|attuator\w*|fotocellul\w*|prossimit\w*|finecorsa|trasduttor\w*|encoder/, alt: [{ k: 'codifica', v: ['A'] }, { k: 'cat', v: () => [...catPerNumero(1), ...catPerNumero(8)] }], dico: 'sensori e attuatori' },
-  { rx: /elettrovalvol\w*|valvol\w*|solenoid\w*|pneumatic\w*|idraulic\w*|oleodinamic\w*|bobin\w*/, alt: [{ k: 'cat', v: () => catPerNumero(7) }], dico: 'elettrovalvole' },
-  { rx: /ferrovi\w*|\btren[oi]\b|rotabil\w*|railway|metropolitan\w*|\btram\b/, alt: [{ k: 'cat', v: () => catPerNumero(13) }], dico: 'ferroviario' },
-  { rx: /sicurezza|safety|emergenza/, alt: [{ k: 'cat', v: () => catPerNumero(6) }], dico: 'sicurezza (Safety)' },
-  { rx: /push-?pull|innesto rapido|aggancio rapido|sgancio rapido|senza avvitare|quick ?lock|baionetta/, alt: [{ k: 'cat', v: () => [...catPerNumero(14), ...catPerNumero(11), ...catPerNumero(15)] }], dico: 'innesto rapido' },
-  { rx: /mpronto|m-?pronto/, alt: [{ k: 'cat', v: () => catPerNumero(14) }], dico: 'MPronto' },
-  { rx: /quicklock/, alt: [{ k: 'cat', v: () => catPerNumero(11) }], dico: 'Quicklock' },
-  { rx: /agricol\w*|movimento terra|macchine da cantiere|trattor\w*/, alt: [{ k: 'cat', v: () => catPerNumero(4) }], dico: 'macchine agricole e da cantiere' },
-];
-// parole che non dicono niente sul prodotto
-const VUOTE = new Set('un uno una il lo la i gli le di del dello della dei degli delle a ad al allo alla ai agli alle da dal dalla in nel nella con su per tra fra e ed o che mi ci si serve servono cerco cercando vorrei voglio devo bisogno ho abbiamo avrei necessito trovare comprare acquistare ordinare tipo specifico specifica giusto giusti giusta adatto adatta adatti buono qualcosa prodotto prodotti articolo codice connettore connettori connessione connessioni applicazione applicazioni industriale industriali impianto impianti elettrico elettrici elettrica macchina macchine macchinario macchinari uso utilizzo sistema sistemi the for and with of to mio nostra nostro molto piu come quale quali essere deve devono sia sono anche ma se non'.split(' '));
-
-function catPerNumero(n) { return D.cat[n] ? [`${nCat(n)} · ${D.cat[n].nome}`] : []; }
-const VAL = {};
-function valori(k) { if (!VAL[k]) { const s = new Set(); for (const o of D.P) if (o.f[k]) s.add(o.f[k]); VAL[k] = [...s]; } return VAL[k]; }
-function valoriCon(k, pezzo) { return valori(k).filter(v => v.includes(pezzo)); }
-function valoriNum(k, x, modo) { return valori(k).filter(v => { const n = numero(v); return modo === 'min' ? n >= x && n < x * 40 : Math.abs(n - x) < 0.001; }); }
-
-function interpreta(frase) {
-  let t = ' ' + senzaAccenti(frase).replace(/["“”]/g, '"') + ' ';
-  const vincoli = [];
-  for (const c of CONCETTI) {
-    const m = c.rx.exec(t);
-    if (!m) continue;
-    const alt = (c.alt || [{ k: c.k, v: c.v }]).map(a => ({ k: a.k, v: new Set(typeof a.v === 'function' ? a.v(m) : a.v) })).filter(a => a.v.size);
-    t = t.replace(m[0], ' ');
-    if (!alt.length) continue;
-    const gia = vincoli.find(v => !c.alt && v.alt.length === 1 && v.alt[0].k === c.k && !v.multi);
-    if (gia) { for (const x of alt[0].v) gia.alt[0].v.add(x); gia.dico += ' o ' + (typeof c.dico === 'function' ? c.dico(m) : c.dico); continue; }
-    vincoli.push({ alt, dico: typeof c.dico === 'function' ? c.dico(m) : c.dico, largo: !!c.alt });
-  }
-  const resto = t.split(/[^a-z0-9/"-]+/).filter(w => w.length >= 3 && !VUOTE.has(w) && !/^\d+$/.test(w));
-  return { vincoli, resto };
-}
-const vaBene = (o, v) => v.alt.some(a => a.v.has(o.f[a.k]));
-
 const A = { frase: '', vincoli: [], resto: [], tolti: [], lista: [], gruppi: [], saltate: new Set() };
 const AIUTO_CAT = { 1: 'connettori circolari M8 e M12 per sensori, attuatori e bus di campo', 2: 'connettori e cavi per reti dati: RJ45, patch cord', 3: 'connettori di alimentazione e potenza', 4: 'macchine agricole e da cantiere',
   5: 'moduli I/O, IO-Link e distributori', 6: 'moduli I/O di sicurezza', 7: 'connettori per elettrovalvole', 8: 'connettori da scheda e da pannello per sensori', 9: 'Ethernet a una sola coppia',
-  11: 'connettori a innesto rapido', 13: 'connettori per il settore ferroviario', 14: 'M12 push-pull, si innesta senza avvitare', 15: 'connettori push-lock in sei taglie' };
+  11: 'connettori a innesto rapido', 13: 'connettori per il settore ferroviario', 14: 'M12 push-pull, si innesta senza avvitare', 15: 'connettori push-lock in sei taglie',
+  16: 'connettori circolari Amphenol Eco|Mate per alimentazione (vite, crimp, saldare)', 17: 'circolari M16 con ghiera filettata, IP40', 18: 'circolari M16 a tenuta, IP68', 19: 'M16 schermati per antenne (AISG)',
+  20: 'contatti a crimpare e cappucci per M16', 21: 'M16 con bloccaggio a baionetta', 22: 'circolari DIN', 23: 'circolari miniatura', 24: 'spinotti e prese di alimentazione (jack DC)',
+  25: 'RAST 1.5 e 2.5: passo 1,5 / 2,5 mm, per cavo singolo e circuito stampato', 26: 'RAST 5 e 7.5 Power: passo 5 mm, header a linguette',
+  101: 'alimentatori FRIWO per uso industriale e informatico (ITE)', 102: 'alimentatori FRIWO per uso medicale', 103: 'caricabatterie e battery pack', 104: 'spine di rete intercambiabili, connettori di uscita, cavi' };
 const DOMANDE = [
-  { k: 'cat', q: 'In quale famiglia di prodotti cerchi?', aiuto: v => AIUTO_CAT[parseInt(v, 10)] },
+  { k: 'cat', q: 'In quale famiglia di prodotti cerchi?', aiuto: v => AIUTO_CAT[numeroCat(v, D.cat)] },
   { k: 'tipo', q: 'Come ti serve?', aiuto: { 'A cablare': 'lo monti tu sul cavo', 'Con cavo': 'già pronto, con il cavo attaccato', 'Cavo con due connettori': 'prolunga con un connettore per lato', 'Da pannello / PCB': 'si fissa sulla macchina, sul quadro o sulla scheda', 'Adattatore': 'collega due connettori diversi', 'Modulo I/O': 'raccoglie i segnali e li porta alla rete', 'Distributore': 'una scatola con più prese', 'Accessori': 'tappi, guarnizioni, ricambi' } },
   { k: 'formato', q: 'Che formato ha il connettore?', aiuto: { M8: 'piccolo, filetto da 8 mm', M12: 'il più diffuso, filetto da 12 mm', 'RJ45': 'la presa di rete classica', '7/8"': 'grosso, per alimentazione' } },
   { k: 'codifica', q: 'Che codifica (la forma dell\'innesto)?', aiuto: { A: 'sensori e attuatori', B: 'Profibus', D: 'Ethernet fino a 100 Mbit', X: 'Ethernet veloce, fino a 10 Gbit', L: 'alimentazione in continua', K: 'alimentazione in alternata', S: 'alimentazione in alternata', T: 'alimentazione in continua', Y: 'dati e alimentazione insieme' } },
@@ -369,47 +270,23 @@ const DOMANDE = [
   { k: 'schermo', q: 'Serve la schermatura?', aiuto: { Schermato: 'protetto dai disturbi elettrici', 'Non schermato': 'per segnali normali' } },
   { k: 'lung', q: 'Che lunghezza di cavo?', numerica: true },
   { k: 'ip', q: 'Che grado di protezione?' },
+  { k: 'conn', q: 'Come si collegano i fili?', aiuto: { Vite: 'con il cacciavite', Crimp: 'contatti da crimpare con la pinza', 'A saldare': 'con il saldatore', IDC: 'a perforazione, senza spelare il filo', 'A molla': 'si infila il filo, senza attrezzi' } },
+  // alimentatori, caricabatterie e accessori (Elettronica Industriale)
+  { k: 'montaggio', q: 'Come si collega alla rete?', aiuto: { 'Spina intercambiabile': 'spina da muro con adattatori per i vari paesi', 'Da tavolo': 'scatola appoggiata, con cavo di rete', 'Da incasso': 'si monta dentro l\'apparecchio', 'Spina fissa': 'spina da muro, un solo paese' } },
+  { k: 'uso', q: 'Per quale uso?', aiuto: { ITE: 'informatica, ufficio, industria', Medicale: 'apparecchi medicali (norme più severe)' } },
+  { k: 'v', q: 'Che tensione?', numerica: true },
+  { k: 'w', q: 'Che potenza?', numerica: true },
+  { k: 'chimica', q: 'Per quale tipo di batteria?' },
+  { k: 'celle', q: 'Quante celle?', numerica: true },
+  { k: 'paese', q: 'Per quale paese (spina)?' },
+  { k: 'a', q: 'Che corrente?', numerica: true },
 ];
 
-function risolvi() {
-  A.tolti = [];
-  let V = [...A.vincoli];
-  const filtra = () => D.P.filter(o => V.every(v => vaBene(o, v)));
-  let L = filtra();
-  // niente con tutte le richieste: tolgo una richiesta alla volta, partendo dalle più generiche
-  while (!L.length && V.length > 1) {
-    let migliore = null;
-    for (const v of V) {
-      const prova = D.P.filter(o => V.every(x => x === v || vaBene(o, x)));
-      if (prova.length && (!migliore || (v.largo && !migliore.v.largo) || (v.largo === migliore.v.largo && prova.length > migliore.L.length))) migliore = { v, L: prova };
-    }
-    if (!migliore) { const v = V.find(x => x.largo) || V[V.length - 1]; A.tolti.push(v); V = V.filter(x => x !== v); L = filtra(); continue; }
-    A.tolti.push(migliore.v); V = V.filter(x => x !== migliore.v); L = migliore.L;
-  }
-  // le parole non capite: se si trovano nei testi dei prodotti servono a ordinare (e a filtrare, se bastano)
-  const trovabili = A.resto.filter(w => L.some(o => o._w.includes(w)));
-  if (trovabili.length) {
-    for (const o of L) { o._p = 0; for (const w of trovabili) if (o._w.includes(w)) o._p += 1; }
-    const tutti = L.filter(o => o._p === trovabili.length);
-    if (tutti.length >= 1 && V.length) L = tutti; else if (!V.length) L = L.filter(o => o._p > 0);
-    L.sort((a, b) => b._p - a._p || a.n - b.n || a.p - b.p);
-  }
-  A.guidato = !V.length && !trovabili.length;       // niente di riconosciuto: si parte dalle domande, su tutti i prodotti
-  A.usate = trovabili; A.attivi = V; A.lista = L;
-  // raggruppo per scheda (catalogo + pagina + blocco)
-  const G = new Map();
-  for (const o of L) {
-    const id = `${o.n}|${o.p}|${o.b}`;
-    if (!G.has(id)) G.set(id, { o, lista: [] });
-    G.get(id).lista.push(o);
-  }
-  A.gruppi = [...G.values()];
-}
 const aiuto = (d, v) => typeof d.aiuto === 'function' ? d.aiuto(v) : d.aiuto?.[v];
 function domanda() {
   if (A.lista.length < 4) return null;
   for (const d of DOMANDE) {
-    if (A.saltate.has(d.k) || A.attivi.some(v => v.alt.some(a => a.k === d.k) && !v.largo)) continue;
+    if (A.saltate.has(d.k) || A.attivi.some(v => v.alt[0].k === d.k && !v.largo)) continue;     // già chiesto con le parole (la prima strada del vincolo)
     const conta = new Map();
     for (const o of A.lista) { const v = o.f[d.k]; if (v) conta.set(v, (conta.get(v) || 0) + 1); }
     const copre = [...conta.values()].reduce((s, x) => s + x, 0) / A.lista.length;
@@ -424,7 +301,7 @@ function disegnaAI() {
   const el = $('#aiEsito');
   if (!A.frase.trim()) { el.innerHTML = ''; $('#aiEsempi').style.display = ''; return; }
   $('#aiEsempi').style.display = 'none';
-  risolvi();
+  Object.assign(A, risolvi(A.vincoli, A.resto, D.x));
   const capito = A.vincoli.map((v, i) => `<button class="cap ${A.tolti.includes(v) ? 'tolto' : ''}" data-togli="${i}" title="Togli questa richiesta">${esc(v.dico)}<i>✕</i></button>`).join('');
   const nonCapite = A.resto.filter(w => !A.usate.includes(w));
   let h = `<div class="ai-capito"><span class="lab">Ho capito</span>${capito || '<span class="muted">nessuna caratteristica precisa</span>'}` +
@@ -446,7 +323,7 @@ function disegnaAI() {
     return `<div class="fam" data-g="${i}"><div class="fs">${esc(o.f.cat)} · pag. ${o.p}</div>
       <h4>${esc(o.b || o.t || o.s[o.s.length - 1] || o.c)}</h4><p>${esc(o.s.slice(-2).join(' › '))}${o.d && g.lista.length === 1 ? ' — ' + esc(o.d) : ''}</p>
       <div class="ets">${etichette(o, 6)}</div>
-      <div class="cods">${g.lista.slice(0, 3).map(x => `<span>${esc(x.c)}</span>`).join('')}${g.lista.length > 3 ? `<span class="piu">+${g.lista.length - 3}</span>` : ''}</div>
+      <div class="cods">${codiciHtml(g.lista)}</div>
       <div class="az"><button data-a="pdf" class="pri">Scheda PDF</button><button data-a="codici">${g.lista.length === 1 ? 'Vedi il codice' : `Vedi i ${g.lista.length} codici`}</button><button data-a="cat">Catalogo</button></div></div>`;
   }).join('') + '</div>';
   if (A.gruppi.length > 48) h += `<p class="muted" style="margin:14px 2px 30px">Mostro le prime 48 schede: rispondi alle domande sopra per restringere, oppure apri tutto in Cerca codice.</p>`;
@@ -454,7 +331,7 @@ function disegnaAI() {
 }
 function chiedi(frase) {
   A.frase = frase; A.saltate.clear();
-  const i = interpreta(frase);
+  const i = interpreta(frase, D.x);
   A.vincoli = i.vincoli; A.resto = i.resto;
   disegnaAI();
 }
@@ -499,7 +376,7 @@ function eventiAI() {
     if (b.dataset.salta) { A.saltate.add(b.dataset.salta); return disegnaAI(); }
     if (b.dataset.k) {
       const d = DOMANDE.find(x => x.k === b.dataset.k), v = b.dataset.v;
-      A.vincoli.push({ alt: [{ k: d.k, v: new Set([v]) }], dico: d.k === 'poli' ? v + ' poli' : (d.k === 'cat' ? v.replace(/^\d+ · /, '') : v), largo: false });
+      A.vincoli.push(vincoloRisposta(d.k, v));
       return disegnaAI();
     }
     if (b.dataset.a === 'tutti') return apriCerca({ filtri: filtriDaVincoli(), testo: A.attivi.some(v => v.alt.length > 1) ? '' : A.usate.join(' ') });
