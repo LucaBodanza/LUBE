@@ -14,7 +14,7 @@ Eventi: comunicato (notizia nuova) · nuovo (prodotto/variante comparso) · tolt
         · cambiato (titolo della famiglia cambiato) · famiglia (pagina spostata o non più raggiungibile).
 Il primo giro di ogni fonte fa solo la "fotografia" iniziale: nessun evento, tranne le ultime notizie già pubblicate.
 """
-import sys, os, re, json, time, html, hashlib, hmac, base64, datetime, zlib, urllib.request, urllib.error
+import sys, os, re, json, time, html, hashlib, hmac, base64, datetime, zlib, email.utils, urllib.request, urllib.error
 from urllib.parse import urljoin, urlsplit, urlunsplit
 
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -25,6 +25,7 @@ PAUSA = 3                     # secondi tra due richieste allo stesso sito
 MAX_PAGINE_NOTTE = 30         # per fonte, solo nel giro di notte
 SOGLIA_TOLTO = 3              # controlli consecutivi senza l'elemento prima di dirlo "tolto"
 SOGLIA_ERRORE = 3             # giri consecutivi in errore prima di segnalare la famiglia
+ORE_ERRORE = 24               # e almeno da quante ore: un 502/522 del sito del produttore che passa da solo non è una notizia
 MAX_GIORNI = 365              # quanto tempo si conserva un evento (12 mesi: è la risposta alla domanda di Michele)
 MAX_EVENTI = 5000             # tetto di sicurezza (~1,5 MB)
 TIPO_IT = {"nuovo": "nuovo prodotto", "tolto": "non più a catalogo", "cambiato": "famiglia rinominata", "famiglia": "pagina famiglia", "comunicato": "comunicato", "fonte": "fonte"}
@@ -118,10 +119,33 @@ def rss(s):
         x = m.group(0)
         g = lambda tag: pulisci((re.search(fr"(?is)<{tag}[^>]*>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</{tag}>", x) or [None, ""])[1])
         data = g("pubDate")
-        try: data = datetime.datetime.strptime(data[:25].strip(), "%a, %d %b %Y %H:%M:%S").replace(tzinfo=datetime.timezone.utc).isoformat()
-        except Exception: data = None
+        try: data = email.utils.parsedate_to_datetime(data).astimezone(datetime.timezone.utc).isoformat()   # RFC 822 con fuso orario
+        except Exception: data = data_dal_testo(data) or data_dal_testo(g("title"))
         if g("link"): it.append({"url": g("link"), "titolo": g("title")[:160], "data": data, "testo": g("description")[:240]})
     return it
+# Date scritte nel testo (le pagine "news" senza feed): «1. October 2022», «November 6, 2026», «6 novembre 2026», «2026-11-06», «06.11.2026»
+MESI = {m: i + 1 for i, nomi in enumerate([
+    "january gennaio januar janvier jan gen", "february febbraio februar fevrier feb", "march marzo marz maerz mars mar",
+    "april aprile avril apr", "may maggio mai mag", "june giugno juni juin jun giu", "july luglio juli juillet jul lug",
+    "august agosto aout aug ago", "september settembre septembre sep sept set", "october ottobre oktober octobre oct okt ott",
+    "november novembre nov", "december dicembre dezember decembre dec dez dic"]) for m in nomi.split()}
+_M = r"([a-zà-ü]{3,10})\.?"
+DATE_RE = [(re.compile(r"\b(\d{1,2})\.?\s+" + _M + r",?\s+(20\d\d)\b", re.I), ("g", "m", "a")),    # 1. October 2022 · 6 novembre 2026
+           (re.compile(r"\b" + _M + r"\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d\d)\b", re.I), ("m", "g", "a")),  # November 6, 2026
+           (re.compile(r"\b(20\d\d)-(\d{2})-(\d{2})\b"), ("a", "m", "g")),                       # 2026-11-06
+           (re.compile(r"\b(\d{1,2})[./](\d{1,2})[./](20\d\d)\b"), ("g", "m", "a"))]              # 06.11.2026 · 6/11/2026 (giorno prima del mese, uso europeo)
+def data_dal_testo(t):
+    """la prima data leggibile nel testo (titolo del link o della notizia) in ISO UTC, oppure None. Mai date nel futuro."""
+    t = (t or "").lower().replace("ä", "a")
+    for rx, ordine in DATE_RE:
+        for m in rx.finditer(t):
+            v = dict(zip(ordine, m.groups()))
+            mese = MESI.get(v["m"].rstrip(".")) if not v["m"].isdigit() else int(v["m"])
+            try: d = datetime.datetime(int(v["a"]), mese or 0, int(v["g"]), 12, tzinfo=datetime.timezone.utc)
+            except (ValueError, TypeError): continue
+            if d <= datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=2): return d.isoformat()
+    return None
+
 def sitemap(url, indice=None, livello=0):
     """[url] di una sitemap XML (anche .gz o indice di sitemap: `indice` = regex delle sotto-sitemap da leggere) · (None, errore) se non si legge"""
     r, err = scarica(url, cache=True)
@@ -140,6 +164,7 @@ def sitemap(url, indice=None, livello=0):
 
 # ---------------------------------------------------------------- eventi
 EVENTI = []
+CHIUSI = set()                # (tipo, url) delle pagine tornate raggiungibili in questo giro: il loro avviso si toglie
 def evento(f, tipo, titolo, url=None, **extra):
     e = {"quando": ADESSO, "tipo": tipo, "marchio": f["marchio"], "cat": f.get("cat"), "titolo": titolo, "url": url, "fonte": f["url"], **extra}
     e["id"] = hashlib.sha1(f'{tipo}|{f["url"]}|{url}|{titolo}|{extra.get("da", "")}'.encode()).hexdigest()[:12]
@@ -169,11 +194,12 @@ def confronta(f, st, chiave, nuovi, iniziale):
 def salute(st, f, ok, msg=None):
     if ok:
         if st.get("errore_dal"):
-            if st.get("segnalato"): evento(f, "famiglia" if f["tipo"] in ("famiglia", "sitemap") else "fonte", "Pagina di nuovo raggiungibile", f["url"])
+            if st.get("segnalato"): CHIUSI.add(("famiglia" if f["tipo"] in ("famiglia", "sitemap") else "fonte", f["url"]))   # niente "di nuovo raggiungibile": si toglie l'avviso
             st.pop("errore_dal", None); st.pop("errori", None); st.pop("segnalato", None)
         return
     st.setdefault("errore_dal", ADESSO); st["errori"] = st.get("errori", 0) + 1; st["msg"] = msg
-    if st["errori"] >= SOGLIA_ERRORE and not st.get("segnalato"):
+    ore = (datetime.datetime.fromisoformat(ADESSO) - datetime.datetime.fromisoformat(st["errore_dal"])).total_seconds() / 3600
+    if st["errori"] >= SOGLIA_ERRORE and ore >= ORE_ERRORE and not st.get("segnalato"):
         st["segnalato"] = True
         fam = f["tipo"] in ("famiglia", "sitemap")
         evento(f, "famiglia" if fam else "fonte", f"Pagina non più raggiungibile ({msg})" if fam else f"Fonte non raggiungibile ({msg})", f["url"])
@@ -230,7 +256,7 @@ def giro(f, notte):
         el = figli(s, r["url"], f.get("schema")); rep["elementi"] = len(el); rep["esempi"] = list(el.items())[:8]
         visti = set(st.get("visti", []))
         for u, t in (list(el.items())[:6] if iniziale else el.items()):
-            if u not in visti: evento(f, "comunicato", t, u, iniziale=iniziale)
+            if u not in visti: evento(f, "comunicato", t, u, data=data_dal_testo(t), iniziale=iniziale)
         st["visti"] = sorted(visti | set(el))[-500:]
     else:                                                    # famiglia
         el = figli(s, r["url"], f.get("schema"))
@@ -268,11 +294,24 @@ def cifra(rel, dati):
 def conserva(eventi):
     """toglie gli eventi più vecchi di MAX_GIORNI (conta la data della notizia, se c'è, altrimenti il momento in cui l'abbiamo visto) e tiene il tetto"""
     limite = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=MAX_GIORNI)).isoformat()
+    # avvisi di salute già chiusi: "non raggiungibile" seguito da "di nuovo raggiungibile" (o tornata ora) non si mostrano più
+    torna = lambda e: e.get("tipo") in ("famiglia", "fonte") and str(e.get("titolo", "")).startswith("Pagina di nuovo raggiungibile")
+    giu = lambda e: e.get("tipo") in ("famiglia", "fonte") and str(e.get("titolo", "")).startswith(("Pagina non più raggiungibile", "Fonte non raggiungibile"))
+    ritorni = {}
+    for e in eventi:
+        if torna(e): k = (e["tipo"], e.get("url")); ritorni[k] = max(ritorni.get(k, ""), e["quando"])
+    eventi = [e for e in eventi if not torna(e) and not (giu(e) and ((e["tipo"], e.get("url")) in CHIUSI or ritorni.get((e["tipo"], e.get("url")), "") > e["quando"]))]
+    for e in eventi:                          # eventi salvati prima della lettura delle date (es. Lutronic 2022 visto il 16/11/2026)
+        if e.get("tipo") == "comunicato" and not e.get("data"):
+            d = data_dal_testo(e.get("titolo"))
+            if d: e["data"] = d
     def quando(e):
         d = e.get("data") or e["quando"]
         try: return datetime.datetime.fromisoformat(d).astimezone(datetime.timezone.utc).isoformat()
         except Exception: return e["quando"]
-    return [e for e in eventi if quando(e) >= limite][:MAX_EVENTI]
+    tenuti = [e for e in eventi if quando(e) >= limite]
+    tenuti.sort(key=quando, reverse=True)     # prima le più recenti (per data della notizia, se c'è)
+    return tenuti[:MAX_EVENTI]
 
 def scrivi_uscita():
     ev = conserva(EVENTI + STATO.get("eventi", []))
@@ -281,7 +320,7 @@ def scrivi_uscita():
     for f in FONTI:
         m = marchi.setdefault(f["marchio"], {"nome": f["marchio"], "sito": "https://" + urlsplit(f["url"]).netloc, "fonti": 0, "in_errore": 0})
         m["fonti"] += 1; m["in_errore"] += bool(STATO["fonti"].get(chiave(f), {}).get("segnalato"))
-    out = {"versione": 1, "aggiornato": ev[0]["quando"] if ev else None, "marchi": list(marchi.values()),
+    out = {"versione": 1, "aggiornato": max((e["quando"] for e in ev), default=None), "marchi": list(marchi.values()),
            "fonti": [{"marchio": f["marchio"], "tipo": f["tipo"], "cat": f.get("cat"), "url": f["url"],
                       "errore": STATO["fonti"].get(chiave(f), {}).get("msg") if STATO["fonti"].get(chiave(f), {}).get("errore_dal") else None} for f in FONTI],
            "eventi": ev}
