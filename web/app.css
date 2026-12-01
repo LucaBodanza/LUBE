@@ -47,28 +47,23 @@ svg.fill { fill: currentColor; }
 
 /* ---------- intro */
 #intro { display: grid; place-items: center; z-index: 9; background: radial-gradient(ellipse at 50% 60%, rgba(10,16,23,0) 0%, rgba(10,16,23,.55) 70%); }
-.intro-in { text-align: center; transform: translateY(26vh); }
-.intro-tit { display: flex; justify-content: center; font-family: var(--f-brand); font-weight: 600; font-size: clamp(56px, 8.5vw, 128px);
-  letter-spacing: var(--nm-track); padding-left: var(--nm-track); line-height: 1; }
+.intro-in { position: relative; z-index: 1; text-align: center; }
+.intro-tit { position: relative; display: flex; justify-content: center; }
+.intro-tit .nx-logo { width: clamp(280px, 42vw, 700px); }
 @keyframes lettera { to { opacity: 1; transform: none; filter: none; } }
-.intro-sub { margin-top: 18px; font-family: "Plex Mono", monospace; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--ink2); opacity: 0; }
+.intro-sub { margin-top: clamp(28px, 5vh, 48px); font-size: 14px; letter-spacing: .04em; color: var(--muted); opacity: 0; }
 
-/* ---------- il nome che si muove (web/nome.js) */
-.nm-p { position: relative; display: inline-flex; }
-.nm-l { display: inline-block; }
-.nm-entra .nm-l { opacity: 0; }
-.nm-cap { position: absolute; top: calc(100% + .5em); left: 50%; transform: translateX(-50%); white-space: nowrap; opacity: 0;
-  font-family: "Plex Mono", monospace; font-size: max(11px, .09em); letter-spacing: .3em; text-transform: uppercase; color: var(--ink2); }
+/* ---------- logo NEXUS (geometria in web/nome.js, dal file NEXUS_2026/NEXUS_v2_Corporate.svg) */
+.nx-logo { display: block; height: auto; overflow: visible; }
+.nx-box { fill: #0B80C3; }
+.nx-l { fill: var(--nx-ink, #fff); transform-box: fill-box; transform-origin: center; }
+.nx-entra .nx-l { opacity: 0; }
+.nx-entra .nx-box { fill-opacity: 0; stroke: var(--accent2); stroke-width: 3; }
+.nm-cap { position: absolute; top: calc(100% + 18px); transform: translateX(-50%); white-space: nowrap; opacity: 0;
+  font-family: "Plex Mono", monospace; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--ink2); }
 .nm-rete { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-#nmPalco { position: fixed; inset: 0; z-index: 7; display: grid; place-items: center; cursor: pointer; }
-#nmPalco .nm-velo { position: absolute; inset: 0; background: var(--bg); opacity: .92; }
-.nm-blocco { position: relative; display: flex; flex-direction: column; align-items: center; }
-.nm-parola { display: flex; font-family: var(--f-brand); font-weight: 600; font-size: clamp(64px, 10vw, 150px); letter-spacing: var(--nm-track);
-  padding-left: var(--nm-track); line-height: 1; }
-.nm-riga { width: 100%; height: 3px; border-radius: 3px; background: var(--area); margin-top: .45em; transform: scaleX(0); transform-origin: left; }
-.nm-area { margin-top: 18px; font-family: "Plex Mono", monospace; font-size: 13px; letter-spacing: .28em; text-transform: uppercase; color: var(--area); opacity: 0; }
-.nm-volo { position: fixed; margin: 0; z-index: 30; pointer-events: none; }
-.nm-volo .nm-cap { display: none; }
+.nm-volo { position: fixed; margin: 0; z-index: 30; pointer-events: none; transform-origin: 0 0; }
+.nm-volo .nx-logo { width: 100%; }
 .salta { position: absolute; right: 32px; bottom: 28px; background: none; border: 1px solid var(--line2); border-radius: 99px; padding: 8px 16px; color: var(--ink2);
   opacity: 0; animation: lettera 1s var(--ease) 1.8s forwards; }
 .salta:hover { color: var(--ink); border-color: var(--ink2); }
@@ -80,9 +75,10 @@ body.dentro #barra { opacity: 1; transform: none; pointer-events: auto; }
 .marchio { display: flex; align-items: center; gap: 14px; background: none; border: 0; padding: 0; }
 .marchio .logo svg { height: 24px; width: auto; display: block; fill: var(--ink); }
 .marchio .sep { width: 1px; height: 16px; background: var(--line2); }
-.marchio .app { position: relative; display: inline-flex; font-family: var(--f-brand); font-weight: 600; font-size: 19px; line-height: 1;
+.marchio .app { position: relative; display: inline-flex; align-items: center; font-family: var(--f-brand); font-weight: 600; font-size: 19px; line-height: 1;
   letter-spacing: var(--nm-track); color: var(--ink); --area: transparent; }
-.marchio .app .nm-bar { position: absolute; left: 0; right: var(--nm-track); bottom: -7px; height: 2px; border-radius: 2px; background: var(--area);
+.marchio .app .nx-logo { height: 21px; width: 46.5px; }
+.marchio .app .nm-bar { position: absolute; left: 0; right: 0; bottom: -8px; height: 2px; border-radius: 2px; background: var(--area);
   transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease2), background .3s; }
 .marchio .app.in-area .nm-bar { transform: scaleX(1); }
 .briciole { display: flex; gap: 8px; align-items: center; color: var(--ink2); font-size: 13px; }

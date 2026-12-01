@@ -119,7 +119,7 @@ export async function avviaScena(canvas) {
   const ease = x => 1 - Math.pow(1 - x, 4);
   // quanto lavora la scena in ogni schermata: piena in home, a metà ritmo nella scheda catalogo, ferma quando è coperta
   const RITMO = { intro: 1, home: 1, catalogo: 2, sfoglia: 0, sotto: 0, cerca: 0, ai: 2 };
-  let nFrame = 0, cambio = performance.now(), ultimo = 0, somma = 0, conta = 0, buone = 0, fermo = false;
+  let nFrame = 0, cambio = performance.now(), ultimo = 0, somma = 0, conta = 0, buone = 0, fermo = false, t0Pezzi = null;
   function adatta(dt) {              // densità di pixel adattiva: scende se i fotogrammi sono lenti, risale solo se restano veloci a lungo
     if (dt > 250) return;            // scheda tornata visibile, primo fotogramma: non conta
     somma += dt; conta++;
@@ -148,8 +148,10 @@ export async function avviaScena(canvas) {
     ultimo = now;
     const t = (now - stato.t0) / 1000;
     stato.mx += (stato.tx - stato.mx) * .04; stato.my += (stato.ty - stato.my) * .04;
-    // assemblaggio dei pezzi nei primi 2,4 s
-    const a = Math.min(1, Math.max(0, (t - 0.2) / 2.2));
+    // nell'intro il simbolo ELSAP non c'è (lì nasce NEXUS): si assembla in 2,4 s quando si entra nella piattaforma
+    perno.visible = stato.modo !== 'intro';
+    if (perno.visible && t0Pezzi === null) t0Pezzi = now;
+    const a = t0Pezzi === null ? 0 : Math.min(1, Math.max(0, ((now - t0Pezzi) / 1000 - 0.2) / 2.2));
     pezzi.forEach((m, i) => {
       const e = ease(Math.min(1, Math.max(0, a * 1.25 - i * 0.06)));
       m.position.lerpVectors(m.userData.da, m.userData.fine, e);

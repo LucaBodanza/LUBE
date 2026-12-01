@@ -67,7 +67,7 @@ function vai(v, { push = true } = {}) {
   document.body.classList.toggle('dentro', v !== 'intro');
   document.body.className = document.body.className.replace(/\bv-\S+/g, '').trim() + ` v-${v}`;
   briciole();
-  nomeArea(areaDi(v));   // il nome nella barra prende il colore dell'area (e si anima la prima volta)
+  nomeArea(areaDi(v));   // la linea sotto il logo nella barra prende il colore dell'area
   document.dispatchEvent(new CustomEvent('vista', { detail: v }));   // i moduli (Offerte…) si aggiornano quando la loro vista torna visibile
   if (v !== 'sfoglia') S.libro?.chiudi();
 }
@@ -109,7 +109,7 @@ function briciole() {
 }
 
 // ================================================================ intro
-// il nome si forma (web/nome.js), poi vola nella barra entrando nella Dashboard
+// il logo NEXUS nasce dall'unione dei reparti (web/nome.js), poi vola nella barra entrando nella Dashboard
 function intro() {
   nomeBarra();
   nomeIntro();
@@ -117,7 +117,7 @@ function intro() {
   $('#salta').onclick = entra;
   $('#intro').addEventListener('click', entra);
   addEventListener('keydown', e => { if (S.vista === 'intro') entra(); }, { once: true });
-  setTimeout(entra, 5400);
+  setTimeout(entra, 9800);
 }
 
 // ================================================================ libreria

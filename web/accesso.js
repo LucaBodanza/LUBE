@@ -3,6 +3,7 @@
 // con la sua password (PBKDF2-SHA-256): senza password giusta non si apre niente. Le password non stanno da nessuna parte.
 // Dopo l'accesso la chiave resta sul dispositivo (IndexedDB, non esportabile) finché non si preme "Esci";
 // il service worker (sw.js) la usa per decifrare al volo PDF, immagini e dati.
+import { logoNexus } from './nome.js';
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
@@ -44,9 +45,9 @@ async function schermata(ACC) {
   const el = document.createElement('section');
   el.id = 'accesso';
   el.innerHTML = `
-    <div class="ac-marchio"><span class="logo" data-ac="logo"></span><span class="sep"></span><span class="app" aria-label="ELSAP NEXUS">NEXUS</span></div>
+    <div class="ac-marchio"><span class="logo" data-ac="logo"></span><span class="sep"></span><span class="app">${logoNexus()}</span></div>
     <div class="ac-scelta">
-      <h1>Chi sta usando <span class="acc">NEXUS</span>?</h1>
+      <h1>Chi sta usando ${logoNexus('in-testo')}<span class="nx-punto">?</span></h1>
       <p class="lab">Accesso riservato · Who's using NEXUS?</p>
       <div class="ac-profili">${ACC.map((a, i) => `<button class="ac-p" data-i="${i}" style="--d:${i * 90}ms">${avatar(a, i)}<b>${esc(a.n)}</b><span class="lab">${esc(a.r)}</span></button>`).join('')}</div>
     </div>
@@ -136,7 +137,7 @@ async function esci() {
 }
 
 function blocco(msg) {
-  document.body.insertAdjacentHTML('beforeend', `<section id="accesso" class="su"><div class="ac-scelta"><h1><span class="acc">NEXUS</span></h1>
+  document.body.insertAdjacentHTML('beforeend', `<section id="accesso" class="su"><div class="ac-scelta"><h1>${logoNexus('in-testo')}</h1>
     <p class="ac-err">${esc(msg)}</p><p class="lab">Apri il sito con Chrome, Edge o Safari aggiornati, non in finestra anonima.</p></div></section>`);
 }
 
