@@ -77,7 +77,7 @@ body.dentro #barra { opacity: 1; transform: none; pointer-events: auto; }
 .marchio .sep { width: 1px; height: 16px; background: var(--line2); }
 .marchio .app { position: relative; display: inline-flex; align-items: center; font-family: var(--f-brand); font-weight: 600; font-size: 19px; line-height: 1;
   letter-spacing: var(--nm-track); color: var(--ink); --area: transparent; }
-.marchio .app .nx-logo { height: 21px; width: 46.5px; }
+.marchio .app .nx-logo { height: 24px; width: 53.1px; }   /* riquadro «US» alto come la pastiglia del logo ELSAP */
 .marchio .app .nm-bar { position: absolute; left: 0; right: 0; bottom: -8px; height: 2px; border-radius: 2px; background: var(--area);
   transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease2), background .3s; }
 .marchio .app.in-area .nm-bar { transform: scaleX(1); }

@@ -13,10 +13,13 @@
 
 .ac-scelta, .ac-pw { position: relative; z-index: 1; text-align: center; transition: opacity .45s var(--ease), transform .55s var(--ease); }
 .ac-scelta h1 { margin: 0; font-weight: 500; font-size: clamp(30px, 4.4vw, 56px); letter-spacing: -.01em; }
-.ac-marchio .app .nx-logo { height: 21px; width: 46.5px; }
+.ac-marchio .app .nx-logo { height: 24px; width: 53.1px; }   /* riquadro «US» alto come la pastiglia del logo ELSAP */
 /* logo nel titolo: le lettere NEX alte come le maiuscole, appoggiate sulla stessa linea di base */
-.ac-scelta h1 .nx-logo.in-testo { display: inline-block; height: 1.5em; width: calc(1.5em * 396 / 179); vertical-align: -.4em; margin: -.3em 0 -.3em .2em; }
-.ac-scelta h1 .nx-punto { margin-left: .08em; }
+/* conti dal viewBox (alto 179): le lettere NEX occupano 75,3 unità e stanno 51,7 unità sopra il bordo basso.
+   Source Sans 3 ha le maiuscole alte 0,66em → logo alto 0,66 / (75,3/179) = 1,57em, abbassato di 1,57 × 51,7/179 = 0,454em.
+   Niente margini verticali: su un elemento in linea sposterebbero anche la linea d'appoggio. */
+.ac-scelta h1 .nx-logo.in-testo { display: inline-block; height: 1.57em; width: calc(1.57em * 396 / 179); vertical-align: -.454em; margin-left: .24em; }
+.ac-scelta h1 .nx-punto { margin-left: .1em; }
 .ac-scelta > .lab { margin: 14px 0 0; color: var(--muted); }
 .ac-profili { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(18px, 3vw, 40px); margin-top: clamp(34px, 6vh, 64px); }
 .ac-p { background: none; border: 0; padding: 0; width: clamp(130px, 13vw, 176px); display: flex; flex-direction: column; align-items: center; gap: 10px;
