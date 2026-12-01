@@ -17,9 +17,22 @@ const G = {
   S: 'M460.437 336.652 C455.358 336.652 450.414 335.767 445.605 333.997 C440.795 332.227 436.467 329.457 432.619 325.686 L441.623 314.605 C444.316 316.991 447.375 318.819 450.799 320.088 C454.223 321.358 457.59 321.993 460.899 321.993 C464.439 321.993 467.074 321.339 468.806 320.031 C470.537 318.722 471.403 316.953 471.403 314.721 C471.403 312.335 470.422 310.585 468.459 309.469 C466.497 308.353 463.862 307.103 460.553 305.718 L450.741 301.678 C448.202 300.6 445.778 299.138 443.47 297.292 C441.161 295.445 439.276 293.175 437.814 290.481 C436.352 287.788 435.621 284.633 435.621 281.016 C435.621 276.861 436.756 273.09 439.026 269.705 C441.296 266.319 444.451 263.625 448.491 261.625 C452.531 259.624 457.167 258.624 462.399 258.624 C466.94 258.624 471.307 259.451 475.5 261.105 C479.694 262.76 483.407 265.088 486.639 268.089 L477.636 279.054 C475.173 277.284 472.653 275.88 470.075 274.841 C467.497 273.802 464.939 273.283 462.399 273.283 C459.475 273.283 457.148 273.879 455.416 275.072 C453.685 276.265 452.819 277.938 452.819 280.093 C452.819 282.401 453.916 284.133 456.109 285.287 C458.302 286.441 461.014 287.673 464.246 288.981 L473.942 292.905 C478.559 294.752 482.195 297.292 484.85 300.523 C487.505 303.755 488.832 308.026 488.832 313.336 C488.832 317.491 487.716 321.339 485.485 324.878 C483.253 328.418 480.021 331.265 475.789 333.42 C471.557 335.575 466.439 336.652 460.437 336.652 Z',
 };
 // il logo come SVG in linea: «NEX» (lettere) + blocco «US» (riquadro blu + lettere), così i pezzi si animano uno per uno
-export const logoNexus = (cls = '') => `<svg class="nx-logo ${cls}" viewBox="112 208 396 179" role="img" aria-label="ELSAP NEXUS">`
+// Con «costruzione» (solo nell'intro) il logo porta anche la sua griglia di progetto: linee di base e delle maiuscole,
+// bordi delle lettere e del riquadro, cerchi dei raccordi degli angoli; il riquadro si riempie dal basso (clipPath).
+const GRIGLIA = {
+  oriz: [209.735, 260.009, 335.267, 385.54],
+  vert: [113.873, 172.856, 193.517, 241.765, 252.038, 314.946, 340.589, 506.758],
+  angoli: [[365.534, 234.68], [481.813, 234.68], [481.813, 360.595], [365.534, 360.595]], r: 24.946,
+};
+const griglia = () => `<g class="nx-guida" aria-hidden="true">`
+  + GRIGLIA.oriz.map(y => `<line class="gh" x1="72" y1="${y}" x2="548" y2="${y}"/>`).join('')
+  + GRIGLIA.vert.map(x => `<line class="gv" x1="${x}" y1="186" x2="${x}" y2="409"/>`).join('')
+  + GRIGLIA.angoli.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="${GRIGLIA.r}"/>`).join('') + `</g>`;
+export const logoNexus = (cls = '', { costruzione = false } = {}) => `<svg class="nx-logo ${cls}" viewBox="112 208 396 179" role="img" aria-label="ELSAP NEXUS">`
+  + (costruzione ? `<defs><clipPath id="nx-taglio"><rect x="338" y="207" width="171" height="181"/></clipPath></defs>${griglia()}` : '')
   + `<g class="nx-nex"><path class="nx-l" d="${G.N}"/><polygon class="nx-l" points="${G.E}"/><path class="nx-l" d="${G.X}"/></g>`
-  + `<g class="nx-blocco"><path class="nx-box" d="${G.box}"/><g class="nx-us"><path class="nx-l" d="${G.U}"/><path class="nx-l" d="${G.S}"/></g></g></svg>`;
+  + `<g class="nx-blocco">${costruzione ? `<path class="nx-box-linea" d="${G.box}"/>` : ''}<path class="nx-box" d="${G.box}"${costruzione ? ' clip-path="url(#nx-taglio)"' : ''}/>`
+  + `<g class="nx-us"><path class="nx-l" d="${G.U}"/><path class="nx-l" d="${G.S}"/></g></g></svg>`;
 
 const EASE = 'cubic-bezier(.2,.8,.2,1)', EASE2 = 'cubic-bezier(.65,0,.35,1)';
 const $ = s => document.querySelector(s);
@@ -103,35 +116,56 @@ function rete(cv, lettere, arrivi, D) {
 // ---------------------------------------------------------------- ingresso (dopo l'accesso): circa 7,5 secondi
 export async function nomeIntro() {
   const tit = $('#introTit'), sub = $('.intro-sub'); if (!tit) return;
-  tit.innerHTML = logoNexus('nx-entra');
+  tit.innerHTML = logoNexus('nx-entra', { costruzione: true });
   if (sub) sub.textContent = NOME.firma;
   const svg = tit.querySelector('svg');
-  if (fermo()) { svg.classList.remove('nx-entra'); if (sub) sub.style.opacity = 1; return; }
+  if (fermo()) { svg.classList.remove('nx-entra'); svg.querySelector('.nx-guida')?.remove(); svg.querySelector('.nx-box-linea')?.remove(); svg.querySelector('.nx-box').removeAttribute('clip-path'); if (sub) sub.style.opacity = 1; return; }
   salta = false;
-  const box = svg.querySelector('.nx-box'), nex = [...svg.querySelectorAll('.nx-nex .nx-l')], us = [...svg.querySelectorAll('.nx-us .nx-l')];
-  const L = box.getTotalLength(); box.style.strokeDasharray = L; box.style.strokeDashoffset = L;
-  // gli otto punti d'arrivo dei reparti: i quattro angoli e le quattro metà dei lati del riquadro
-  const b = box.getBoundingClientRect(), k = Math.min(b.width, b.height) * .12;
-  const arrivi = [[b.left + k, b.top + k], [b.left + b.width / 2, b.top], [b.right - k, b.top + k], [b.right, b.top + b.height / 2],
-    [b.right - k, b.bottom - k], [b.left + b.width / 2, b.bottom], [b.left + k, b.bottom - k], [b.left, b.top + b.height / 2]];
+  const linea = svg.querySelector('.nx-box-linea'), taglio = svg.querySelector('#nx-taglio rect');
+  const nex = [...svg.querySelectorAll('.nx-nex .nx-l')], us = [...svg.querySelectorAll('.nx-us .nx-l')];
+  const guide = [...svg.querySelectorAll('.nx-guida line')], cerchi = [...svg.querySelectorAll('.nx-guida circle')];
+  // ogni contorno parte «non disegnato»: si traccia come una penna (stroke-dashoffset)
+  const traccia = el => { const L = el.getTotalLength(); el.style.strokeDasharray = L; el.style.strokeDashoffset = L; return L; };
+  const Lb = traccia(linea);
+  // gli otto punti d'arrivo dei reparti: i centri dei quattro raccordi degli angoli e le quattro metà dei lati del riquadro
+  const b = linea.getBoundingClientRect(), cc = centri(cerchi);
+  const arrivi = [[cc[0].x, cc[0].y], [b.left + b.width / 2, b.top], [cc[1].x, cc[1].y], [b.right, b.top + b.height / 2],
+    [cc[2].x, cc[2].y], [b.left + b.width / 2, b.bottom], [cc[3].x, cc[3].y], [b.left, b.top + b.height / 2]];
   const cv = document.createElement('canvas'); cv.className = 'nm-rete'; $('#intro').prepend(cv);
   const D = 3000;
   await Promise.all([
     rete(cv, centri([...nex, ...us]), arrivi, D),
-    (async () => { await aspetta(D * .72); await A(box, [{ strokeDashoffset: L }, { strokeDashoffset: 0 }], { duration: 1000, easing: EASE2 }); })(),
+    // 1,5 s: mentre i reparti si avvicinano, si apre la griglia di progetto
+    (async () => {
+      await aspetta(1500);
+      guide.forEach((l, i) => A(l, [{ opacity: 0, transform: l.classList.contains('gh') ? 'scaleX(0)' : 'scaleY(0)' }, { opacity: .5, transform: 'none' }],
+        { duration: 700, delay: i * 45, easing: EASE2 }));
+      await aspetta(400);
+      cerchi.forEach((c, i) => A(c, [{ opacity: 0, transform: 'scale(.2)' }, { opacity: .7, transform: 'none' }], { duration: 500, delay: i * 70 }));
+    })(),
+    // 2,16 s: il contorno del riquadro «US» si traccia passando per i punti dove arrivano i reparti
+    (async () => { await aspetta(D * .72); await A(linea, [{ strokeDashoffset: Lb }, { strokeDashoffset: 0 }], { duration: 1000, easing: EASE2 }); })(),
   ]);
-  // il riquadro «US» si riempie: è nato dall'unione dei reparti
   A(cv, [{ opacity: 1 }, { opacity: 0 }], { duration: 800 }).then(() => cv.remove());
+  // il riquadro si riempie dal basso; il contorno e i raccordi di costruzione si spengono; «US» si traccia e si riempie
+  const disegna = (l, i, passo, dur) => {
+    const L = traccia(l); l.style.stroke = '#fff';
+    return A(l, [{ strokeDashoffset: L }, { strokeDashoffset: 0 }], { duration: dur, delay: i * passo, easing: 'cubic-bezier(.45,0,.2,1)' })
+      .then(() => Promise.all([A(l, [{ fillOpacity: 0 }, { fillOpacity: 1 }], { duration: 260 }), A(l, [{ strokeOpacity: 1 }, { strokeOpacity: 0 }], { duration: 260 })]));
+  };
   await Promise.all([
-    A(box, [{ fillOpacity: 0 }, { fillOpacity: 1 }], { duration: 600 }),
-    A(box, [{ strokeOpacity: 1 }, { strokeOpacity: 0 }], { duration: 600, delay: 200 }),
-    ...us.map((l, i) => A(l, [{ opacity: 0, transform: 'scale(.6)' }, { opacity: 1, transform: 'none' }], { duration: 550, delay: 250 + i * 110 })),
+    A(taglio, [{ transform: 'scaleY(0)' }, { transform: 'scaleY(1)' }], { duration: 620, easing: 'cubic-bezier(.7,0,.2,1)' }),
+    A(linea, [{ opacity: 1 }, { opacity: 0 }], { duration: 380, delay: 420 }),
+    ...cerchi.map(c => A(c, [{ opacity: .7 }, { opacity: 0 }], { duration: 380, delay: 300 })),
+    ...us.map((l, i) => aspetta(100).then(() => disegna(l, i, 110, 420))),
   ]);
   await aspetta(250);
-  // arriva «NEX»: la generazione successiva
-  await Promise.all(nex.map((l, i) => A(l, [{ opacity: 0, transform: 'translateX(-46px)', filter: 'blur(6px)' }, { opacity: 1, transform: 'none', filter: 'blur(0px)' }],
-    { duration: 700, delay: i * 120 })));
-  await aspetta(450);
+  // «NEX»: le tre lettere si tracciano una dopo l'altra sulla griglia, poi si riempiono
+  await Promise.all(nex.map((l, i) => disegna(l, i, 120, 480)));
+  // la griglia si ritira: resta il logotipo pulito
+  await Promise.all(guide.map((l, i) => A(l, [{ opacity: .5, transform: 'none' }, { opacity: 0, transform: l.classList.contains('gh') ? 'scaleX(0)' : 'scaleY(0)' }],
+    { duration: 300, delay: i * 12, easing: EASE2 })));
+  svg.querySelector('.nx-guida')?.remove();
   // il logo si apre: NEX ← → US, con le due letture
   const gN = svg.querySelector('.nx-nex'), gU = svg.querySelector('.nx-blocco'), s = svg.getBoundingClientRect().width / 396, g = 22;
   const caps = NOME.letture.map((t, i) => {

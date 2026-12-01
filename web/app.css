@@ -57,8 +57,12 @@ svg.fill { fill: currentColor; }
 .nx-logo { display: block; height: auto; overflow: visible; }
 .nx-box { fill: #0B80C3; }
 .nx-l { fill: var(--nx-ink, #fff); transform-box: fill-box; transform-origin: center; }
-.nx-entra .nx-l { opacity: 0; }
-.nx-entra .nx-box { fill-opacity: 0; stroke: var(--accent2); stroke-width: 3; }
+/* costruzione del logotipo (solo intro): le lettere partono vuote e si tracciano a contorno, poi si riempiono */
+.nx-entra .nx-l { fill-opacity: 0; stroke-width: .9; stroke-linejoin: round; }
+.nx-box-linea { fill: none; stroke: var(--accent2); stroke-width: 1.3; }
+.nx-guida line, .nx-guida circle { fill: none; stroke: var(--accent2); stroke-width: .55; opacity: 0; transform-box: fill-box; transform-origin: center; }
+.nx-guida circle { stroke-dasharray: 2.2 2.6; }
+#nx-taglio rect { transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(0); }
 .nm-cap { position: absolute; top: calc(100% + 18px); transform: translateX(-50%); white-space: nowrap; opacity: 0;
   font-family: "Plex Mono", monospace; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--ink2); }
 .nm-rete { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
