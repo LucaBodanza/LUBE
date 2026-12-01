@@ -167,6 +167,7 @@ async function palco(a) {
   const p = document.createElement('div'); p.id = 'nmPalco'; p.style.setProperty('--area', a.colore);
   p.innerHTML = `<div class="nm-velo"></div><div class="nm-blocco"><div class="nm-parola nm-entra"></div><div class="nm-riga"></div><div class="nm-area">${a.nome}</div></div>`;
   document.body.appendChild(p);
+  const app = $('#appNome'); app.style.opacity = 0;   // il nome è uno solo: finché si forma al centro, la barra resta vuota
   const parola = p.querySelector('.nm-parola'); parola.style.setProperty('--area', a.colore);
   parole(parola);
   const via = () => saltaTutto(p);
@@ -181,7 +182,7 @@ async function palco(a) {
   await aspetta(350);
   const fuori = [p.querySelector('.nm-velo'), p.querySelector('.nm-riga'), p.querySelector('.nm-area')]
     .map((el, i) => A(el, [{ opacity: i ? 1 : .92 }, { opacity: 0 }], { duration: i ? 220 : 480, delay: i ? 0 : 100 }));
-  if (salta) { p.remove(); removeEventListener('keydown', via); return; }
+  if (salta) { p.remove(); app.style.opacity = 1; removeEventListener('keydown', via); return; }
   await Promise.all([vola(parola, 560), ...fuori]);
   removeEventListener('keydown', via);
   p.remove();
