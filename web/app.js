@@ -9,6 +9,7 @@ import { avviaListino } from './moduli/listino.js';
 import { avviaAnagrafica } from './moduli/anagrafica.js';
 import { avviaOfferte } from './moduli/offerte.js';
 import { avviaOrdini } from './moduli/ordini.js';
+import { nomeBarra, nomeIntro, nomeEntra, nomeArea } from './nome.js';
 import { COMPARTI, stileComparto, compartoDi, trovaComparto, nn2, iconaComparto, animaApri, animaChiudi, inclinazione } from './comparti.js';
 
 const $ = s => document.querySelector(s);
@@ -66,8 +67,17 @@ function vai(v, { push = true } = {}) {
   document.body.classList.toggle('dentro', v !== 'intro');
   document.body.className = document.body.className.replace(/\bv-\S+/g, '').trim() + ` v-${v}`;
   briciole();
+  nomeArea(areaDi(v));   // il nome nella barra prende il colore dell'area (e si anima la prima volta)
   document.dispatchEvent(new CustomEvent('vista', { detail: v }));   // i moduli (Offerte…) si aggiornano quando la loro vista torna visibile
   if (v !== 'sfoglia') S.libro?.chiudi();
+}
+// a quale delle tre aree appartiene una vista (null = intro e Dashboard)
+function areaDi(v) {
+  if (v === 'intro' || v === 'dashboard') return null;
+  if (v === 'modulo') return S.modulo?.id || null;
+  if (['offerte', 'offerta', 'anagrafica', 'ordini', 'ordine'].includes(v)) return 'commerciale';
+  if (v === 'listino') return 'operations';
+  return 'libreria';
 }
 function indietro() {
   const v = S.storia.pop() || (S.vista === 'home' ? 'dashboard' : 'home');
@@ -99,14 +109,15 @@ function briciole() {
 }
 
 // ================================================================ intro
+// il nome si forma (web/nome.js), poi vola nella barra entrando nella Dashboard
 function intro() {
-  const t = 'ELSAP NEXUS';
-  $('#introTit').innerHTML = [...t].map((ch, i) => `<span class="${i > 5 ? 'a' : ''}" style="animation-delay:${0.9 + i * 0.07}s">${ch === ' ' ? '&nbsp;' : ch}</span>`).join('');
-  const entra = () => { if (S.vista === 'intro') vai('dashboard', { push: false }); };
+  nomeBarra();
+  nomeIntro();
+  const entra = () => { if (S.vista !== 'intro') return; nomeEntra(); vai('dashboard', { push: false }); };
   $('#salta').onclick = entra;
   $('#intro').addEventListener('click', entra);
   addEventListener('keydown', e => { if (S.vista === 'intro') entra(); }, { once: true });
-  setTimeout(entra, 4300);
+  setTimeout(entra, 5400);
 }
 
 // ================================================================ libreria

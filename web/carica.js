@@ -112,7 +112,7 @@ export async function apri(sess, acc) {
   <div class="cg-bolle"><i></i><i></i><i></i></div>
   <div class="cg-vetro cg-main">
     <button class="cg-x" title="Chiudi">✕</button>
-    <div class="cg-testa"><span class="cg-logo"></span><div><b>Carica catalogo</b><span class="lab">Admin DEV · ELSAP NEXUS</span></div>
+    <div class="cg-testa"><span class="cg-logo"></span><div><b>Carica catalogo</b><span class="lab">Admin DEV · NEXUS</span></div>
       <div class="cg-tab"><button type="button" class="on" data-t="carica">Carica</button><button type="button" data-t="sposta">Sposta</button></div></div>
     <div class="cg-corpo">
       <div class="cg-sx">

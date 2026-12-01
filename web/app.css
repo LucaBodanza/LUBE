@@ -3,13 +3,18 @@
 @font-face { font-family: "Inter"; src: url("font/Inter-SemiBold.ttf"); font-weight: 500 700; font-display: swap; }
 @font-face { font-family: "Plex Mono"; src: url("font/IBMPlexMono-Regular.woff2"); font-weight: 400; }
 @font-face { font-family: "Plex Mono"; src: url("font/IBMPlexMono-Medium.woff2"); font-weight: 500; }
-@font-face { font-family: "Doto"; src: url("font/Doto-Bold.ttf"); font-weight: 100 900; }
+/* Source Sans 3: carattere corporate ELSAP (nome, titoli, numeri). Il file Medium copre anche il peso 400. */
+@font-face { font-family: "Source Sans 3"; src: url("font/SourceSans3-Medium.ttf"); font-weight: 400 500; font-display: swap; }
+@font-face { font-family: "Source Sans 3"; src: url("font/SourceSans3-SemiBold.ttf"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Source Sans 3"; src: url("font/SourceSans3-Bold.ttf"); font-weight: 700 900; font-display: swap; }
 
 :root {
   --bg: #0A1017; --bg1: #101822; --bg2: #17222E; --bg3: #1F2C3A; --line: #2A3948; --line2: #3B4C5E;
   --ink: #F3F7FA; --ink2: #A3B3C2; --muted: #66788B; --accent: #2A9BE3; --accent2: #6CC0F5; --cool: #8FD3FF; --ok: #57C38A;
   --r: 14px; --ease: cubic-bezier(.2, .8, .2, 1); --ease2: cubic-bezier(.65, 0, .35, 1);
+  --f-brand: "Source Sans 3", "Inter", system-ui, sans-serif; --nm-track: .14em;
 }
+h1, h2, h3 { font-family: var(--f-brand); }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); overflow: hidden;
   font-family: "Inter", system-ui, sans-serif; font-size: 15px; -webkit-font-smoothing: antialiased; }
@@ -43,12 +48,27 @@ svg.fill { fill: currentColor; }
 /* ---------- intro */
 #intro { display: grid; place-items: center; z-index: 9; background: radial-gradient(ellipse at 50% 60%, rgba(10,16,23,0) 0%, rgba(10,16,23,.55) 70%); }
 .intro-in { text-align: center; transform: translateY(26vh); }
-.intro-tit { font-family: "Doto", monospace; font-weight: 800; font-size: clamp(48px, 8vw, 118px); letter-spacing: .04em; line-height: 1; }
-.intro-tit span { display: inline-block; opacity: 0; transform: translateY(14px); filter: blur(6px); animation: lettera .7s var(--ease) forwards; }
-.intro-tit span.a { color: var(--accent); }
+.intro-tit { display: flex; justify-content: center; font-family: var(--f-brand); font-weight: 600; font-size: clamp(56px, 8.5vw, 128px);
+  letter-spacing: var(--nm-track); padding-left: var(--nm-track); line-height: 1; }
 @keyframes lettera { to { opacity: 1; transform: none; filter: none; } }
-.intro-sub { margin-top: 14px; font-family: "Plex Mono", monospace; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--ink2);
-  opacity: 0; animation: lettera 1s var(--ease) 1.5s forwards; }
+.intro-sub { margin-top: 18px; font-family: "Plex Mono", monospace; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--ink2); opacity: 0; }
+
+/* ---------- il nome che si muove (web/nome.js) */
+.nm-p { position: relative; display: inline-flex; }
+.nm-l { display: inline-block; }
+.nm-entra .nm-l { opacity: 0; }
+.nm-cap { position: absolute; top: calc(100% + .5em); left: 50%; transform: translateX(-50%); white-space: nowrap; opacity: 0;
+  font-family: "Plex Mono", monospace; font-size: max(11px, .09em); letter-spacing: .3em; text-transform: uppercase; color: var(--ink2); }
+.nm-rete { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+#nmPalco { position: fixed; inset: 0; z-index: 7; display: grid; place-items: center; cursor: pointer; }
+#nmPalco .nm-velo { position: absolute; inset: 0; background: var(--bg); opacity: .92; }
+.nm-blocco { position: relative; display: flex; flex-direction: column; align-items: center; }
+.nm-parola { display: flex; font-family: var(--f-brand); font-weight: 600; font-size: clamp(64px, 10vw, 150px); letter-spacing: var(--nm-track);
+  padding-left: var(--nm-track); line-height: 1; }
+.nm-riga { width: 100%; height: 3px; border-radius: 3px; background: var(--area); margin-top: .45em; transform: scaleX(0); transform-origin: left; }
+.nm-area { margin-top: 18px; font-family: "Plex Mono", monospace; font-size: 13px; letter-spacing: .28em; text-transform: uppercase; color: var(--area); opacity: 0; }
+.nm-volo { position: fixed; margin: 0; z-index: 30; pointer-events: none; }
+.nm-volo .nm-cap { display: none; }
 .salta { position: absolute; right: 32px; bottom: 28px; background: none; border: 1px solid var(--line2); border-radius: 99px; padding: 8px 16px; color: var(--ink2);
   opacity: 0; animation: lettera 1s var(--ease) 1.8s forwards; }
 .salta:hover { color: var(--ink); border-color: var(--ink2); }
@@ -60,18 +80,21 @@ body.dentro #barra { opacity: 1; transform: none; pointer-events: auto; }
 .marchio { display: flex; align-items: center; gap: 14px; background: none; border: 0; padding: 0; }
 .marchio .logo svg { height: 24px; width: auto; display: block; fill: var(--ink); }
 .marchio .sep { width: 1px; height: 16px; background: var(--line2); }
-.marchio .app { font-family: "Doto", monospace; font-weight: 800; font-size: 16px; letter-spacing: .08em; color: var(--accent); }
+.marchio .app { position: relative; display: inline-flex; font-family: var(--f-brand); font-weight: 600; font-size: 19px; line-height: 1;
+  letter-spacing: var(--nm-track); color: var(--ink); --area: transparent; }
+.marchio .app .nm-bar { position: absolute; left: 0; right: var(--nm-track); bottom: -7px; height: 2px; border-radius: 2px; background: var(--area);
+  transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease2), background .3s; }
+.marchio .app.in-area .nm-bar { transform: scaleX(1); }
 .briciole { display: flex; gap: 8px; align-items: center; color: var(--ink2); font-size: 13px; }
 .briciole b { color: var(--ink); font-weight: 500; }
 #barra .dx { margin-left: auto; display: flex; gap: 10px; }
 
 /* ---------- home */
 #home .home-testo { position: absolute; left: 6vw; top: 11vh; max-width: 560px; }
-#home h1 { font-size: clamp(56px, min(7.4vw, 11vh), 124px); line-height: .92; margin: 18px 0 14px; font-weight: 600; letter-spacing: -.035em; }
-#home h1 .acc { font-family: "Doto", monospace; font-weight: 800; letter-spacing: .02em; font-size: .9em; }
+#home h1 { font-size: clamp(44px, min(5.6vw, 8.5vh), 92px); line-height: .95; margin: 18px 0 14px; font-weight: 700; letter-spacing: -.02em; }
 #home p.en { font-size: 19px; line-height: 1.35; margin: 0; }
 .numeri { display: flex; gap: 30px; margin-top: 26px; }
-.numeri div b { display: block; font-family: "Doto", monospace; font-weight: 800; font-size: clamp(30px, 4.4vh, 44px); line-height: 1; color: var(--ink); }
+.numeri div b { display: block; font-family: var(--f-brand); font-weight: 700; font-variant-numeric: tabular-nums; font-size: clamp(30px, 4.4vh, 44px); line-height: 1; color: var(--ink); }
 .numeri div span { font-size: 12px; color: var(--ink2); }
 .scaffale-wrap { position: absolute; left: 0; right: 0; bottom: 0; }
 .scaffale-testa { display: flex; gap: 18px; align-items: center; padding: 0 6vw 6px; }
@@ -111,7 +134,7 @@ body.dentro #barra { opacity: 1; transform: none; pointer-events: auto; }
 /* copertina disegnata per i cataloghi non ancora generati */
 .cov { position: absolute; inset: 0; padding: 14px; display: flex; flex-direction: column; background-color: #111A24;
   background-image: radial-gradient(circle, #3B4C5E 1px, transparent 1.3px); background-size: 12px 12px; }
-.cov .n { font-family: "Doto", monospace; font-weight: 800; font-size: 40px; color: var(--ink2); margin-top: auto; line-height: 1; }
+.cov .n { font-family: var(--f-brand); font-weight: 700; font-variant-numeric: tabular-nums; font-size: 40px; color: var(--ink2); margin-top: auto; line-height: 1; }
 .cov .t { font-size: 15px; font-weight: 600; line-height: 1.1; margin-top: 8px; }
 .cov .s { font-size: 9.5px; color: var(--ink2); margin-top: 5px; }
 .cov .p { position: absolute; right: 12px; top: 26px; width: 36%; color: var(--accent); opacity: .9; }
@@ -122,14 +145,14 @@ body.dentro #barra { opacity: 1; transform: none; pointer-events: auto; }
 #catalogo { display: grid; grid-template-columns: 1fr 1.05fr; align-items: center; padding: 90px 6vw 40px; gap: 4vw; }
 .cat-sx { display: grid; place-items: center; perspective: 1800px; }
 .cat-dx { max-width: 620px; }
-.cat-dx .num { font-family: "Doto", monospace; font-weight: 800; font-size: 86px; line-height: .9; color: var(--ink2); }
+.cat-dx .num { font-family: var(--f-brand); font-weight: 700; font-variant-numeric: tabular-nums; font-size: 86px; line-height: .9; color: var(--ink2); }
 .cat-dx h2 { font-size: 46px; line-height: 1.02; margin: 14px 0 0; letter-spacing: -.02em; font-weight: 600; }
 .cat-dx h2 + .en { font-size: 46px; line-height: 1.02; letter-spacing: -.02em; font-weight: 600; }
 .cat-dx .sub { margin: 14px 0 0; color: var(--ink2); font-size: 15px; line-height: 1.45; }
 .cat-dx .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
 .stat { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 26px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .stat div { padding: 14px 0; }
-.stat b { display: block; font-family: "Doto", monospace; font-weight: 800; font-size: 32px; line-height: 1; }
+.stat b { display: block; font-family: var(--f-brand); font-weight: 700; font-variant-numeric: tabular-nums; font-size: 32px; line-height: 1; }
 .stat span { font-size: 11.5px; color: var(--ink2); }
 .azioni { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 26px; }
 .tile { position: relative; text-align: left; background: linear-gradient(160deg, var(--bg2), var(--bg1)); border: 1px solid var(--line); border-radius: var(--r);
@@ -213,7 +236,7 @@ body.dentro #barra { opacity: 1; transform: none; pointer-events: auto; }
 .carta .cp { padding: 14px 16px 14px; }
 .carta .cd { font-family: "Plex Mono", monospace; font-size: 14.5px; font-weight: 500; letter-spacing: .02em; }
 .carta .rg { display: flex; align-items: baseline; justify-content: space-between; margin-top: 10px; }
-.carta .rg b { font-family: "Doto", monospace; font-weight: 800; font-size: 30px; line-height: 1; }
+.carta .rg b { font-family: var(--f-brand); font-weight: 700; font-variant-numeric: tabular-nums; font-size: 30px; line-height: 1; }
 .carta .rg small { font-size: 11px; color: var(--ink2); margin-left: 4px; font-family: "Plex Mono"; }
 .carta .rg span { font-size: 12px; color: var(--ink2); }
 .carta .gp { position: absolute; top: 10px; left: 10px; background: rgba(17,26,36,.9); color: var(--ink); }
@@ -335,7 +358,7 @@ body.v-cerca #nCerca, body.v-ai #nAI { background: var(--accent); border-color: 
 #ccScelti { position: absolute; left: 50%; bottom: 22px; transform: translate(-50%, 90px); opacity: 0; transition: transform .4s var(--ease), opacity .3s; background: var(--bg3); border: 1px solid var(--accent); border-radius: 14px; padding: 10px 12px 10px 18px;
   display: flex; gap: 12px; align-items: center; font-size: 13.5px; box-shadow: 0 18px 50px rgba(0,0,0,.55); z-index: 4; white-space: nowrap; }
 #ccScelti.su { transform: translate(-50%, 0); opacity: 1; }
-#ccScelti b { font-family: "Doto", monospace; font-size: 22px; color: var(--accent); }
+#ccScelti b { font-family: var(--f-brand); font-weight: 700; font-variant-numeric: tabular-nums; font-size: 22px; color: var(--accent); }
 
 /* ---------- interrogatore */
 #ai { overflow-y: auto; background: linear-gradient(180deg, rgba(10,16,23,.86), rgba(10,16,23,.95) 420px); }
@@ -533,7 +556,7 @@ button.mp-ct .lab { color: var(--cpt, var(--cp)); }
 .mp-cr { display: flex; align-items: center; gap: 4px; }
 .mp-apri { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 10px; padding: 9px 10px; border: 0; border-radius: 9px; background: none; color: var(--ink); text-align: left; }
 .mp-apri:hover { background: var(--bg2); }
-.mp-n { font-family: "Doto", monospace; font-weight: 800; font-size: 16px; color: var(--cpt, var(--cp)); }
+.mp-n { font-family: var(--f-brand); font-weight: 700; font-variant-numeric: tabular-nums; font-size: 16px; color: var(--cpt, var(--cp)); }
 .mp-nm { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 500; }
 .mp-pg { font-family: "Plex Mono", monospace; font-size: 11px; color: var(--muted); white-space: nowrap; }
 .mp-cat.spento .mp-nm, .mp-cat.spento .mp-n { opacity: .45; }
