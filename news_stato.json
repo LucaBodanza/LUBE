@@ -30331,6 +30331,8 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "https://www.micronel.com/feed/": {
+"errore_dal": "2026-12-02T14:31:11+00:00",
+"errori": 1,
 "msg": "URLError: <urlopen error timed out>",
 "visti": [
 "https://www.micronel.com/blowers-are-oxygen-fire-tested/",
