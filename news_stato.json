@@ -3,6 +3,16 @@
 {
 "cat": null,
 "fonte": "https://www.mpe-connector.de/en/sitemap.xml",
+"id": "38c28e8a9dfa",
+"marchio": "MPE GARRY",
+"quando": "2026-12-02T00:31:30+00:00",
+"tipo": "tolto",
+"titolo": "the worlds smallest fire extinguisher with thermal fuse holder by binder mpe",
+"url": "https://www.mpe-connector.de/en/company/news/news-entry/the-worlds-smallest-fire-extinguisher-with-thermal-fuse-holder-by-binder-mpe"
+},
+{
+"cat": null,
+"fonte": "https://www.mpe-connector.de/en/sitemap.xml",
 "id": "afcff0658740",
 "marchio": "MPE GARRY",
 "quando": "2026-12-01T23:31:46+00:00",
@@ -22176,7 +22186,7 @@
 }
 },
 "finale": "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector",
-"g_lv0": 4,
+"g_lv0": 5,
 "lv0": {
 "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector#are-circular-connectors-better-than-rectangular-connectors": {
 "assente": 0,
@@ -31982,7 +31992,7 @@
 "t": "cable assemblies"
 },
 "https://www.mpe-connector.de/en/company/news/news-entry/compactlink-connectors-1-27-mm-pitch": {
-"assente": 1,
+"assente": 0,
 "t": "COMPACTLINK-CONNECTORS-1-27-MM-PITCH"
 },
 "https://www.mpe-connector.de/en/company/news/news-entry/cross-reference": {
@@ -32020,10 +32030,6 @@
 "https://www.mpe-connector.de/en/company/news/news-entry/terminal-blocks-at-binder-mpe": {
 "assente": 0,
 "t": "terminal blocks at binder mpe"
-},
-"https://www.mpe-connector.de/en/company/news/news-entry/the-worlds-smallest-fire-extinguisher-with-thermal-fuse-holder-by-binder-mpe": {
-"assente": 2,
-"t": "the worlds smallest fire extinguisher with thermal fuse holder by binder mpe"
 },
 "https://www.mpe-connector.de/en/company/news/news-entry/the-worlds-smallest-fire-extinguisher-with-thermal-fuse-holder-by-binder-mpe-1": {
 "assente": 0,
