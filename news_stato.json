@@ -2,6 +2,26 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "a18954ef1290",
+"marchio": "CONEC",
+"quando": "2026-12-03T01:04:59+00:00",
+"tipo": "tolto",
+"titolo": "Male connector angled • L-coded • single ended • M12x1 • 4- pos. • 10 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors",
+"url": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4-10-k1.html"
+},
+{
+"cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "19d96a6d173b",
+"marchio": "CONEC",
+"quando": "2026-12-03T01:04:59+00:00",
+"tipo": "tolto",
+"titolo": "Socket, 90° angled • 4- pos. • DT • without protection circuit • 1 m",
+"url": "https://conec.com/catalog/en/heavy-equipment-connectors/ydt06-4sw3-a-k1-0-75-1m-k1-0-75-1m.html"
+},
+{
+"cat": null,
 "fonte": "https://www.e-switch.com/sitemap.xml",
 "id": "9bc903301dc4",
 "marchio": "E-SWITCH",
@@ -22585,7 +22605,7 @@
 "t": "IP67 RJ45"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit-1.html": {
-"assente": 1,
+"assente": 2,
 "t": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic blue"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit.html": {
@@ -22649,19 +22669,19 @@
 "t": "Field attachable"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/flansch-m12x1-fw-kupplung.html": {
-"assente": 1,
+"assente": 0,
 "t": "Installation components • Socket housing • Socket • Front panel mounting • M12x1 • for M12x1  angled, A-, D- and X-coded • Female connector angled • Brass"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/flansch-m12x1-hw-kupplung-1.html": {
-"assente": 1,
+"assente": 0,
 "t": "Installation components • Socket housing • Socket • Back panel mounting • M12x1 • for M12x1,   L-coded • Brass • Accessories • Female connector angled"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/flansch-m12x1-hw-kupplung-2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Installation components • Socket housing • Socket • Back panel mounting • M12x1 • for M12x1  angled, A-, D- and X-coded • Female connector angled • Brass"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/flansch-m12x1-hw-kupplung.html": {
-"assente": 1,
+"assente": 0,
 "t": "Installation components • Socket housing • Socket • Back panel mounting • M12x1 • for M12x1  angled, A-, D- and X-coded • Female connector angled • Brass"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/high-temperature-connectors.html": {
@@ -22697,71 +22717,71 @@
 "t": "Installation components • Insulation body • Female connector angled • with O-Ring • M12x1 • 5- pos. • A-coded • Solder pin angled • Unshielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rkk4-2-k1-075-03.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • single ended • M12x1 • 4- pos. • 2 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rkk5-1-2-k1-075-03.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • single ended • M12x1 • 5- pos. • 2 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rkwk4-2-k1-075-03.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector angled • single ended • M12x1 • 4- pos. • 2 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rkwk5-1-10-k1-075.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector angled • single ended • M12x1 • 5- pos. • 5 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rkwk5-1-2-k1-075-03.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector angled • single ended • M12x1 • 5- pos. • 2 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rkwk5-1-2-k1-075.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector angled • single ended • M12x1 • 5- pos. • 2 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rkwk5-1-5-k1-075.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector angled • single ended • M12x1 • 5- pos. • 5 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rsk4-2-k1-075-03.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • single ended • M12x1 • 4- pos. • 2 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rsk5-1-2-k1-075-03.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • single ended • M12x1 • 5- pos. • 2 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-10-k1-075-a1090.html": {
-"assente": 2,
+"assente": 0,
 "t": "Male connector angled • single ended • M12x1 • 4- pos. • 10 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-2-k1-075-a1090-03.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector angled • single ended • M12x1 • 4- pos. • 2 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-5-k1-075-a1090.html": {
-"assente": 1,
+"assente": 2,
 "t": "Male connector angled • single ended • M12x1 • 4- pos. • 5 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk5-1-10-k1-075-a1090.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector angled • single ended • M12x1 • 5- pos. • 10 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk5-1-2-k1-075-a1090-03.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector angled • single ended • M12x1 • 5- pos. • 2 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk5-1-2-k1-075-a1090.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector angled • single ended • M12x1 • 5- pos. • 2 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk5-1-5-k1-075-a1090.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector angled • single ended • M12x1 • 5- pos. • 5 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12d-ikwo4.html": {
-"assente": 1,
+"assente": 0,
 "t": "Installation components • Insulation body • M12x1 • 4- pos. • D-coded • Printanschluss • Shielded • Female connector angled • Insulation body with O-ring"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-ikwo4.html": {
@@ -22773,79 +22793,75 @@
 "t": "Installation components • Insulation body • with O-Ring • M12x1 • 4-pos+FE • L-coded • Solder pin angled • Shielded • Power connectors • Female connector angled"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rk4fe-2-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • L-coded • single ended • M12x1 • 4-pos+FE • 2 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rk4fe-3-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • L-coded • single ended • M12x1 • 4-pos+FE • 3 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rk4fe-5-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • L-coded • single ended • M12x1 • 4-pos+FE • 5 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rkw4fe-10-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector angled • L-coded • single ended • M12x1 • 4-pos+FE • 10 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rkw4fe-2-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector angled • L-coded • single ended • M12x1 • 4-pos+FE • 2 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rkw4fe-3-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector angled • L-coded • single ended • M12x1 • 4-pos+FE • 3 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rkw4fe-5-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector angled • L-coded • single ended • M12x1 • 4-pos+FE • 5 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rs4fe-2-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • L-coded • single ended • M12x1 • 4-pos+FE • 2 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rs4fe-3-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • L-coded • single ended • M12x1 • 4-pos+FE • 3 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rs4fe-5-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • L-coded • single ended • M12x1 • 4-pos+FE • 5 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
-"https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4-10-k1.html": {
-"assente": 2,
-"t": "Male connector angled • L-coded • single ended • M12x1 • 4- pos. • 10 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
-},
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4-2-k1.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector angled • L-coded • single ended • M12x1 • 4- pos. • 2 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4-3-k1.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector angled • L-coded • single ended • M12x1 • 4- pos. • 3 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4-5-k1.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector angled • L-coded • single ended • M12x1 • 4- pos. • 5 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4fe-10-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector angled • L-coded • single ended • M12x1 • 4-pos+FE • 10 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4fe-2-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector angled • L-coded • single ended • M12x1 • 4-pos+FE • 2 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4fe-3-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector angled • L-coded • single ended • M12x1 • 4-pos+FE • 3 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4fe-5-k2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector angled • L-coded • single ended • M12x1 • 4-pos+FE • 5 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12ls-iko4-thr.html": {
-"assente": 1,
+"assente": 0,
 "t": "Installation components • Insulation body • with O-Ring • M12x1 • 4- pos. • L-coded • THR • Shielded • Power connectors • Female connector axial"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12ls-iko4fe-thr.html": {
@@ -22897,47 +22913,47 @@
 "t": "Sockets • Positioning • 7/8 • 4- pos. • Switch case lead-through • Unshielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fk4-x13.html": {
-"assente": 1,
+"assente": 0,
 "t": "Sockets • Front panel mounting • M8x1 • 4- pos. • 13 mm • D-coded • Printanschluss • Shielded  M12x1 • Female connector axial • Socket two-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fk4-x9.html": {
-"assente": 1,
+"assente": 0,
 "t": "Sockets • Front panel mounting • M8x1 • 4- pos. • 9 mm • D-coded • Printanschluss • Shielded  M12x1 • Female connector axial • Socket two-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fkh4-2-rs4-2-0-3-g6-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • D-coded • Panel mount connector with cable • M8x1 • 4-pos.+PE • 0,3 m • 2x2xAWG22 • PUR shielded, Cat 5e • Shielded • Patch cord • Back"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fkh4-2-rs4-2-1-5-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • D-coded • Panel mount connector with cable • M8x1 • 4-pos.+PE • 1,5 m • 2x2xAWG22 • PUR shielded, Cat 5e • Shielded • Patch cord • Back"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fkh4-p10-10.html": {
-"assente": 1,
+"assente": 0,
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 10 mm • D-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket One-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fkh4-p6-10.html": {
-"assente": 1,
+"assente": 0,
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 6 mm • D-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket One-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fkh4-x10.html": {
-"assente": 1,
+"assente": 0,
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 10 mm • D-coded • Printanschluss • Shielded  M12x1 • Female connector axial • Socket two-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fkh4-x6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 6 mm • D-coded • Printanschluss • Shielded  M12x1 • Female connector axial • Socket two-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fkhw4-x12.html": {
-"assente": 1,
+"assente": 0,
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 12 mm • D-coded • Printanschluss • Shielded  M12x1 • Female connector angled • Socket two-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fkhw4-x8.html": {
-"assente": 1,
+"assente": 0,
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 8 mm • D-coded • Printanschluss • Shielded  M12x1 • Female connector angled • Socket two-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-ik4-smt.html": {
-"assente": 1,
+"assente": 0,
 "t": "Installation components • Insulation body • M8x1 • 4- pos. • D-coded • SMT • Shielded • Female connector axial"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rk4-2-10-g6-034.html": {
@@ -22945,95 +22961,95 @@
 "t": "Female connector axial • D-coded • single ended • M8x1 • 4- pos. • 10 m • AWG22 • TPU shielded SFTP • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rk4-2-2-g6-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • D-coded • single ended • M8x1 • 4- pos. • 2 m • AWG22 • PUR • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rk4-2-3-g6-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • D-coded • single ended • M8x1 • 4- pos. • 3 m • AWG22 • PUR • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rk4-2-5-g6-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • D-coded • single ended • M8x1 • 4- pos. • 5 m • AWG22 • TPU shielded SFTP • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rkc4-s6-5.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • M8x1 • Screw Termination • 4- pos. • Shielded • D-coded • 0,14 mm² - 0,5 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-10-g6-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • single ended • M8x1 • 4- pos. • 10 m • AWG22 • PUR • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-10-gv-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • single ended • M8x1 • 4- pos. • 10 m • AWG22 • PVC shielded • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-2-g6-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • single ended • M8x1 • 4- pos. • 2 m • AWG22 • PUR • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-2-gv-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • single ended • M8x1 • 4- pos. • 2 m • AWG22 • PVC shielded • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-3-g6-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • single ended • M8x1 • 4- pos. • 3 m • AWG22 • PUR • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-3-gv-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • single ended • M8x1 • 4- pos. • 3 m • AWG22 • PVC shielded • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-5-g6-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • single ended • M8x1 • 4- pos. • 5 m • AWG22 • PUR • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-5-gv-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • single ended • M8x1 • 4- pos. • 5 m • AWG22 • PVC shielded • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-rs4-2-0-3-g6-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • Double ended • M8x1 • 4- pos. • 0,3 m • AWG22 • PUR • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-rs4-2-0-3-gv-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • Double ended • M8x1 • 4- pos. • 0,3 m • AWG22 • PVC shielded • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-rs4-2-0-6-g6-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • Double ended • M8x1 • 4- pos. • 0,6 m • AWG22 • PUR • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-rs4-2-0-6-gv-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • Double ended • M8x1 • 4- pos. • 0,6 m • AWG22 • PVC shielded • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-rs4-2-1-5-g6-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • Double ended • M8x1 • 4- pos. • 1,5 m • AWG22 • PUR • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-rs4-2-1-5-gv-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • Double ended • M8x1 • 4- pos. • 1,5 m • AWG22 • PVC shielded • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-rs4-2-3-g6-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • Double ended • M8x1 • 4- pos. • 3 m • AWG22 • PUR • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rs4-2-rs4-2-3-gv-034.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • D-coded • Double ended • M8x1 • 4- pos. • 3 m • AWG22 • PVC shielded • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rsc4-c6-5.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • M8x1 • Crimp • 4- pos. • Shielded • D-coded • 0,08 mm² - 0,34 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-rsc4-s6-5.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • M8x1 • Screw Termination • 4- pos. • Shielded • D-coded • 0,14 mm² - 0,5 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fk4-x13.html": {
-"assente": 1,
+"assente": 0,
 "t": "Sockets • Front panel mounting • M8x1 • 4- pos. • 13 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket two-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fk4-x9.html": {
@@ -23041,19 +23057,19 @@
 "t": "Sockets • Front panel mounting • M8x1 • 4- pos. • 9 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket two-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fkh4-78-rs4-78-0-3-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • P-coded • Panel mount connector with cable • M8x1 • 4-pos.+PE • 0,3 m • 2x2xAWG22 • PUR shielded, Cat 5e • Shielded • Overmoulded Conne"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fkh4-78-rs4-78-1-5-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • P-coded • Panel mount connector with cable • M8x1 • 4-pos.+PE • 1,5 m • 2x2xAWG22 • PUR shielded, Cat 5e • Shielded • Overmoulded Conne"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fkh4-p10-10.html": {
-"assente": 1,
+"assente": 0,
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 10 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket One-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fkh4-p6-10.html": {
-"assente": 1,
+"assente": 0,
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 6 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket One-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fkh4-x10.html": {
@@ -23073,63 +23089,63 @@
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 8 mm • P-coded • Printanschluss • Shielded  M12x1 • Female connector angled • Socket two-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rk4-78-10-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • P-coded • single ended • M8x1 • 4- pos. • 10 m • AWG22 • PUR/PVC • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rk4-78-2-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • P-coded • single ended • M8x1 • 4- pos. • 2 m • AWG22 • PUR/PVC • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rk4-78-3-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • P-coded • single ended • M8x1 • 4- pos. • 3 m • AWG22 • PUR/PVC • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rk4-78-5-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • P-coded • single ended • M8x1 • 4- pos. • 5 m • AWG22 • PUR/PVC • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rkc4-s6-5.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • M8x1 • Screw Termination • Shielded • P-coded • AWG26 - AWG20"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rs4-78-10-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • P-coded • single ended • M8x1 • 4- pos. • 10 m • AWG22 • PUR/PVC • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rs4-78-2-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • P-coded • single ended • M8x1 • 4- pos. • 2 m • AWG22 • PUR/PVC • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rs4-78-3-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • P-coded • single ended • M8x1 • 4- pos. • 3 m • AWG22 • PUR/PVC • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rs4-78-5-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • P-coded • single ended • M8x1 • 4- pos. • 5 m • AWG22 • PUR/PVC • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rs4-78-rs4-78-1-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • P-coded • Double ended • M8x1 • 4- pos. • 1 m • AWG22 • PUR/PVC • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rs4-78-rs4-78-10-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • P-coded • Double ended • M8x1 • 4- pos. • 10 m • AWG22 • PUR/PVC • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rs4-78-rs4-78-2-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • P-coded • Double ended • M8x1 • 4- pos. • 2 m • AWG22 • PUR/PVC • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rs4-78-rs4-78-5-g6.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • P-coded • Double ended • M8x1 • 4- pos. • 5 m • AWG22 • PUR/PVC • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rsc4-c6-5.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • M8x1 • Crimp • 4- pos. • Shielded • P-coded • AWG28- AWG22"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-rsc4-s6-5.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector axial • M8x1 • Screw Termination • 4- pos. • Shielded • P-coded • AWG26 - AWG20"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8s-fkh4-2-rs4-2-0-3-g6-034.html": {
@@ -23149,35 +23165,35 @@
 "t": "Female connector axial • A-coded • Panel mount connector with cable • M8x1 • 4- pos. • 1,5 m • AWG26 • PUR shielded, Cat 5e • Shielded • Patch cord • Back panel"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8s-fkh4-rs4-0-3-g2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • A-coded • Panel mount connector with cable • M8x1 • 4- pos. • 0,3 m • 4xAWG24 • TPU shielded SFTP • Shielded • Patch cord • Back panel "
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8s-fkh4-rs4-0-3-g3.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • A-coded • Panel mount connector with cable • M8x1 • 4- pos. • 0,3 m • 4xAWG24 • PVC shielded • Shielded • Patch cord • Back panel mount"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8s-fkh4-rs4-1-5-g2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • A-coded • Panel mount connector with cable • M8x1 • 4- pos. • 1,5 m • 4xAWG24 • TPU shielded SFTP • Shielded • Patch cord • Back panel "
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8s-fkh4-rs4-1-5-g3.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • A-coded • Panel mount connector with cable • M8x1 • 4- pos. • 1,5 m • 4xAWG24 • PVC shielded • Shielded • Patch cord • Back panel mount"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8s-fkh8-rs8-0-3-g2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • A-coded • Panel mount connector with cable • M8x1 • 8-pos. • 0,3 m • 8x AWG26 • TPU shielded SFTP • Shielded • Patch cord • Back panel "
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8s-fkh8-rs8-0-3-g3.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • A-coded • Panel mount connector with cable • M8x1 • 8-pos. • 0,3 m • 4xAWG24 • PVC shielded • Shielded • Patch cord • Back panel mounti"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8s-fkh8-rs8-1-5-g2.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • A-coded • Panel mount connector with cable • M8x1 • 8-pos. • 1,5 m • 8x AWG26 • TPU shielded SFTP • Shielded • Patch cord • Back panel "
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8s-fkh8-rs8-1-5-g3.html": {
-"assente": 1,
+"assente": 0,
 "t": "Female connector axial • A-coded • Panel mount connector with cable • M8x1 • 8-pos. • 1,5 m • 4xAWG24 • PVC shielded • Shielded • Patch cord • Back panel mounti"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-b12s-rk5-1-10-g2-a1002.html": {
@@ -23454,10 +23470,6 @@
 },
 "https://conec.com/catalog/en/heavy-equipment-connectors/ydt06-4sw2-a-k1-0-75-1m-k1-0-75-1m.html": {
 "assente": 0,
-"t": "Socket, 90° angled • 4- pos. • DT • without protection circuit • 1 m"
-},
-"https://conec.com/catalog/en/heavy-equipment-connectors/ydt06-4sw3-a-k1-0-75-1m-k1-0-75-1m.html": {
-"assente": 2,
 "t": "Socket, 90° angled • 4- pos. • DT • without protection circuit • 1 m"
 },
 "https://conec.com/catalog/en/heavy-equipment-connectors/ydt06-6s-a-k1-0-75-1m-k1-0-75-1m.html": {
