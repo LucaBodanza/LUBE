@@ -23613,6 +23613,8 @@
 "t": "PCB Connectors"
 }
 },
+"errore_dal": "2026-12-03T03:01:24+00:00",
+"errori": 1,
 "finale": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "lv0": {
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet.html": {
@@ -31961,6 +31963,8 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-news": {
+"errore_dal": "2026-12-03T03:01:24+00:00",
+"errori": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/company/news/news-entry/battery-contacts": {
 "assente": 0,
@@ -32031,10 +32035,12 @@
 "t": "versatile connector types for customized cable assemblies at binder mpe"
 }
 },
-"msg": "sitemap senza elementi per questo schema",
+"msg": "TimeoutError: The read operation timed out",
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-prodotti": {
+"errore_dal": "2026-12-03T03:01:24+00:00",
+"errori": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/products/battery-contacts": {
 "assente": 0,
@@ -36385,7 +36391,7 @@
 "t": "MICRO-MATCH-CONNECTOR-127-MM · 372-1"
 }
 },
-"msg": "sitemap senza elementi per questo schema",
+"msg": "TimeoutError: The read operation timed out",
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "neosid-prodotti": {
