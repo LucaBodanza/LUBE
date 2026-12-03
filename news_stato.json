@@ -18063,7 +18063,7 @@
 "t": "FOX12-FM-USB · 1898872"
 },
 "https://www.friwo-shop.de/FOX12-FM/1898776": {
-"assente": 1,
+"assente": 2,
 "t": "FOX12-FM · 1898776"
 },
 "https://www.friwo-shop.de/FOX12-FM/1898777": {
@@ -23613,8 +23613,6 @@
 "t": "PCB Connectors"
 }
 },
-"errore_dal": "2026-12-03T15:31:31+00:00",
-"errori": 1,
 "finale": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "lv0": {
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet.html": {
