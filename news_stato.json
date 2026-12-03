@@ -2,6 +2,16 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "208cd8db7f07",
+"marchio": "E-SWITCH",
+"quando": "2026-12-03T00:01:31+00:00",
+"tipo": "nuovo",
+"titolo": "electromechanical switch ratings low medium high voltage power",
+"url": "https://www.e-switch.com/news-events/blog/switches-simplified/electromechanical-switch-ratings-low-medium-high-voltage-power"
+},
+{
+"cat": null,
 "fonte": "https://www.mpe-connector.de/en/sitemap.xml",
 "id": "38c28e8a9dfa",
 "marchio": "MPE GARRY",
@@ -15628,7 +15638,7 @@
 "t": "hvac switches dip rocker pushbutton tact snap action"
 },
 "https://www.e-switch.com/news-events/blog/sales-tools/panel-mount-focus-22mm-pushbutton-switch-options": {
-"assente": 0,
+"assente": 1,
 "t": "PANEL-MOUNT-FOCUS-22MM-PUSHBUTTON-SWITCH-OPTIONS"
 },
 "https://www.e-switch.com/news-events/blog/sales-tools/panel-mount-focus-25mm-pushbutton-switch-options": {
@@ -15674,6 +15684,10 @@
 "https://www.e-switch.com/news-events/blog/switches-simplified/difference-between-momentary-vs-latching-switch-pushbutton": {
 "assente": 0,
 "t": "difference between momentary vs latching switch pushbutton"
+},
+"https://www.e-switch.com/news-events/blog/switches-simplified/electromechanical-switch-ratings-low-medium-high-voltage-power": {
+"assente": 0,
+"t": "electromechanical switch ratings low medium high voltage power"
 },
 "https://www.e-switch.com/news-events/blog/switches-simplified/how-do-you-convert-ac-to-dc-voltage-switches": {
 "assente": 0,
