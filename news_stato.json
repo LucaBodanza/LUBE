@@ -3,6 +3,16 @@
 {
 "cat": null,
 "fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "9bc903301dc4",
+"marchio": "E-SWITCH",
+"quando": "2026-12-03T01:01:22+00:00",
+"tipo": "tolto",
+"titolo": "PANEL-MOUNT-FOCUS-22MM-PUSHBUTTON-SWITCH-OPTIONS",
+"url": "https://www.e-switch.com/news-events/blog/sales-tools/panel-mount-focus-22mm-pushbutton-switch-options"
+},
+{
+"cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
 "id": "208cd8db7f07",
 "marchio": "E-SWITCH",
 "quando": "2026-12-03T00:01:31+00:00",
@@ -15636,10 +15646,6 @@
 "https://www.e-switch.com/news-events/blog/sales-tools/hvac-switches-dip-rocker-pushbutton-tact-snap-action": {
 "assente": 0,
 "t": "hvac switches dip rocker pushbutton tact snap action"
-},
-"https://www.e-switch.com/news-events/blog/sales-tools/panel-mount-focus-22mm-pushbutton-switch-options": {
-"assente": 2,
-"t": "PANEL-MOUNT-FOCUS-22MM-PUSHBUTTON-SWITCH-OPTIONS"
 },
 "https://www.e-switch.com/news-events/blog/sales-tools/panel-mount-focus-25mm-pushbutton-switch-options": {
 "assente": 0,
