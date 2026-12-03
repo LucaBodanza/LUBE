@@ -2,6 +2,16 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "ab5ad7ec1fce",
+"marchio": "FRIWO",
+"quando": "2026-12-03T16:31:16+00:00",
+"tipo": "tolto",
+"titolo": "FOX12-FM · 1898776",
+"url": "https://www.friwo-shop.de/FOX12-FM/1898776"
+},
+{
+"cat": null,
 "fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "id": "a18954ef1290",
 "marchio": "CONEC",
@@ -18061,10 +18071,6 @@
 "https://www.friwo-shop.de/FOX12-FM-USB/1898872": {
 "assente": 0,
 "t": "FOX12-FM-USB · 1898872"
-},
-"https://www.friwo-shop.de/FOX12-FM/1898776": {
-"assente": 2,
-"t": "FOX12-FM · 1898776"
 },
 "https://www.friwo-shop.de/FOX12-FM/1898777": {
 "assente": 0,
