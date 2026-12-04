@@ -2,6 +2,36 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "24a7bc096ebd",
+"marchio": "CONEC",
+"quando": "2026-12-04T03:33:51+00:00",
+"tipo": "nuovo",
+"titolo": "field attachable • B17 • 4-pos.+PE • Female • Power= Male / Ethernet= Female",
+"url": "https://conec.com/catalog/en/conec-hybrid-connectors/enp-17s-0-rkcpst4pedbu4-150-034.html"
+},
+{
+"cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "2f78fcb4743d",
+"marchio": "CONEC",
+"quando": "2026-12-04T03:33:51+00:00",
+"tipo": "tolto",
+"titolo": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic blue",
+"url": "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit-1.html"
+},
+{
+"cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "f9e2fcd619ea",
+"marchio": "CONEC",
+"quando": "2026-12-04T03:33:51+00:00",
+"tipo": "tolto",
+"titolo": "Male connector angled • single ended • M12x1 • 4- pos. • 5 m • 0,75 mm²",
+"url": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-5-k1-075-a1090.html"
+},
+{
+"cat": null,
 "fonte": "https://www.friwo-shop.de/sitemap.xml",
 "id": "ab5ad7ec1fce",
 "marchio": "FRIWO",
@@ -22610,10 +22640,6 @@
 "assente": 0,
 "t": "IP67 RJ45"
 },
-"https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit-1.html": {
-"assente": 2,
-"t": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic blue"
-},
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit.html": {
 "assente": 0,
 "t": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic black"
@@ -22765,10 +22791,6 @@
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-2-k1-075-a1090-03.html": {
 "assente": 0,
 "t": "Male connector angled • single ended • M12x1 • 4- pos. • 2 m • 0,75 mm²"
-},
-"https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-5-k1-075-a1090.html": {
-"assente": 2,
-"t": "Male connector angled • single ended • M12x1 • 4- pos. • 5 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk5-1-10-k1-075-a1090.html": {
 "assente": 0,
@@ -23255,7 +23277,7 @@
 "t": "CONEC Hybrid Connectors"
 },
 "https://conec.com/catalog/en/conec-hybrid-connectors/crimpzange-kit-conec-version.html": {
-"assente": 0,
+"assente": 1,
 "t": "Part No. 36-000640"
 },
 "https://conec.com/catalog/en/conec-hybrid-connectors/enp-12-1-fsh1pbu2dst4-45s-3.html": {
@@ -23297,6 +23319,10 @@
 "https://conec.com/catalog/en/conec-hybrid-connectors/enp-17s-0-rkcpst2peadbu4-250-034.html": {
 "assente": 0,
 "t": "field attachable • B17 • 2-pos.+PE • Female • Power= Male / Ethernet= Female"
+},
+"https://conec.com/catalog/en/conec-hybrid-connectors/enp-17s-0-rkcpst4pedbu4-150-034.html": {
+"assente": 0,
+"t": "field attachable • B17 • 4-pos.+PE • Female • Power= Male / Ethernet= Female"
 },
 "https://conec.com/catalog/en/conec-hybrid-connectors/enp-40-1-fsv1pst4pedbu4-45s-3.html": {
 "assente": 0,
