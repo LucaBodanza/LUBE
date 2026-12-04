@@ -2,6 +2,46 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "15c9cab1a6f5",
+"marchio": "FRIWO",
+"quando": "2026-12-04T15:31:07+00:00",
+"tipo": "nuovo",
+"titolo": "FOX12-FM · 1898776",
+"url": "https://www.friwo-shop.de/FOX12-FM/1898776"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "4c1ad4d7c172",
+"marchio": "FRIWO",
+"quando": "2026-12-04T15:31:07+00:00",
+"tipo": "nuovo",
+"titolo": "PD100-F · 20008291",
+"url": "https://www.friwo-shop.de/PD100-F/20008291"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "ab395a3e3842",
+"marchio": "FRIWO",
+"quando": "2026-12-04T15:31:07+00:00",
+"tipo": "nuovo",
+"titolo": "PD20 · 20007708",
+"url": "https://www.friwo-shop.de/PD20/20007708"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "a37124286fb3",
+"marchio": "FRIWO",
+"quando": "2026-12-04T15:31:07+00:00",
+"tipo": "nuovo",
+"titolo": "PD20 · 20008607",
+"url": "https://www.friwo-shop.de/PD20/20008607"
+},
+{
+"cat": null,
 "fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "id": "24a7bc096ebd",
 "marchio": "CONEC",
@@ -18102,6 +18142,10 @@
 "assente": 0,
 "t": "FOX12-FM-USB · 1898872"
 },
+"https://www.friwo-shop.de/FOX12-FM/1898776": {
+"assente": 0,
+"t": "FOX12-FM · 1898776"
+},
 "https://www.friwo-shop.de/FOX12-FM/1898777": {
 "assente": 0,
 "t": "FOX12-FM · 1898777"
@@ -18697,6 +18741,18 @@
 "https://www.friwo-shop.de/Netzleitungen-US/1812276": {
 "assente": 0,
 "t": "Netzleitungen US · 1812276"
+},
+"https://www.friwo-shop.de/PD100-F/20008291": {
+"assente": 0,
+"t": "PD100-F · 20008291"
+},
+"https://www.friwo-shop.de/PD20/20007708": {
+"assente": 0,
+"t": "PD20 · 20007708"
+},
+"https://www.friwo-shop.de/PD20/20008607": {
+"assente": 0,
+"t": "PD20 · 20008607"
 },
 "https://www.friwo-shop.de/PD30-F/20008806": {
 "assente": 0,
@@ -23645,6 +23701,8 @@
 "t": "PCB Connectors"
 }
 },
+"errore_dal": "2026-12-04T15:31:07+00:00",
+"errori": 1,
 "finale": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "lv0": {
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet.html": {
