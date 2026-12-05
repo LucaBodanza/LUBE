@@ -31483,6 +31483,8 @@
 "t": "XSTO 1 RCA plug acc. to JEITA RC-5231, straight version, with bend protection and solder terminals"
 }
 },
+"errore_dal": "2026-12-05T10:01:24+00:00",
+"errori": 1,
 "finale": "https://www.lumberg.com/en/products/range/datacom",
 "lv0": {
 "https://www.lumberg.com/en/products/product/1501+02": {
@@ -31998,7 +32000,7 @@
 "t": "XSTO 1 RCA plug acc. to JEITA RC-5231, straight version, with bend protection and solder terminals"
 }
 },
-"msg": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+"msg": "TimeoutError: The read operation timed out",
 "titolo": "Datacom Connectors",
 "visto": "2026-11-17T08:52:01+00:00"
 },
