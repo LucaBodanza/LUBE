@@ -23333,7 +23333,7 @@
 "t": "CONEC Hybrid Connectors"
 },
 "https://conec.com/catalog/en/conec-hybrid-connectors/crimpzange-kit-conec-version.html": {
-"assente": 1,
+"assente": 0,
 "t": "Part No. 36-000640"
 },
 "https://conec.com/catalog/en/conec-hybrid-connectors/enp-12-1-fsh1pbu2dst4-45s-3.html": {
@@ -23377,7 +23377,7 @@
 "t": "field attachable • B17 • 2-pos.+PE • Female • Power= Male / Ethernet= Female"
 },
 "https://conec.com/catalog/en/conec-hybrid-connectors/enp-17s-0-rkcpst4pedbu4-150-034.html": {
-"assente": 0,
+"assente": 1,
 "t": "field attachable • B17 • 4-pos.+PE • Female • Power= Male / Ethernet= Female"
 },
 "https://conec.com/catalog/en/conec-hybrid-connectors/enp-40-1-fsv1pst4pedbu4-45s-3.html": {
@@ -30439,8 +30439,6 @@
 "visto": "2026-11-16T15:37:43+00:00"
 },
 "https://www.lutronic.biz/en/news": {
-"errore_dal": "2026-12-05T11:01:26+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
 "visti": [
 "https://www.lutronic.biz/en/news/100-percent-quality-assurance-lutronic-offers-high-performance-measuring-cells",
@@ -31485,8 +31483,6 @@
 "t": "XSTO 1 RCA plug acc. to JEITA RC-5231, straight version, with bend protection and solder terminals"
 }
 },
-"errore_dal": "2026-12-05T11:01:26+00:00",
-"errori": 1,
 "finale": "https://www.lumberg.com/en/products/range/datacom",
 "lv0": {
 "https://www.lumberg.com/en/products/product/1501+02": {
@@ -32007,8 +32003,6 @@
 "visto": "2026-11-17T08:52:01+00:00"
 },
 "lumberg-news": {
-"errore_dal": "2026-12-05T11:01:26+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
 "visti": [
 "https://www.lumberg.com/en/news/a-first-in-shanghai-lumberg-rast-1-5-wins-its-first-international-award",
