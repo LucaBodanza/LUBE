@@ -2,6 +2,16 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "3bc038398988",
+"marchio": "FRIWO",
+"quando": "2026-12-07T15:31:11+00:00",
+"tipo": "nuovo",
+"titolo": "HERC175 · 1899059",
+"url": "https://www.friwo-shop.de/HERC175/1899059"
+},
+{
+"cat": null,
 "fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "id": "dc276b6d6b9c",
 "marchio": "CONEC",
@@ -18991,6 +19001,10 @@
 "https://www.friwo-shop.de/GPP36-LiFeP04-Ladegeraet/1834058": {
 "assente": 0,
 "t": "GPP36-LIFEP04-LADEGERAET · 1834058"
+},
+"https://www.friwo-shop.de/HERC175/1899059": {
+"assente": 0,
+"t": "HERC175 · 1899059"
 },
 "https://www.friwo-shop.de/HERC175/1899208": {
 "assente": 0,
