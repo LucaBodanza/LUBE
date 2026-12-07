@@ -2,6 +2,66 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.lumberg.com/en/products/range/datacom",
+"id": "385545709929",
+"marchio": "Lumberg",
+"quando": "2026-12-07T09:31:13+00:00",
+"tipo": "nuovo",
+"titolo": "New 2535 08 SVNXN 02 Modular chassis socket, 8p8c (RJ45), upright, for printed circuit boards, surface mounting technology (SMT)",
+"url": "https://www.lumberg.com/en/products/product/2535+08+SVNXN+02"
+},
+{
+"cat": null,
+"fonte": "https://www.lumberg.com/en/products/range/datacom",
+"id": "92fa95d48fac",
+"marchio": "Lumberg",
+"quando": "2026-12-07T09:31:13+00:00",
+"tipo": "nuovo",
+"titolo": "New 2535 08 SVNXN 01 Modular chassis socket, Cat. 5e, 8p8c (RJ45), upright, with full shielding, for printed circuit boards, surface mounting technology (SMT)",
+"url": "https://www.lumberg.com/en/products/product/2535+08+SVNXN+01"
+},
+{
+"cat": null,
+"fonte": "https://www.lumberg.com/en/products/range/datacom",
+"id": "0681a04886f4",
+"marchio": "Lumberg",
+"quando": "2026-12-07T09:31:13+00:00",
+"tipo": "nuovo",
+"titolo": "New 2535 08 SHNUN 01 Modular chassis socket, Cat. 5e, 8p8c (RJ45), angular, with full shielding and positioning pegs/retaining hooks, topside lock, for printed ",
+"url": "https://www.lumberg.com/en/products/product/2535+08+SHNUN+01"
+},
+{
+"cat": null,
+"fonte": "https://www.lumberg.com/en/products/range/datacom",
+"id": "77214e84d471",
+"marchio": "Lumberg",
+"quando": "2026-12-07T09:31:13+00:00",
+"tipo": "nuovo",
+"titolo": "New 2535 08 SHNDT 01 Modular chassis socket, Cat. 5e, 8p8c (RJ45), angular, with full shielding, positioning pegs/retaining hooks and outside shielding contacts",
+"url": "https://www.lumberg.com/en/products/product/2535+08+SHNDT+01"
+},
+{
+"cat": null,
+"fonte": "https://www.lumberg.com/en/products/range/datacom",
+"id": "bc1c93632e93",
+"marchio": "Lumberg",
+"quando": "2026-12-07T09:31:13+00:00",
+"tipo": "nuovo",
+"titolo": "New 2535 08 SHLUN 01 Modular chassis socket, Cat. 5e, 8p8c (RJ45), angular, with LEDs, full shielding and positioning pegs/retaining hooks, topside lock, for pr",
+"url": "https://www.lumberg.com/en/products/product/2535+08+SHLUN+01"
+},
+{
+"cat": null,
+"fonte": "https://www.lumberg.com/en/products/range/datacom",
+"id": "11697b4e7bb2",
+"marchio": "Lumberg",
+"quando": "2026-12-07T09:31:13+00:00",
+"tipo": "nuovo",
+"titolo": "New 2535 08 SHLUT 01 Modular chassis socket, Cat. 5e, 8p8c (RJ45), angular, with LEDs, full shielding, positioning pegs/retaining hooks and outside shielding co",
+"url": "https://www.lumberg.com/en/products/product/2535+08+SHLUT+01"
+},
+{
+"cat": null,
 "fonte": "https://www.termal.com.tr/sitemap.xml",
 "id": "61ff38c1a572",
 "marchio": "Termal",
@@ -32037,6 +32097,30 @@
 "assente": 0,
 "t": "2533 01 Protective cap for modular sockets (RJ45)"
 },
+"https://www.lumberg.com/en/products/product/2535+08+SHLUN+01": {
+"assente": 0,
+"t": "New 2535 08 SHLUN 01 Modular chassis socket, Cat. 5e, 8p8c (RJ45), angular, with LEDs, full shielding and positioning pegs/retaining hooks, topside lock, for pr"
+},
+"https://www.lumberg.com/en/products/product/2535+08+SHLUT+01": {
+"assente": 0,
+"t": "New 2535 08 SHLUT 01 Modular chassis socket, Cat. 5e, 8p8c (RJ45), angular, with LEDs, full shielding, positioning pegs/retaining hooks and outside shielding co"
+},
+"https://www.lumberg.com/en/products/product/2535+08+SHNDT+01": {
+"assente": 0,
+"t": "New 2535 08 SHNDT 01 Modular chassis socket, Cat. 5e, 8p8c (RJ45), angular, with full shielding, positioning pegs/retaining hooks and outside shielding contacts"
+},
+"https://www.lumberg.com/en/products/product/2535+08+SHNUN+01": {
+"assente": 0,
+"t": "New 2535 08 SHNUN 01 Modular chassis socket, Cat. 5e, 8p8c (RJ45), angular, with full shielding and positioning pegs/retaining hooks, topside lock, for printed "
+},
+"https://www.lumberg.com/en/products/product/2535+08+SVNXN+01": {
+"assente": 0,
+"t": "New 2535 08 SVNXN 01 Modular chassis socket, Cat. 5e, 8p8c (RJ45), upright, with full shielding, for printed circuit boards, surface mounting technology (SMT)"
+},
+"https://www.lumberg.com/en/products/product/2535+08+SVNXN+02": {
+"assente": 0,
+"t": "New 2535 08 SVNXN 02 Modular chassis socket, 8p8c (RJ45), upright, for printed circuit boards, surface mounting technology (SMT)"
+},
 "https://www.lumberg.com/en/products/product/2535+08+THLDN+01": {
 "assente": 0,
 "t": "New 2535 08 THLDN 01 Modular chassis socket, Cat. 5e, 8p8c (RJ45), angular, with LEDs, full shielding and positioning pegs/retaining hooks, lower side lock, for"
@@ -32309,6 +32393,7 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-news": {
+"g_lv0": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/company/news/news-entry/battery-contacts": {
 "assente": 0,
@@ -32383,6 +32468,7 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-prodotti": {
+"g_lv0": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/products/battery-contacts": {
 "assente": 0,
