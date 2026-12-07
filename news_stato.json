@@ -1,6 +1,126 @@
 {
 "eventi": [
 {
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "b90deada0fd8",
+"marchio": "Termal",
+"quando": "2026-12-07T06:01:18+00:00",
+"tipo": "nuovo",
+"titolo": "privacy notice",
+"url": "https://www.termal.com.tr/privacy-notice.html"
+},
+{
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "707a7e664476",
+"marchio": "Termal",
+"quando": "2026-12-07T06:01:18+00:00",
+"tipo": "nuovo",
+"titolo": "kvkk aydinlatma metni",
+"url": "https://www.termal.com.tr/kvkk-aydinlatma-metni.html"
+},
+{
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "c4a235d1ae29",
+"marchio": "Termal",
+"quando": "2026-12-07T06:01:18+00:00",
+"tipo": "nuovo",
+"titolo": "cookie notice",
+"url": "https://www.termal.com.tr/cookie-notice.html"
+},
+{
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "cbd703386eb3",
+"marchio": "Termal",
+"quando": "2026-12-07T06:01:18+00:00",
+"tipo": "nuovo",
+"titolo": "cerez aydinlatma metni",
+"url": "https://www.termal.com.tr/cerez-aydinlatma-metni.html"
+},
+{
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "34218ce9144c",
+"marchio": "Termal",
+"quando": "2026-12-07T06:01:18+00:00",
+"tipo": "nuovo",
+"titolo": "camera surveillance privacy notice",
+"url": "https://www.termal.com.tr/camera-surveillance-privacy-notice.html"
+},
+{
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "99d6bd5d079d",
+"marchio": "Termal",
+"quando": "2026-12-07T06:01:18+00:00",
+"tipo": "nuovo",
+"titolo": "kamera ile izleme aydinlatma metni",
+"url": "https://www.termal.com.tr/kamera-ile-izleme-aydinlatma-metni.html"
+},
+{
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "e14b16272432",
+"marchio": "Termal",
+"quando": "2026-12-07T06:01:18+00:00",
+"tipo": "nuovo",
+"titolo": "customer privacy notice",
+"url": "https://www.termal.com.tr/customer-privacy-notice.html"
+},
+{
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "a7a61e3f7f9b",
+"marchio": "Termal",
+"quando": "2026-12-07T06:01:18+00:00",
+"tipo": "nuovo",
+"titolo": "musteri aydinlatma metni",
+"url": "https://www.termal.com.tr/musteri-aydinlatma-metni.html"
+},
+{
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "fe64af8cccae",
+"marchio": "Termal",
+"quando": "2026-12-07T06:01:18+00:00",
+"tipo": "nuovo",
+"titolo": "supplier privacy notice",
+"url": "https://www.termal.com.tr/supplier-privacy-notice.html"
+},
+{
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "c5e99ce57bb0",
+"marchio": "Termal",
+"quando": "2026-12-07T06:01:18+00:00",
+"tipo": "nuovo",
+"titolo": "tedarikci aydinlatma metni",
+"url": "https://www.termal.com.tr/tedarikci-aydinlatma-metni.html"
+},
+{
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "56895b8ecf7b",
+"marchio": "Termal",
+"quando": "2026-12-07T06:01:18+00:00",
+"tipo": "nuovo",
+"titolo": "personal data protection policy",
+"url": "https://www.termal.com.tr/personal-data-protection-policy.html"
+},
+{
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "f4b80066369d",
+"marchio": "Termal",
+"quando": "2026-12-07T06:01:18+00:00",
+"tipo": "nuovo",
+"titolo": "kisisel verilerin korunmasi politikasi",
+"url": "https://www.termal.com.tr/kisisel-verilerin-korunmasi-politikasi.html"
+},
+{
 "cat": 14,
 "fonte": "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector/",
 "id": "b11f8640dea8",
@@ -48521,8 +48641,6 @@
 "visto": "2026-11-18T16:19:14+00:00"
 },
 "termal-sito": {
-"errore_dal": "2026-12-07T05:31:14+00:00",
-"errori": 1,
 "lv0": {
 "https://www.termal.com.tr/about-tr.html": {
 "assente": 0,
@@ -48532,6 +48650,14 @@
 "assente": 0,
 "t": "about"
 },
+"https://www.termal.com.tr/camera-surveillance-privacy-notice.html": {
+"assente": 0,
+"t": "camera surveillance privacy notice"
+},
+"https://www.termal.com.tr/cerez-aydinlatma-metni.html": {
+"assente": 0,
+"t": "cerez aydinlatma metni"
+},
 "https://www.termal.com.tr/contact-tr.html": {
 "assente": 0,
 "t": "contact tr"
@@ -48539,6 +48665,14 @@
 "https://www.termal.com.tr/contact.html": {
 "assente": 0,
 "t": "contact"
+},
+"https://www.termal.com.tr/cookie-notice.html": {
+"assente": 0,
+"t": "cookie notice"
+},
+"https://www.termal.com.tr/customer-privacy-notice.html": {
+"assente": 0,
+"t": "customer privacy notice"
 },
 "https://www.termal.com.tr/index-tr.html": {
 "assente": 0,
@@ -48548,13 +48682,37 @@
 "assente": 0,
 "t": "index"
 },
-"https://www.termal.com.tr/kvkk-en.html": {
+"https://www.termal.com.tr/kamera-ile-izleme-aydinlatma-metni.html": {
 "assente": 0,
+"t": "kamera ile izleme aydinlatma metni"
+},
+"https://www.termal.com.tr/kisisel-verilerin-korunmasi-politikasi.html": {
+"assente": 0,
+"t": "kisisel verilerin korunmasi politikasi"
+},
+"https://www.termal.com.tr/kvkk-aydinlatma-metni.html": {
+"assente": 0,
+"t": "kvkk aydinlatma metni"
+},
+"https://www.termal.com.tr/kvkk-en.html": {
+"assente": 1,
 "t": "kvkk en"
 },
 "https://www.termal.com.tr/kvkk.html": {
-"assente": 0,
+"assente": 1,
 "t": "kvkk"
+},
+"https://www.termal.com.tr/musteri-aydinlatma-metni.html": {
+"assente": 0,
+"t": "musteri aydinlatma metni"
+},
+"https://www.termal.com.tr/personal-data-protection-policy.html": {
+"assente": 0,
+"t": "personal data protection policy"
+},
+"https://www.termal.com.tr/privacy-notice.html": {
+"assente": 0,
+"t": "privacy notice"
 },
 "https://www.termal.com.tr/products-tr.html": {
 "assente": 0,
@@ -48571,6 +48729,14 @@
 "https://www.termal.com.tr/references.html": {
 "assente": 0,
 "t": "references"
+},
+"https://www.termal.com.tr/supplier-privacy-notice.html": {
+"assente": 0,
+"t": "supplier privacy notice"
+},
+"https://www.termal.com.tr/tedarikci-aydinlatma-metni.html": {
+"assente": 0,
+"t": "tedarikci aydinlatma metni"
 }
 },
 "msg": "HTTP 404",
