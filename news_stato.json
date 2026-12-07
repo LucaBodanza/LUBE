@@ -3,6 +3,26 @@
 {
 "cat": null,
 "fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "61ff38c1a572",
+"marchio": "Termal",
+"quando": "2026-12-07T07:01:23+00:00",
+"tipo": "tolto",
+"titolo": "kvkk en",
+"url": "https://www.termal.com.tr/kvkk-en.html"
+},
+{
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
+"id": "52d373d32a17",
+"marchio": "Termal",
+"quando": "2026-12-07T07:01:23+00:00",
+"tipo": "tolto",
+"titolo": "kvkk",
+"url": "https://www.termal.com.tr/kvkk.html"
+},
+{
+"cat": null,
+"fonte": "https://www.termal.com.tr/sitemap.xml",
 "id": "b90deada0fd8",
 "marchio": "Termal",
 "quando": "2026-12-07T06:01:18+00:00",
@@ -48693,14 +48713,6 @@
 "https://www.termal.com.tr/kvkk-aydinlatma-metni.html": {
 "assente": 0,
 "t": "kvkk aydinlatma metni"
-},
-"https://www.termal.com.tr/kvkk-en.html": {
-"assente": 2,
-"t": "kvkk en"
-},
-"https://www.termal.com.tr/kvkk.html": {
-"assente": 2,
-"t": "kvkk"
 },
 "https://www.termal.com.tr/musteri-aydinlatma-metni.html": {
 "assente": 0,
