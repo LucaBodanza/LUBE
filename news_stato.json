@@ -2310,6 +2310,19 @@
 "cat": null,
 "data": "2026-07-31T11:24:04+00:00",
 "fonte": "https://www.an-el.com.tr/feed/",
+"id": "ec7e4de7df90",
+"iniziale": false,
+"marchio": "AN.EL",
+"quando": "2026-12-08T13:40:18+00:00",
+"testo": "An-El Kimdir, Ne İş Yapar? An-El Anahtar ve Elektrikli Ev Aletleri San. A.Ş., 1972’den beri beyaz eşya ve ev aletleri için elektromekanik anahtar ve gösterge lambası üreten bir Türk sanayi kuruluşudur. Üretim tesisi İstanbul Tuzla’dadır ve ",
+"tipo": "comunicato",
+"titolo": "An-El Kimdir, Ne İş Yapar?",
+"url": "https://www.an-el.com.tr/an-el-kimdir-ne-is-yapar/"
+},
+{
+"cat": null,
+"data": "2026-07-31T11:24:04+00:00",
+"fonte": "https://www.an-el.com.tr/feed/",
 "id": "4655add188f5",
 "iniziale": true,
 "marchio": "AN.EL",
@@ -30801,6 +30814,7 @@
 "msg": "TimeoutError: The read operation timed out",
 "visti": [
 "https://www.an-el.com.tr/an-el-firmasina-nasil-ulasilir-urun-cesitliligi-ve-iletisim/",
+"https://www.an-el.com.tr/an-el-kimdir-ne-is-yapar/",
 "https://www.an-el.com.tr/an-el-urunleri/",
 "https://www.an-el.com.tr/anel-kimdir-elektromekanik-sektorunun-koklu-markasi/",
 "https://www.an-el.com.tr/anel-kimdir-ne-is-yapar/",
