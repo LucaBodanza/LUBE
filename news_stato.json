@@ -22300,8 +22300,6 @@
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "gruner-sito": {
-"errore_dal": "2026-12-09T19:01:29+00:00",
-"errori": 1,
 "lv0": {
 "https://www.gruner.de/datenschutzerklaerung": {
 "assente": 0,
@@ -48898,7 +48896,7 @@
 },
 "termal-sito": {
 "errore_dal": "2026-12-09T14:31:25+00:00",
-"errori": 11,
+"errori": 12,
 "lv0": {
 "https://www.termal.com.tr/about-tr.html": {
 "assente": 0,
