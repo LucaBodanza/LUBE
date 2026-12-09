@@ -3,6 +3,16 @@
 {
 "cat": null,
 "fonte": "https://www.fsp-group.com/sitemap.xml",
+"id": "3f54bb640af4",
+"marchio": "FSP",
+"quando": "2026-12-09T22:02:12+00:00",
+"tipo": "tolto",
+"titolo": "index",
+"url": "https://www.fsp-group.com/en/microsite/edge_ai/index.html"
+},
+{
+"cat": null,
+"fonte": "https://www.fsp-group.com/sitemap.xml",
 "id": "e524c5851329",
 "marchio": "FSP",
 "quando": "2026-12-09T20:01:23+00:00",
@@ -19760,10 +19770,6 @@
 },
 "https://www.fsp-group.com/en/microsite/edge-computing/index.html": {
 "assente": 0,
-"t": "index"
-},
-"https://www.fsp-group.com/en/microsite/edge_ai/index.html": {
-"assente": 2,
 "t": "index"
 },
 "https://www.fsp-group.com/en/microsite/gaming/index.html": {
