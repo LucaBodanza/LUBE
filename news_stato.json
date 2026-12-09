@@ -18569,7 +18569,7 @@
 "t": "FOX12-FM-USB · 1898872"
 },
 "https://www.friwo-shop.de/FOX12-FM/1898776": {
-"assente": 0,
+"assente": 1,
 "t": "FOX12-FM · 1898776"
 },
 "https://www.friwo-shop.de/FOX12-FM/1898777": {
@@ -19197,7 +19197,7 @@
 "t": "PD30-X · 20004817"
 },
 "https://www.friwo-shop.de/PD30-X/20004818": {
-"assente": 0,
+"assente": 1,
 "t": "PD30-X · 20004818"
 },
 "https://www.friwo-shop.de/PD30-X/20004820": {
@@ -19277,7 +19277,7 @@
 "t": "Primaeradapter FOX System UK · 1855854"
 },
 "https://www.friwo-shop.de/Primaeradapter-FOX-System-US-JPN/1847533": {
-"assente": 0,
+"assente": 1,
 "t": "Primaeradapter FOX System US JPN · 1847533"
 },
 "https://www.friwo-shop.de/Primaeradapter-FOX-System-US-JPN/1847554": {
@@ -48878,7 +48878,7 @@
 },
 "termal-sito": {
 "errore_dal": "2026-12-09T14:31:25+00:00",
-"errori": 2,
+"errori": 3,
 "lv0": {
 "https://www.termal.com.tr/about-tr.html": {
 "assente": 0,
