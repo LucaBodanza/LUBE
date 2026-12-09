@@ -3,6 +3,36 @@
 {
 "cat": null,
 "fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "ab5ad7ec1fce",
+"marchio": "FRIWO",
+"quando": "2026-12-09T16:01:36+00:00",
+"tipo": "tolto",
+"titolo": "FOX12-FM · 1898776",
+"url": "https://www.friwo-shop.de/FOX12-FM/1898776"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "ea0695fe47f8",
+"marchio": "FRIWO",
+"quando": "2026-12-09T16:01:36+00:00",
+"tipo": "tolto",
+"titolo": "PD30-X · 20004818",
+"url": "https://www.friwo-shop.de/PD30-X/20004818"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "004dc810323f",
+"marchio": "FRIWO",
+"quando": "2026-12-09T16:01:36+00:00",
+"tipo": "tolto",
+"titolo": "Primaeradapter FOX System US JPN · 1847533",
+"url": "https://www.friwo-shop.de/Primaeradapter-FOX-System-US-JPN/1847533"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
 "id": "3bc038398988",
 "marchio": "FRIWO",
 "quando": "2026-12-07T15:31:11+00:00",
@@ -18568,10 +18598,6 @@
 "assente": 0,
 "t": "FOX12-FM-USB · 1898872"
 },
-"https://www.friwo-shop.de/FOX12-FM/1898776": {
-"assente": 2,
-"t": "FOX12-FM · 1898776"
-},
 "https://www.friwo-shop.de/FOX12-FM/1898777": {
 "assente": 0,
 "t": "FOX12-FM · 1898777"
@@ -19196,10 +19222,6 @@
 "assente": 0,
 "t": "PD30-X · 20004817"
 },
-"https://www.friwo-shop.de/PD30-X/20004818": {
-"assente": 2,
-"t": "PD30-X · 20004818"
-},
 "https://www.friwo-shop.de/PD30-X/20004820": {
 "assente": 0,
 "t": "PD30-X · 20004820"
@@ -19275,10 +19297,6 @@
 "https://www.friwo-shop.de/Primaeradapter-FOX-System-UK/1855854": {
 "assente": 0,
 "t": "Primaeradapter FOX System UK · 1855854"
-},
-"https://www.friwo-shop.de/Primaeradapter-FOX-System-US-JPN/1847533": {
-"assente": 2,
-"t": "Primaeradapter FOX System US JPN · 1847533"
 },
 "https://www.friwo-shop.de/Primaeradapter-FOX-System-US-JPN/1847554": {
 "assente": 0,
@@ -48878,7 +48896,7 @@
 },
 "termal-sito": {
 "errore_dal": "2026-12-09T14:31:25+00:00",
-"errori": 4,
+"errori": 5,
 "lv0": {
 "https://www.termal.com.tr/about-tr.html": {
 "assente": 0,
