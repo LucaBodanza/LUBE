@@ -48877,6 +48877,8 @@
 "visto": "2026-11-18T16:19:14+00:00"
 },
 "termal-sito": {
+"errore_dal": "2026-12-09T14:31:25+00:00",
+"errori": 1,
 "lv0": {
 "https://www.termal.com.tr/about-tr.html": {
 "assente": 0,
@@ -48967,7 +48969,7 @@
 "t": "tedarikci aydinlatma metni"
 }
 },
-"msg": "HTTP 404",
+"msg": "URLError: <urlopen error timed out>",
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "ur-sito": {
