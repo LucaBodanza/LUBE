@@ -726,3 +726,10 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .sf-piede { padding-left: max(14px, env(safe-area-inset-left)); padding-right: max(14px, env(safe-area-inset-right)); }
   .sf-freccia.sx { left: max(12px, env(safe-area-inset-left)); } .sf-freccia.dx { right: max(12px, env(safe-area-inset-right)); }
 }
+/* R2-bis: Cerca codice con il telefono in orizzontale: intestazione compatta, filtri limitati, più spazio alla lista */
+@media (max-height: 520px) {
+  #cerca { padding-top: 64px; }
+  .cc-testa > div:first-child { display: none; }
+  .cc-testa { padding: 4px 0 10px; }
+  #ccFiltri { max-height: 84px; padding-bottom: 8px; }
+}
