@@ -4,7 +4,7 @@
 // Entrando nelle aree non si ripete nessuna animazione: cambia solo il colore della linea sotto il logo.
 // Con «riduci movimento» attivo nel sistema il logo compare già fatto.
 
-export const NOME = { testo: 'NEXUS', letture: ['Next generation', 'All of us'], firma: 'An official product of ELSAP S.p.A – Copyright 2026' };
+export const NOME = { testo: 'NEXUS', letture: ['Next generation', 'All of us'], firma: '© 2026 ELSAP S.p.A. – Tutti i diritti riservati' };
 const REPARTI = ['Commerciale', 'Back office', 'Acquisti', 'Logistica', 'Amministrazione', 'Marketing', 'Cataloghi', 'Brand & Dev'];
 const AREE = { libreria: '#2A9BE3', commerciale: '#2BC4A0', operations: '#F2A33A' };   // colori di web/schemi/moduli.json
 
