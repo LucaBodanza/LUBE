@@ -2,6 +2,16 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "52a801b6b9c4",
+"marchio": "E-SWITCH",
+"quando": "2026-12-10T23:31:15+00:00",
+"tipo": "nuovo",
+"titolo": "5-WAYS-BOATBUILDERS-CAN-USE-PROGRAMMABLE-SWITCHES-ON-AN-NMEA-2000-NETWORK",
+"url": "https://www.e-switch.com/news-events/blog/5-ways-boatbuilders-can-use-programmable-switches-on-an-nmea-2000-network"
+},
+{
+"cat": null,
 "fonte": "https://www.friwo-shop.de/sitemap.xml",
 "id": "2720da291d4a",
 "marchio": "FRIWO",
@@ -16219,6 +16229,10 @@
 },
 "e-switch-news": {
 "lv0": {
+"https://www.e-switch.com/news-events/blog/5-ways-boatbuilders-can-use-programmable-switches-on-an-nmea-2000-network": {
+"assente": 0,
+"t": "5-WAYS-BOATBUILDERS-CAN-USE-PROGRAMMABLE-SWITCHES-ON-AN-NMEA-2000-NETWORK"
+},
 "https://www.e-switch.com/news-events/blog/application-stories/switch-for-flashlight-switches-tail-side-tactile-pushbutton-led": {
 "assente": 0,
 "t": "switch for flashlight switches tail side tactile pushbutton led"
@@ -16260,7 +16274,7 @@
 "t": "16MM-PUSHBUTTON-SWITCH-MOMENTARY-LATCHING-LED-PILOT-LIGHT-PANEL-MOUNT"
 },
 "https://www.e-switch.com/news-events/blog/sales-tools/19mm-pushbutton-switch-panel-mount-momentary-latching": {
-"assente": 0,
+"assente": 1,
 "t": "19MM-PUSHBUTTON-SWITCH-PANEL-MOUNT-MOMENTARY-LATCHING"
 },
 "https://www.e-switch.com/news-events/blog/sales-tools/6mm-tactile-switch-smt-smd-tht-tact-6-mm-x-6-mm": {
