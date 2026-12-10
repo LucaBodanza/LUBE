@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ELSAP NEXUS — ELSAP</title>
+<title>ELSAP NEXUS</title>
 <link rel="icon" href="web/img/icona_192.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="web/img/icona_512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="web/img/icona_180.png">
 <meta name="theme-color" content="#0A1017">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -22,9 +22,10 @@
 <link rel="stylesheet" href="web/ordini.css">
 </head>
 <body>
+<noscript><p style="position:fixed;inset:auto 0 0 0;z-index:9999;margin:0;padding:16px;background:#fff;color:#000;font:16px sans-serif;text-align:center">ELSAP NEXUS richiede JavaScript attivo. Attivalo nel browser e ricarica la pagina.</p></noscript>
 <script>window.ELSAP_WEB = { versione: "1.2.0", dati: "2026.12.1", riservata: true };</script>
-<canvas id="scena"></canvas>
-<div id="grana"></div>
+<canvas id="scena" aria-hidden="true"></canvas>
+<div id="grana" aria-hidden="true"></div>
 
 <!-- INTRO -->
 <section id="intro" class="vista attiva">
@@ -32,19 +33,19 @@
     <div class="intro-tit" id="introTit" role="img" aria-label="ELSAP NEXUS"></div>
     <div class="intro-sub">© 2026 ELSAP S.p.A. – Tutti i diritti riservati</div>
   </div>
-  <button class="salta" id="salta">Entra →</button>
+  <button type="button" class="salta" id="salta">Entra →</button>
 </section>
 
 <!-- BARRA -->
 <header id="barra">
-  <button class="marchio" id="vaiHome" title="Moduli">
+  <button type="button" class="marchio" id="vaiHome" title="Moduli">
     <span class="logo" data-svg="logo"></span><span class="sep"></span><span class="app" id="appNome" role="img" aria-label="ELSAP NEXUS">NEXUS</span>
   </button>
-  <nav class="briciole" id="briciole"></nav>
+  <nav class="briciole" id="briciole" aria-label="Percorso"></nav>
   <div class="dx">
-    <button class="navb tv-nav" data-trova><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg>Trova <span class="tv-k"></span></button><button class="navb" data-mappa>Mappa</button><button class="navb nw-nav" data-news>News<b class="nw-n" hidden></b></button><button class="navb" id="nCerca">Cerca codice</button><button class="navb" id="nAI">Interrogatore</button>
-    <button class="chip" id="grafica" title="Qualità grafica: automatica, leggera o piena"></button>
-    <span class="chip" id="statoDb">database</span>
+    <button type="button" class="navb tv-nav" data-trova><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg>Trova <span class="tv-k"></span></button><button type="button" class="navb" data-mappa>Mappa</button><button type="button" class="navb nw-nav" data-news>News<b class="nw-n" hidden></b></button><button type="button" class="navb" id="nCerca">Cerca codice</button><button type="button" class="navb" id="nAI">Interrogatore</button>
+    <button type="button" class="chip" id="grafica" title="Qualità grafica: automatica, leggera o piena"></button>
+    <span class="chip" id="statoDb" role="status">database</span>
     <span class="chip mono" id="orologio"></span>
   </div>
 </header>
@@ -74,11 +75,11 @@
   <div class="home-testo">
     <span class="pill cool">Area 01</span>
     <h1>Libreria Tecnica</h1>
-    <p class="en">Tutti i cataloghi tecnici in un posto solo<br><span class="muted">Technical Library</span></p>
+    <p class="en">Tutti i cataloghi tecnici in un posto solo<br><span class="muted" lang="en">Technical Library</span></p>
     <div class="numeri" id="numeri"></div>
-    <button class="tv-barra" data-trova><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg><span>Cosa stai cercando? Catalogo, sezione, codice…</span><kbd class="tv-k"></kbd></button>
+    <button type="button" class="tv-barra" data-trova><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg><span>Cosa stai cercando? Catalogo, sezione, codice…</span><kbd class="tv-k"></kbd></button>
     <p class="tv-aiuto">Non sai dove si trova? Scrivi qualsiasi cosa: ti indico comparto, catalogo e pagina.</p>
-    <div class="home-az"><button class="btn ghost" data-mappa>Mappa dei cataloghi</button><button class="btn ghost nw-home" data-news>News<b class="nw-n" hidden></b></button><button class="btn ghost" id="hCerca">Cerca codice</button><button class="btn ghost" id="hAI">Interrogatore</button></div>
+    <div class="home-az"><button type="button" class="btn ghost" data-mappa>Mappa dei cataloghi</button><button type="button" class="btn ghost nw-home" data-news>News<b class="nw-n" hidden></b></button><button type="button" class="btn ghost" id="hCerca">Cerca codice</button><button type="button" class="btn ghost" id="hAI">Interrogatore</button></div>
   </div>
   <div class="comparti-wrap">
     <div class="scaffale-testa"><span class="lab">I comparti · Product areas</span><span class="lab muted" id="compartiInfo"></span></div>
@@ -91,7 +92,7 @@
   <div class="lb-testa" id="lbTesta"></div>
   <div class="scaffale-wrap">
     <div class="scaffale-testa"><span class="lab">La libreria · The library</span><span class="lab muted" id="scaffaleInfo"></span>
-      <div class="frecce"><button id="scSx" aria-label="indietro">←</button><button id="scDx" aria-label="avanti">→</button></div></div>
+      <div class="frecce"><button type="button" id="scSx" aria-label="indietro">←</button><button type="button" id="scDx" aria-label="avanti">→</button></div></div>
     <div class="scaffale" id="scaffale"></div>
   </div>
 </section>
@@ -100,7 +101,7 @@
 <section id="mappa" class="vista">
   <div class="mp-testa">
     <div><span class="pill cool">Mappa</span><h2>Dove si trova cosa</h2><p class="muted">Tutti i comparti, i cataloghi e le loro sezioni. Tocca un catalogo per aprirlo, il numero accanto per vederne le sezioni.</p></div>
-    <input id="mpFiltro" placeholder="Filtra la mappa · es. M12, Ethernet, valvole…" autocomplete="off">
+    <input id="mpFiltro" aria-label="Filtra la mappa" placeholder="Filtra la mappa · es. M12, Ethernet, valvole…" autocomplete="off">
   </div>
   <div class="mp-colonne" id="mpColonne"></div>
 </section>
@@ -123,22 +124,22 @@
 <!-- SFOGLIA -->
 <section id="sfoglia" class="vista">
   <div class="sf-barra">
-    <button class="btn ghost" id="sfIndietro">← Indietro</button>
+    <button type="button" class="btn ghost" id="sfIndietro">← Indietro</button>
     <div class="sf-tit" id="sfTit"></div>
     <div class="sf-ctrl">
-      <select id="sfIndice" title="Vai alla sezione"></select>
-      <input id="sfCerca" placeholder="Codice articolo o pagina…" autocomplete="off">
+      <select id="sfIndice" title="Vai alla sezione" aria-label="Vai alla sezione"></select>
+      <input id="sfCerca" aria-label="Codice articolo o pagina" placeholder="Codice articolo o pagina…" autocomplete="off">
       <span class="mono" id="sfPag">—</span>
-      <a class="btn ghost" id="sfPdf" target="_blank">PDF ↗</a>
+      <a class="btn ghost" id="sfPdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
     </div>
   </div>
   <div class="sf-palco" id="sfPalco">
-    <button class="sf-freccia sx" id="sfPrev" aria-label="pagina precedente">‹</button>
+    <button type="button" class="sf-freccia sx" id="sfPrev" aria-label="pagina precedente">‹</button>
     <div class="libro" id="libro"></div>
-    <button class="sf-freccia dx" id="sfNext" aria-label="pagina successiva">›</button>
-    <div class="sf-carica" id="sfCarica"><div class="spinner"></div><span>Apro il catalogo…</span></div>
+    <button type="button" class="sf-freccia dx" id="sfNext" aria-label="pagina successiva">›</button>
+    <div class="sf-carica" id="sfCarica" role="status"><div class="spinner"></div><span>Apro il catalogo…</span></div>
   </div>
-  <div class="sf-piede"><input type="range" id="sfScorri" min="0" max="1" value="0"><span class="lab" id="sfScorriLab"></span></div>
+  <div class="sf-piede"><input type="range" id="sfScorri" aria-label="Scorri le pagine" min="0" max="1" value="0"><span class="lab" id="sfScorriLab"></span></div>
 </section>
 
 <!-- SOTTO-CATALOGHI -->
@@ -147,8 +148,8 @@
     <div><span class="pill cool">Sotto-cataloghi</span><h2 id="soTit"></h2><p class="muted" id="soSub"></p></div>
     <div class="so-filtri">
       <div class="seg" id="soGas"></div>
-      <input id="soCerca" placeholder="Cerca…" autocomplete="off">
-      <select id="soOrd"><option value="ord">Ordine del catalogo</option><option value="nome">Nome</option><option value="pag">Pagine ↓</option></select>
+      <input id="soCerca" aria-label="Cerca nei sotto-cataloghi" placeholder="Cerca…" autocomplete="off">
+      <select id="soOrd" aria-label="Ordina"><option value="ord">Ordine del catalogo</option><option value="nome">Nome</option><option value="pag">Pagine ↓</option></select>
     </div>
   </div>
   <div class="griglia" id="soGriglia"></div>
@@ -158,7 +159,7 @@
 <section id="cerca" class="vista">
   <div class="cc-testa">
     <div><span class="pill cool">Cerca codice</span><h2>Trova il codice giusto</h2></div>
-    <div class="cc-campo"><input id="ccTesto" placeholder="Codice, sigla o parole · es. SAL-12, 934888100, M12 femmina 90°" autocomplete="off" spellcheck="false"><div id="ccConta"></div></div>
+    <div class="cc-campo"><input id="ccTesto" aria-label="Cerca codice" placeholder="Codice, sigla o parole · es. SAL-12, 934888100, M12 femmina 90°" autocomplete="off" spellcheck="false"><div id="ccConta"></div></div>
   </div>
   <div class="cc-corpo"><aside id="ccFiltri"></aside><div id="ccLista"></div></div>
   <div id="ccScelti"></div>
@@ -170,13 +171,13 @@
     <span class="pill cool">Interrogatore</span>
     <h2>Descrivi cosa ti serve</h2>
     <p class="muted">Scrivi con parole tue, anche senza conoscere codici e sigle: l'app interpreta la richiesta, la incrocia con tutti i cataloghi e ti fa le domande che servono per arrivare al prodotto. Funziona senza rete.</p>
-    <div class="ai-campo"><textarea id="aiTesto" rows="2" placeholder="es. connettore M12 a cablare, 5 poli, femmina a 90°, schermato" spellcheck="false"></textarea><button class="btn" id="aiVai">Cerca →</button></div>
+    <div class="ai-campo"><textarea id="aiTesto" aria-label="Descrivi cosa ti serve" rows="2" placeholder="es. connettore M12 a cablare, 5 poli, femmina a 90°, schermato" spellcheck="false"></textarea><button type="button" class="btn" id="aiVai">Cerca →</button></div>
     <div id="aiEsempi"><span class="lab">Prova con</span>
-      <button>connettore M12 a cablare 5 poli femmina a 90 gradi</button>
-      <button>cavo per sensore M8 3 poli, 5 metri</button>
-      <button>presa da pannello per rete ethernet, impermeabile</button>
-      <button>connettore per elettrovalvola con cavo</button>
-      <button>alimentazione 7/8 maschio diritto</button></div>
+      <button type="button">connettore M12 a cablare 5 poli femmina a 90 gradi</button>
+      <button type="button">cavo per sensore M8 3 poli, 5 metri</button>
+      <button type="button">presa da pannello per rete ethernet, impermeabile</button>
+      <button type="button">connettore per elettrovalvola con cavo</button>
+      <button type="button">alimentazione 7/8 maschio diritto</button></div>
     <div id="aiEsito"></div>
   </div>
 </section>
@@ -184,13 +185,13 @@
 <!-- TROVA (stile Spotlight) -->
 <div id="trova" hidden><div class="tv-velo"></div>
   <div class="tv-pan" role="dialog" aria-label="Trova">
-    <div class="tv-campo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg><input id="tvTesto" placeholder="Cerca un catalogo, una sezione, un codice… o descrivi cosa ti serve" autocomplete="off" spellcheck="false"><kbd>esc</kbd></div>
+    <div class="tv-campo"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg><input id="tvTesto" aria-label="Trova" placeholder="Cerca un catalogo, una sezione, un codice… o descrivi cosa ti serve" autocomplete="off" spellcheck="false"><kbd>esc</kbd></div>
     <div class="tv-ris" id="tvRis" role="listbox"></div>
     <div class="tv-piede"><span><kbd>↑</kbd><kbd>↓</kbd> scegli</span><span><kbd>↵</kbd> apri</span><span><kbd id="tvTasto"></kbd> da ogni pagina</span></div>
   </div>
 </div>
 <div id="velo"></div>
-<div id="toast"></div>
+<div id="toast" role="status" aria-live="polite"></div>
 <script type="module" src="web/accesso.js"></script>
 </body>
 </html>
