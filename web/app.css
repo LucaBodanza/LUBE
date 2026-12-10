@@ -720,3 +720,9 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 }
 /* Fase R6: in Sfoglia lo scorrimento orizzontale del dito va allo script (gira pagina); verticale e zoom restano al browser */
 #libro { touch-action: pan-y pinch-zoom; }
+/* Fase R3: telefono in orizzontale, il notch non copre barra, frecce e cursore di Sfoglia */
+@media (max-height: 520px) {
+  .sf-barra { padding-left: max(14px, env(safe-area-inset-left)); padding-right: max(14px, env(safe-area-inset-right)); }
+  .sf-piede { padding-left: max(14px, env(safe-area-inset-left)); padding-right: max(14px, env(safe-area-inset-right)); }
+  .sf-freccia.sx { left: max(12px, env(safe-area-inset-left)); } .sf-freccia.dx { right: max(12px, env(safe-area-inset-right)); }
+}
