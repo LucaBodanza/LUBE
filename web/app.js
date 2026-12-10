@@ -477,8 +477,9 @@ function vita() {   // la finestra-app tiene acceso il server; alla chiusura lo 
   $('#vaiHome').onclick = () => { S.storia = []; vai('dashboard', { push: false }); };
   document.querySelector('[data-svg="logo"]').innerHTML = await svg('logo');
   avviaCerca({ S, WEB, toast, vai, sfoglia });
-  for (const id of ['#hCerca', '#nCerca']) $(id).onclick = () => apriCerca();
-  for (const id of ['#hAI', '#nAI']) $(id).onclick = () => apriAI();
+  // un solo ascoltatore per i pulsanti con data-azione (vale anche per quelli creati dopo)
+  const AZIONI = { cerca: () => apriCerca(), ai: () => apriAI() };
+  document.addEventListener('click', e => { const b = e.target.closest('[data-azione]'); if (b && AZIONI[b.dataset.azione]) AZIONI[b.dataset.azione](); });
   sfogliaEventi(); stato(); orologio(); setInterval(orologio, 30000); vita();
   avviaTrova({ S, vai, vaiA, toast, apriCerca, apriAI });
   const listino = avviaListino({ S, vai, vaiA, toast, indiceCodici, indietro });
