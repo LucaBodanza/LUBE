@@ -32563,6 +32563,7 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-news": {
+"g_lv0": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/company/news/news-entry/battery-contacts": {
 "assente": 0,
@@ -32637,6 +32638,7 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-prodotti": {
+"g_lv0": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/products/battery-contacts": {
 "assente": 0,
