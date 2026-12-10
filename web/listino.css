@@ -12,12 +12,12 @@
 .ls-t { width: 100%; border-collapse: collapse; font-size: 14px; }
 .ls-t th { text-align: left; font-family: "Plex Mono", monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink2); padding: 10px 12px; border-bottom: 1px solid var(--line2); white-space: nowrap; }
 .ls-t td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
-.ls-t tr:hover td { background: var(--bg1); }
+@media (hover: hover) { .ls-t tr:hover td { background: var(--bg1); } }
 .ls-t .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .ls-t .cod { font-family: "Plex Mono", monospace; font-weight: 500; white-space: nowrap; }
 .ls-pag, .ls-mod { font-family: "Plex Mono", monospace; font-size: 11px; background: transparent; color: var(--cool); border: 1px solid var(--line2); border-radius: 6px; padding: 2px 8px; margin-left: 6px; }
 .ls-mod { color: var(--ink2); margin: 0; }
-.ls-pag:hover, .ls-mod:hover { border-color: var(--accent); color: var(--ink); }
+@media (hover: hover) { .ls-pag:hover, .ls-mod:hover { border-color: var(--accent); color: var(--ink); } }
 .ls-vuoto { padding: 9vh 0; text-align: center; color: var(--ink2); line-height: 1.8; }
 .ls-altri { margin: 18px 0 4px; }
 
@@ -38,6 +38,7 @@
 
 button.md-tessera { text-align: left; font: inherit; color: inherit; width: 100%; }
 .md-tessera.attiva { border-style: solid; cursor: pointer; transition: transform .25s var(--ease), border-color .2s; }
-.md-tessera.attiva:hover, .md-tessera.attiva:focus-visible { transform: translateY(-3px); border-color: var(--bx, var(--accent)); outline: none; }
+.md-tessera.attiva:focus-visible { transform: translateY(-3px); border-color: var(--bx, var(--accent)); outline: none; }
+@media (hover: hover) { .md-tessera.attiva:hover { transform: translateY(-3px); border-color: var(--bx, var(--accent)); outline: none; } }
 .md-tessera.attiva .lab { color: var(--ok); }
 @media (max-width: 760px) { #listino { padding: 78px 14px 6vh; } .ls-az .btn { flex: 1 1 auto; justify-content: center; } }

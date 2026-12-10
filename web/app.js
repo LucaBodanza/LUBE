@@ -360,6 +360,7 @@ function sfogliaEventi() {
   // dito: scorri a sinistra / destra per girare pagina
   let tx = null, ty = 0;
   $('#libro').addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') { tx = e.clientX; ty = e.clientY; } });
+  $('#libro').addEventListener('pointercancel', () => { tx = null; });
   $('#libro').addEventListener('pointerup', e => {
     if (tx === null) return;
     const dx = e.clientX - tx, dy = e.clientY - ty; tx = null;

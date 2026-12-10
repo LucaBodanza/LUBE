@@ -14,7 +14,7 @@
 .of-righe { max-width: 1400px; margin: 18px auto 0; overflow-x: auto; }
 .of-t td { vertical-align: middle; }
 .of-t input { width: 100%; min-width: 80px; background: transparent; border: 1px solid transparent; border-radius: 7px; padding: 6px 8px; font: inherit; font-size: 14px; color: var(--ink); outline: none; }
-.of-t input:hover:not(:disabled) { border-color: var(--line2); } .of-t input:focus { border-color: var(--accent); background: var(--bg2); }
+@media (hover: hover) { .of-t input:hover:not(:disabled) { border-color: var(--line2); } } .of-t input:focus { border-color: var(--accent); background: var(--bg2); }
 .of-t input.cod { font-family: "Plex Mono", monospace; min-width: 120px; }
 .of-t input.n { text-align: right; width: 84px; min-width: 70px; font-variant-numeric: tabular-nums; }
 .of-t input.nota { display: block; margin-top: 3px; font-size: 12px; color: var(--ink2); padding: 3px 8px; }
@@ -26,7 +26,8 @@
 .of-cerca input:focus { border-color: var(--accent); }
 .of-ris { position: absolute; z-index: 5; left: 0; right: 0; top: calc(100% + 4px); background: var(--bg1); border: 1px solid var(--line2); border-radius: 10px; overflow: hidden; box-shadow: 0 18px 40px -16px #000; }
 .of-ris button { display: grid; grid-template-columns: 120px 1fr auto; gap: 12px; width: 100%; text-align: left; background: none; border: 0; padding: 9px 14px; font-size: 13px; color: var(--ink); border-bottom: 1px solid var(--line); }
-.of-ris button:hover, .of-ris button:focus-visible { background: var(--bg2); outline: none; }
+.of-ris button:focus-visible { background: var(--bg2); outline: none; }
+@media (hover: hover) { .of-ris button:hover { background: var(--bg2); outline: none; } }
 .of-ris b { font-family: "Plex Mono", monospace; font-weight: 500; } .of-ris span { color: var(--ink2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .of-ris i { font-style: normal; color: var(--cool); }
 .vuoto-ris { padding: 12px 14px; color: var(--ink2); font-size: 13px; }
 

@@ -26,9 +26,11 @@
   opacity: 0; transform: translateY(16px); animation: acSu .7s var(--ease) calc(.15s + var(--d)) forwards; }
 .ac-p b { font-weight: 500; font-size: 16px; color: var(--ink2); margin-top: 6px; transition: color .2s; }
 .ac-p .lab { font-size: 10px; color: var(--muted); letter-spacing: .08em; line-height: 1.4; }
-.ac-p:hover b, .ac-p:focus-visible b { color: var(--ink); }
+.ac-p:focus-visible b { color: var(--ink); }
+@media (hover: hover) { .ac-p:hover b { color: var(--ink); } }
 .ac-p .ac-av { width: 100%; transition: transform .35s var(--ease), box-shadow .25s; }
-.ac-p:hover .ac-av, .ac-p:focus-visible .ac-av { transform: scale(1.05); box-shadow: 0 0 0 3px var(--ink), 0 18px 40px rgba(0, 0, 0, .45); }
+.ac-p:focus-visible .ac-av { transform: scale(1.05); box-shadow: 0 0 0 3px var(--ink), 0 18px 40px rgba(0, 0, 0, .45); }
+@media (hover: hover) { .ac-p:hover .ac-av { transform: scale(1.05); box-shadow: 0 0 0 3px var(--ink), 0 18px 40px rgba(0, 0, 0, .45); } }
 .ac-p:focus-visible { outline: none; }
 @keyframes acSu { to { opacity: 1; transform: none; } }
 
@@ -61,7 +63,7 @@
   letter-spacing: .04em; outline: none; transition: border-color .2s, box-shadow .2s; }
 .ac-campo input:focus { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(42, 155, 227, .18); }
 .ac-occhio { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); background: none; border: 0; color: var(--muted); font-size: 16px; padding: 8px; }
-.ac-occhio:hover { color: var(--ink); }
+@media (hover: hover) { .ac-occhio:hover { color: var(--ink); } }
 .ac-nascosto { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
 .ac-err { min-height: 22px; margin: 10px 0 4px; color: #FF8A80; font-size: 13px; }
 .ac-az { display: flex; justify-content: space-between; gap: 12px; }
@@ -76,7 +78,8 @@
 .ac-mini .ac-av { width: 30px; border-radius: 7px; box-shadow: none; transition: box-shadow .2s; }
 .ac-mini .ac-in { font-size: 12px; text-shadow: none; }
 .ac-mini .ac-pit { display: none; }
-.ac-mini:hover .ac-av, .ac-menu.aperto .ac-mini .ac-av { box-shadow: 0 0 0 2px var(--ink); }
+.ac-menu.aperto .ac-mini .ac-av { box-shadow: 0 0 0 2px var(--ink); }
+@media (hover: hover) { .ac-mini:hover .ac-av { box-shadow: 0 0 0 2px var(--ink); } }
 .ac-tendina { position: absolute; right: 0; top: calc(100% + 10px); min-width: 250px; background: var(--bg1); border: 1px solid var(--line); border-radius: 14px;
   padding: 14px; box-shadow: 0 20px 50px rgba(0, 0, 0, .5); opacity: 0; transform: translateY(-6px); pointer-events: none; transition: opacity .2s, transform .25s var(--ease); }
 .ac-menu.aperto .ac-tendina { opacity: 1; transform: none; pointer-events: auto; }
@@ -85,7 +88,7 @@
 .ac-tendina .ac-chi .ac-in { font-size: 16px; }
 .ac-tendina .ac-chi b { font-size: 15px; }
 .ac-tendina button[data-a] { display: block; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid var(--line); padding: 10px 4px; color: var(--ink2); }
-.ac-tendina button[data-a]:hover { color: var(--ink); }
+@media (hover: hover) { .ac-tendina button[data-a]:hover { color: var(--ink); } }
 
 @media (max-width: 640px) {
   .ac-marchio { left: 16px; top: 16px; }
