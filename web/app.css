@@ -733,3 +733,8 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .cc-testa { padding: 4px 0 10px; }
   #ccFiltri { max-height: 84px; padding-bottom: 8px; }
 }
+/* R2-ter: News al tocco, menu periodo e link «Catalogo NN» più facili da prendere col dito */
+@media (pointer: coarse) {
+  .nw-solo select { min-height: 36px; padding: 6px 10px; }
+  .nw-cat { padding: 8px 11px; }
+}
