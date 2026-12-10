@@ -684,3 +684,36 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   input:not([type=checkbox]):not([type=radio]):not([type=range]), select, textarea { font-size: 16px !important; }
 }
 @media (max-width: 1000px) { .tv-pan { max-height: calc(100dvh - 20px); } }
+/* Fase R2: difetti misurati il 10/12 su iPhone SE 375×667, iPhone in orizzontale 852×393, iPad 820×1180 */
+@media (max-width: 1000px) {
+  /* barra leggibile sopra il contenuto che scorre */
+  #barra { background: linear-gradient(rgba(10,16,23,.94), rgba(10,16,23,.8)); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+}
+@media (max-width: 600px) {
+  /* la barra era larga 540 px e spingeva fuori il menu account */
+  #grafica, #statoDb { display: none; }
+  #home .home-testo { right: 5vw; }
+  .sf-ctrl { flex-wrap: wrap; }
+  .sf-ctrl select { flex: 1 1 100%; }
+  .sf-ctrl input { flex: 1 1 0; width: auto; min-width: 0; }
+  .sf-piede { padding: 10px 14px max(14px, env(safe-area-inset-bottom)); gap: 10px; }
+  .sf-piede .lab { min-width: 0; max-width: 45%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+}
+@media (max-height: 520px) {
+  /* telefono in orizzontale: la Home scorre invece di sovrapporsi */
+  #home { overflow-y: auto; }
+  #home .home-testo { position: relative; left: auto; top: auto; max-width: none; padding: 64px 5vw 0; }
+  #home .comparti-wrap { position: relative; }
+  #home h1 { font-size: 40px; margin: 10px 0 6px; }
+  #home .numeri, .tv-aiuto { display: none; }
+  #scena { opacity: .3; }
+}
+@media (pointer: coarse) {
+  /* bersagli più comodi per il dito */
+  .fc, .nw-filtri button { min-height: 38px; align-items: center; }
+  .mp-giu { min-height: 34px; padding: 6px 12px; }
+}
+@media (max-width: 1000px) {
+  /* notch con il telefono in orizzontale */
+  #barra { padding-left: max(18px, env(safe-area-inset-left)); padding-right: max(18px, env(safe-area-inset-right)); }
+}
