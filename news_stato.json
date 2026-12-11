@@ -2,6 +2,26 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "85abb9212775",
+"marchio": "FRIWO",
+"quando": "2026-12-11T16:31:18+00:00",
+"tipo": "tolto",
+"titolo": "DT12-M · 1960077",
+"url": "https://www.friwo-shop.de/DT12-M/1960077"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "efcb94695e85",
+"marchio": "FRIWO",
+"quando": "2026-12-11T16:31:18+00:00",
+"tipo": "tolto",
+"titolo": "FOX18-XM · 1898133",
+"url": "https://www.friwo-shop.de/FOX18-XM/1898133"
+},
+{
+"cat": null,
 "fonte": "https://www.e-switch.com/sitemap.xml",
 "id": "8c8a1997cc23",
 "marchio": "E-SWITCH",
@@ -18594,10 +18614,6 @@
 },
 "friwo-prodotti": {
 "lv0": {
-"https://www.friwo-shop.de/DT12-M/1960077": {
-"assente": 2,
-"t": "DT12-M · 1960077"
-},
 "https://www.friwo-shop.de/DT12-M/1960134": {
 "assente": 0,
 "t": "DT12-M · 1960134"
@@ -18849,10 +18865,6 @@
 "https://www.friwo-shop.de/FOX18-X/1898149": {
 "assente": 0,
 "t": "FOX18-X · 1898149"
-},
-"https://www.friwo-shop.de/FOX18-XM/1898133": {
-"assente": 2,
-"t": "FOX18-XM · 1898133"
 },
 "https://www.friwo-shop.de/FOX18-XM/1898135": {
 "assente": 0,
