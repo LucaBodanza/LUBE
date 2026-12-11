@@ -3,6 +3,16 @@
 {
 "cat": null,
 "fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "8c8a1997cc23",
+"marchio": "E-SWITCH",
+"quando": "2026-12-11T00:31:18+00:00",
+"tipo": "tolto",
+"titolo": "19MM-PUSHBUTTON-SWITCH-PANEL-MOUNT-MOMENTARY-LATCHING",
+"url": "https://www.e-switch.com/news-events/blog/sales-tools/19mm-pushbutton-switch-panel-mount-momentary-latching"
+},
+{
+"cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
 "id": "52a801b6b9c4",
 "marchio": "E-SWITCH",
 "quando": "2026-12-10T23:31:15+00:00",
@@ -16272,10 +16282,6 @@
 "https://www.e-switch.com/news-events/blog/sales-tools/16mm-pushbutton-switch-momentary-latching-led-pilot-light-panel-mount": {
 "assente": 0,
 "t": "16MM-PUSHBUTTON-SWITCH-MOMENTARY-LATCHING-LED-PILOT-LIGHT-PANEL-MOUNT"
-},
-"https://www.e-switch.com/news-events/blog/sales-tools/19mm-pushbutton-switch-panel-mount-momentary-latching": {
-"assente": 2,
-"t": "19MM-PUSHBUTTON-SWITCH-PANEL-MOUNT-MOMENTARY-LATCHING"
 },
 "https://www.e-switch.com/news-events/blog/sales-tools/6mm-tactile-switch-smt-smd-tht-tact-6-mm-x-6-mm": {
 "assente": 0,
