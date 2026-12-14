@@ -3,6 +3,26 @@
 {
 "cat": null,
 "fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "7ad019dea4f7",
+"marchio": "FRIWO",
+"quando": "2026-12-14T15:31:13+00:00",
+"tipo": "nuovo",
+"titolo": "PD45-F · 20008283",
+"url": "https://www.friwo-shop.de/PD45-F/20008283"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "054c4d425208",
+"marchio": "FRIWO",
+"quando": "2026-12-14T15:31:13+00:00",
+"tipo": "nuovo",
+"titolo": "Primaeradapter FOX System ARG · 1847548",
+"url": "https://www.friwo-shop.de/Primaeradapter-FOX-System-ARG/1847548"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
 "id": "85abb9212775",
 "marchio": "FRIWO",
 "quando": "2026-12-11T16:31:18+00:00",
@@ -19334,6 +19354,10 @@
 "assente": 0,
 "t": "PD30-X · 20004820"
 },
+"https://www.friwo-shop.de/PD45-F/20008283": {
+"assente": 0,
+"t": "PD45-F · 20008283"
+},
 "https://www.friwo-shop.de/PD45-X/20008657": {
 "assente": 0,
 "t": "PD45-X · 20008657"
@@ -19349,6 +19373,10 @@
 "https://www.friwo-shop.de/PP8-Lead-Acid-Charger/1824396": {
 "assente": 0,
 "t": "PP8-LEAD-ACID-CHARGER · 1824396"
+},
+"https://www.friwo-shop.de/Primaeradapter-FOX-System-ARG/1847548": {
+"assente": 0,
+"t": "Primaeradapter FOX System ARG · 1847548"
 },
 "https://www.friwo-shop.de/Primaeradapter-FOX-System-AUS/1847534": {
 "assente": 0,
@@ -30997,8 +31025,6 @@
 "visto": "2026-11-16T15:37:43+00:00"
 },
 "https://www.lutronic.biz/en/news": {
-"errore_dal": "2026-12-14T15:01:25+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
 "visti": [
 "https://www.lutronic.biz/en/news/100-percent-quality-assurance-lutronic-offers-high-performance-measuring-cells",
@@ -32067,8 +32093,6 @@
 "t": "XSTO 1 RCA plug acc. to JEITA RC-5231, straight version, with bend protection and solder terminals"
 }
 },
-"errore_dal": "2026-12-14T15:01:25+00:00",
-"errori": 1,
 "finale": "https://www.lumberg.com/en/products/range/datacom",
 "lv0": {
 "https://www.lumberg.com/en/products/product/1501+02": {
@@ -32613,8 +32637,6 @@
 "visto": "2026-11-17T08:52:01+00:00"
 },
 "lumberg-news": {
-"errore_dal": "2026-12-14T15:01:25+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
 "visti": [
 "https://www.lumberg.com/en/news/a-first-in-shanghai-lumberg-rast-1-5-wins-its-first-international-award",
@@ -46495,6 +46517,8 @@
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "stiebel-eltron-news": {
+"errore_dal": "2026-12-14T15:31:13+00:00",
+"errori": 1,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46533,9 +46557,12 @@
 "t": "pompedicalore chimica acqua"
 }
 },
+"msg": "sitemap senza elementi per questo schema",
 "visto": "2026-11-18T16:19:14+00:00"
 },
 "stiebel-eltron-prodotti": {
+"errore_dal": "2026-12-14T15:31:13+00:00",
+"errori": 1,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
@@ -49010,6 +49037,7 @@
 "t": "HPNEXT2"
 }
 },
+"msg": "sitemap senza elementi per questo schema",
 "visto": "2026-11-18T16:19:14+00:00"
 },
 "termal-sito": {
