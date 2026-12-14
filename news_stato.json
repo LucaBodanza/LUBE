@@ -2,6 +2,16 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "5ce1a5748bde",
+"marchio": "CONEC",
+"quando": "2026-12-14T17:57:57+00:00",
+"tipo": "nuovo",
+"titolo": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic blue",
+"url": "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit-1.html"
+},
+{
+"cat": null,
 "fonte": "https://www.friwo-shop.de/sitemap.xml",
 "id": "7ad019dea4f7",
 "marchio": "FRIWO",
@@ -23284,6 +23294,10 @@
 "assente": 0,
 "t": "IP67 RJ45"
 },
+"https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit-1.html": {
+"assente": 0,
+"t": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic blue"
+},
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit.html": {
 "assente": 0,
 "t": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic black"
@@ -23305,7 +23319,7 @@
 "t": "BUS Systems • 4- pos. • 2 m • Double ended • RJ45 • 4xAWG24 • TPU UL, halogenfree • Shielded"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/rj45-cable-strain-relief-kit-1.html": {
-"assente": 0,
+"assente": 1,
 "t": "IP67 RJ45 • Cable connector • Plug • RJ45 Cat. 5e"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/rj45-cable-strain-relief-kit.html": {
@@ -46518,7 +46532,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 5,
+"errori": 6,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46562,7 +46576,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 5,
+"errori": 6,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
