@@ -2,6 +2,16 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.fsp-group.com/sitemap.xml",
+"id": "77dc4711672e",
+"marchio": "FSP",
+"quando": "2026-12-15T17:01:26+00:00",
+"tipo": "nuovo",
+"titolo": "1765250115-1495",
+"url": "https://www.fsp-group.com/en/product/CHARGER/1765250115-1495.html"
+},
+{
+"cat": null,
 "fonte": "https://www.friwo-shop.de/sitemap.xml",
 "id": "9ddf4112867d",
 "marchio": "FRIWO",
@@ -17139,7 +17149,7 @@
 "t": "TL2285-SERIES-SUBMINIATURE-PUSHBUTTON-SWITCH"
 },
 "https://www.e-switch.com/product/tl3200-series-dual-illuminated-smt-tactile-switch": {
-"assente": 1,
+"assente": 2,
 "t": "TL3200-SERIES-DUAL-ILLUMINATED-SMT-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3210-series-miniature-illuminated-smt-tactile-switch": {
@@ -20081,6 +20091,10 @@
 "https://www.fsp-group.com/en/product/CHARGER/1724750754-1325.html": {
 "assente": 0,
 "t": "1724750754-1325"
+},
+"https://www.fsp-group.com/en/product/CHARGER/1765250115-1495.html": {
+"assente": 0,
+"t": "1765250115-1495"
 },
 "https://www.fsp-group.com/en/product/CRPS.html": {
 "assente": 0,
@@ -46572,7 +46586,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 53,
+"errori": 54,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46617,7 +46631,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 53,
+"errori": 54,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
