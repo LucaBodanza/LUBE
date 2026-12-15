@@ -2,6 +2,26 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.stiebel-eltron.it/sitemap.xml",
+"id": "a66afbb8dced",
+"marchio": "STIEBEL ELTRON",
+"quando": "2026-12-15T15:31:14+00:00",
+"tipo": "famiglia",
+"titolo": "Pagina non più raggiungibile (sitemap senza elementi per questo schema)",
+"url": "https://www.stiebel-eltron.it/sitemap.xml"
+},
+{
+"cat": null,
+"fonte": "https://www.stiebel-eltron.it/sitemap.xml",
+"id": "a66afbb8dced",
+"marchio": "STIEBEL ELTRON",
+"quando": "2026-12-15T15:31:14+00:00",
+"tipo": "famiglia",
+"titolo": "Pagina non più raggiungibile (sitemap senza elementi per questo schema)",
+"url": "https://www.stiebel-eltron.it/sitemap.xml"
+},
+{
+"cat": null,
 "fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "id": "5ce1a5748bde",
 "marchio": "CONEC",
@@ -19385,7 +19405,7 @@
 "t": "PP8-LEAD-ACID-CHARGER · 1824396"
 },
 "https://www.friwo-shop.de/Primaeradapter-FOX-System-ARG/1847548": {
-"assente": 0,
+"assente": 1,
 "t": "Primaeradapter FOX System ARG · 1847548"
 },
 "https://www.friwo-shop.de/Primaeradapter-FOX-System-AUS/1847534": {
@@ -32663,8 +32683,6 @@
 "visto": "2026-11-17T08:52:01+00:00"
 },
 "matcavi-pagine": {
-"errore_dal": "2026-12-15T15:01:39+00:00",
-"errori": 1,
 "lv0": {
 "https://www.matcavi.it/accessibility-statement": {
 "assente": 0,
@@ -46534,7 +46552,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 50,
+"errori": 51,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46574,11 +46592,12 @@
 }
 },
 "msg": "sitemap senza elementi per questo schema",
+"segnalato": true,
 "visto": "2026-11-18T16:19:14+00:00"
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 50,
+"errori": 51,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
@@ -49054,6 +49073,7 @@
 }
 },
 "msg": "sitemap senza elementi per questo schema",
+"segnalato": true,
 "visto": "2026-11-18T16:19:14+00:00"
 },
 "termal-sito": {
