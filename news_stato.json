@@ -2,6 +2,16 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "a8ba883eb2a2",
+"marchio": "E-SWITCH",
+"quando": "2026-12-15T17:31:07+00:00",
+"tipo": "tolto",
+"titolo": "TL3200-SERIES-DUAL-ILLUMINATED-SMT-TACTILE-SWITCH",
+"url": "https://www.e-switch.com/product/tl3200-series-dual-illuminated-smt-tactile-switch"
+},
+{
+"cat": null,
 "fonte": "https://www.fsp-group.com/sitemap.xml",
 "id": "77dc4711672e",
 "marchio": "FSP",
@@ -17147,10 +17157,6 @@
 "https://www.e-switch.com/product/tl2285-series-subminiature-pushbutton-switch": {
 "assente": 0,
 "t": "TL2285-SERIES-SUBMINIATURE-PUSHBUTTON-SWITCH"
-},
-"https://www.e-switch.com/product/tl3200-series-dual-illuminated-smt-tactile-switch": {
-"assente": 2,
-"t": "TL3200-SERIES-DUAL-ILLUMINATED-SMT-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3210-series-miniature-illuminated-smt-tactile-switch": {
 "assente": 0,
@@ -46586,7 +46592,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 54,
+"errori": 55,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46631,7 +46637,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 54,
+"errori": 55,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
