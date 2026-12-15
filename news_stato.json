@@ -17285,7 +17285,7 @@
 "t": "TL3780-SERIES-ULTRAMINIATURE-LOW-PROFILE-SMT-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3901-series-subminiature-smt-right-angle-tactile-switch": {
-"assente": 1,
+"assente": 2,
 "t": "TL3901-SERIES-SUBMINIATURE-SMT-RIGHT-ANGLE-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl4100-series-miniature-smt-edge-mount-right-angle-tactile-switch": {
@@ -32777,8 +32777,6 @@
 "visto": "2026-11-17T08:52:01+00:00"
 },
 "matcavi-pagine": {
-"errore_dal": "2026-12-15T22:31:14+00:00",
-"errori": 1,
 "lv0": {
 "https://www.matcavi.it/accessibility-statement": {
 "assente": 0,
@@ -46648,7 +46646,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 66,
+"errori": 67,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46693,7 +46691,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 66,
+"errori": 67,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
