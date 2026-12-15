@@ -2,6 +2,26 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "802de67db2d8",
+"marchio": "CONEC",
+"quando": "2026-12-15T22:07:02+00:00",
+"tipo": "nuovo",
+"titolo": "Male connector angled • single ended • M12x1 • 4- pos. • 5 m • 0,75 mm²",
+"url": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-5-k1-075-a1090.html"
+},
+{
+"cat": null,
+"fonte": "https://www.fsp-group.com/sitemap.xml",
+"id": "d07696015b25",
+"marchio": "FSP",
+"quando": "2026-12-15T22:07:02+00:00",
+"tipo": "tolto",
+"titolo": "1765250115-1495",
+"url": "https://www.fsp-group.com/en/product/CHARGER/1765250115-1495.html"
+},
+{
+"cat": null,
 "fonte": "https://www.fsp-group.com/sitemap.xml",
 "id": "77dc4711672e",
 "marchio": "FSP",
@@ -20118,10 +20138,6 @@
 "assente": 0,
 "t": "1724750754-1325"
 },
-"https://www.fsp-group.com/en/product/CHARGER/1765250115-1495.html": {
-"assente": 2,
-"t": "1765250115-1495"
-},
 "https://www.fsp-group.com/en/product/CRPS.html": {
 "assente": 0,
 "t": "CRPS"
@@ -23379,7 +23395,7 @@
 "t": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic blue"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit.html": {
-"assente": 0,
+"assente": 1,
 "t": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic black"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb.html": {
@@ -23399,7 +23415,7 @@
 "t": "BUS Systems • 4- pos. • 2 m • Double ended • RJ45 • 4xAWG24 • TPU UL, halogenfree • Shielded"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/rj45-cable-strain-relief-kit-1.html": {
-"assente": 1,
+"assente": 0,
 "t": "IP67 RJ45 • Cable connector • Plug • RJ45 Cat. 5e"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/rj45-cable-strain-relief-kit.html": {
@@ -23523,12 +23539,16 @@
 "t": "Male connector axial • single ended • M12x1 • 5- pos. • 2 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-10-k1-075-a1090.html": {
-"assente": 0,
+"assente": 1,
 "t": "Male connector angled • single ended • M12x1 • 4- pos. • 10 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-2-k1-075-a1090-03.html": {
 "assente": 0,
 "t": "Male connector angled • single ended • M12x1 • 4- pos. • 2 m • 0,75 mm²"
+},
+"https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-5-k1-075-a1090.html": {
+"assente": 0,
+"t": "Male connector angled • single ended • M12x1 • 4- pos. • 5 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk5-1-10-k1-075-a1090.html": {
 "assente": 0,
@@ -32743,8 +32763,6 @@
 "visto": "2026-11-17T08:52:01+00:00"
 },
 "matcavi-pagine": {
-"errore_dal": "2026-12-15T21:31:16+00:00",
-"errori": 2,
 "lv0": {
 "https://www.matcavi.it/accessibility-statement": {
 "assente": 0,
@@ -46614,7 +46632,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 64,
+"errori": 65,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46659,7 +46677,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 64,
+"errori": 65,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
