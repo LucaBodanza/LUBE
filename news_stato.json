@@ -31039,8 +31039,6 @@
 "visto": "2026-11-16T15:37:43+00:00"
 },
 "https://www.lutronic.biz/en/news": {
-"errore_dal": "2026-12-15T04:01:19+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
 "visti": [
 "https://www.lutronic.biz/en/news/100-percent-quality-assurance-lutronic-offers-high-performance-measuring-cells",
@@ -32665,6 +32663,8 @@
 "visto": "2026-11-17T08:52:01+00:00"
 },
 "matcavi-pagine": {
+"errore_dal": "2026-12-15T04:31:10+00:00",
+"errori": 1,
 "lv0": {
 "https://www.matcavi.it/accessibility-statement": {
 "assente": 0,
@@ -32695,7 +32695,7 @@
 "t": "lavora con noi"
 }
 },
-"msg": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
+"msg": "URLError: <urlopen error timed out>",
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-news": {
@@ -46534,7 +46534,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 27,
+"errori": 28,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46578,7 +46578,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 27,
+"errori": 28,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
