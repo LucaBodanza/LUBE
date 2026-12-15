@@ -2,6 +2,16 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "687252b477bc",
+"marchio": "E-SWITCH",
+"quando": "2026-12-15T22:31:14+00:00",
+"tipo": "nuovo",
+"titolo": "NEW-PRODUCT-TAV16-SERIES-ANTI-VANDAL-TOGGLE-SWITCH",
+"url": "https://www.e-switch.com/news-events/blog/new-product/new-product-tav16-series-anti-vandal-toggle-switch"
+},
+{
+"cat": null,
 "fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "id": "802de67db2d8",
 "marchio": "CONEC",
@@ -16409,6 +16419,10 @@
 "assente": 0,
 "t": "NEW-PRODUCT-PVB7-SERIES-ANTI-VANDAL-SWITCH"
 },
+"https://www.e-switch.com/news-events/blog/new-product/new-product-tav16-series-anti-vandal-toggle-switch": {
+"assente": 0,
+"t": "NEW-PRODUCT-TAV16-SERIES-ANTI-VANDAL-TOGGLE-SWITCH"
+},
 "https://www.e-switch.com/news-events/blog/new-product/new-product-td1270-series-detector-switch": {
 "assente": 0,
 "t": "NEW-PRODUCT-TD1270-SERIES-DETECTOR-SWITCH"
@@ -17271,7 +17285,7 @@
 "t": "TL3780-SERIES-ULTRAMINIATURE-LOW-PROFILE-SMT-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3901-series-subminiature-smt-right-angle-tactile-switch": {
-"assente": 0,
+"assente": 1,
 "t": "TL3901-SERIES-SUBMINIATURE-SMT-RIGHT-ANGLE-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl4100-series-miniature-smt-edge-mount-right-angle-tactile-switch": {
@@ -32763,6 +32777,8 @@
 "visto": "2026-11-17T08:52:01+00:00"
 },
 "matcavi-pagine": {
+"errore_dal": "2026-12-15T22:31:14+00:00",
+"errori": 1,
 "lv0": {
 "https://www.matcavi.it/accessibility-statement": {
 "assente": 0,
@@ -46632,7 +46648,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 65,
+"errori": 66,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46677,7 +46693,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 65,
+"errori": 66,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
