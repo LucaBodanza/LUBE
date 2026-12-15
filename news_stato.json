@@ -3,6 +3,16 @@
 {
 "cat": null,
 "fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "f8c7cb3dd115",
+"marchio": "E-SWITCH",
+"quando": "2026-12-15T23:31:08+00:00",
+"tipo": "tolto",
+"titolo": "TL3901-SERIES-SUBMINIATURE-SMT-RIGHT-ANGLE-TACTILE-SWITCH",
+"url": "https://www.e-switch.com/product/tl3901-series-subminiature-smt-right-angle-tactile-switch"
+},
+{
+"cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
 "id": "687252b477bc",
 "marchio": "E-SWITCH",
 "quando": "2026-12-15T22:31:14+00:00",
@@ -17283,10 +17293,6 @@
 "https://www.e-switch.com/product/tl3780-series-ultraminiature-low-profile-smt-tactile-switch": {
 "assente": 0,
 "t": "TL3780-SERIES-ULTRAMINIATURE-LOW-PROFILE-SMT-TACTILE-SWITCH"
-},
-"https://www.e-switch.com/product/tl3901-series-subminiature-smt-right-angle-tactile-switch": {
-"assente": 2,
-"t": "TL3901-SERIES-SUBMINIATURE-SMT-RIGHT-ANGLE-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl4100-series-miniature-smt-edge-mount-right-angle-tactile-switch": {
 "assente": 0,
@@ -46646,7 +46652,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 67,
+"errori": 68,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46691,7 +46697,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 67,
+"errori": 68,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
