@@ -2,6 +2,16 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.fsp-group.com/sitemap.xml",
+"id": "d07696015b25",
+"marchio": "FSP",
+"quando": "2026-12-15T20:01:23+00:00",
+"tipo": "tolto",
+"titolo": "1765250115-1495",
+"url": "https://www.fsp-group.com/en/product/CHARGER/1765250115-1495.html"
+},
+{
+"cat": null,
 "fonte": "https://www.e-switch.com/sitemap.xml",
 "id": "a8ba883eb2a2",
 "marchio": "E-SWITCH",
@@ -20098,10 +20108,6 @@
 "assente": 0,
 "t": "1724750754-1325"
 },
-"https://www.fsp-group.com/en/product/CHARGER/1765250115-1495.html": {
-"assente": 2,
-"t": "1765250115-1495"
-},
 "https://www.fsp-group.com/en/product/CRPS.html": {
 "assente": 0,
 "t": "CRPS"
@@ -32723,8 +32729,6 @@
 "visto": "2026-11-17T08:52:01+00:00"
 },
 "matcavi-pagine": {
-"errore_dal": "2026-12-15T19:31:12+00:00",
-"errori": 1,
 "lv0": {
 "https://www.matcavi.it/accessibility-statement": {
 "assente": 0,
@@ -46594,7 +46598,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 59,
+"errori": 60,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46639,7 +46643,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 59,
+"errori": 60,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
