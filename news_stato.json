@@ -2,6 +2,26 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "9ddf4112867d",
+"marchio": "FRIWO",
+"quando": "2026-12-15T16:31:21+00:00",
+"tipo": "tolto",
+"titolo": "Primaeradapter FOX System ARG · 1847548",
+"url": "https://www.friwo-shop.de/Primaeradapter-FOX-System-ARG/1847548"
+},
+{
+"cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "efd521917776",
+"marchio": "E-SWITCH",
+"quando": "2026-12-15T16:31:21+00:00",
+"tipo": "nuovo",
+"titolo": "TL3305-SERIES-SMT-TACTILE-SWITCH",
+"url": "https://www.e-switch.com/product/tl3305-series-smt-tactile-switch"
+},
+{
+"cat": null,
 "fonte": "https://www.stiebel-eltron.it/sitemap.xml",
 "id": "a66afbb8dced",
 "marchio": "STIEBEL ELTRON",
@@ -17119,7 +17139,7 @@
 "t": "TL2285-SERIES-SUBMINIATURE-PUSHBUTTON-SWITCH"
 },
 "https://www.e-switch.com/product/tl3200-series-dual-illuminated-smt-tactile-switch": {
-"assente": 0,
+"assente": 1,
 "t": "TL3200-SERIES-DUAL-ILLUMINATED-SMT-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3210-series-miniature-illuminated-smt-tactile-switch": {
@@ -17157,6 +17177,10 @@
 "https://www.e-switch.com/product/tl3304-series-smt-tactile-switch": {
 "assente": 0,
 "t": "TL3304-SERIES-SMT-TACTILE-SWITCH"
+},
+"https://www.e-switch.com/product/tl3305-series-smt-tactile-switch": {
+"assente": 0,
+"t": "TL3305-SERIES-SMT-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3313-series-subminiature-smt-tactile-switch": {
 "assente": 0,
@@ -19403,10 +19427,6 @@
 "https://www.friwo-shop.de/PP8-Lead-Acid-Charger/1824396": {
 "assente": 0,
 "t": "PP8-LEAD-ACID-CHARGER · 1824396"
-},
-"https://www.friwo-shop.de/Primaeradapter-FOX-System-ARG/1847548": {
-"assente": 2,
-"t": "Primaeradapter FOX System ARG · 1847548"
 },
 "https://www.friwo-shop.de/Primaeradapter-FOX-System-AUS/1847534": {
 "assente": 0,
@@ -46552,7 +46572,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 52,
+"errori": 53,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46597,7 +46617,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 52,
+"errori": 53,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
