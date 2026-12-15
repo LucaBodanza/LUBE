@@ -20099,7 +20099,7 @@
 "t": "1724750754-1325"
 },
 "https://www.fsp-group.com/en/product/CHARGER/1765250115-1495.html": {
-"assente": 1,
+"assente": 0,
 "t": "1765250115-1495"
 },
 "https://www.fsp-group.com/en/product/CRPS.html": {
@@ -32757,6 +32757,7 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-news": {
+"g_lv0": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/company/news/news-entry/battery-contacts": {
 "assente": 0,
@@ -32831,6 +32832,7 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-prodotti": {
+"g_lv0": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/products/battery-contacts": {
 "assente": 0,
@@ -46592,7 +46594,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 56,
+"errori": 57,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46637,7 +46639,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 56,
+"errori": 57,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
