@@ -1,6 +1,16 @@
 {
 "eventi": [
 {
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "ba1cd74edcb1",
+"marchio": "FRIWO",
+"quando": "2026-12-16T15:31:22+00:00",
+"tipo": "nuovo",
+"titolo": "FOX12-X · 1898118",
+"url": "https://www.friwo-shop.de/FOX12-X/1898118"
+},
+{
 "cat": 15,
 "fonte": "https://amphenolltw.com/product-info/X-Lok/",
 "id": "906c4741a52e",
@@ -19008,6 +19018,10 @@
 "assente": 0,
 "t": "FOX12-X · 1898117"
 },
+"https://www.friwo-shop.de/FOX12-X/1898118": {
+"assente": 0,
+"t": "FOX12-X · 1898118"
+},
 "https://www.friwo-shop.de/FOX12-X/1898121": {
 "assente": 0,
 "t": "FOX12-X · 1898121"
@@ -37310,7 +37324,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 14,
+"errori": 15,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -46718,7 +46732,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 103,
+"errori": 104,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46763,7 +46777,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 103,
+"errori": 104,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
