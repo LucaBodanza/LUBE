@@ -20189,7 +20189,7 @@
 "t": "1724750754-1325"
 },
 "https://www.fsp-group.com/en/product/CHARGER/1765250115-1495.html": {
-"assente": 0,
+"assente": 1,
 "t": "1765250115-1495"
 },
 "https://www.fsp-group.com/en/product/CRPS.html": {
@@ -23382,23 +23382,23 @@
 "t": "Receptacle With Wires"
 },
 "https://amphenolltw.com/product-info/X-Lok/X-Lok.LargeSize": {
-"assente": 0,
+"assente": 1,
 "t": "View Our X-Lok Large Size Connector"
 },
 "https://amphenolltw.com/product-info/X-Lok/X-Lok.MiddleSize": {
-"assente": 0,
+"assente": 1,
 "t": "View Our X-Lok Middle Size Connector"
 },
 "https://amphenolltw.com/product-info/X-Lok/X-Lok.StandardSize": {
-"assente": 0,
+"assente": 1,
 "t": "View Our X-Lok Standard Size Connector"
 },
 "https://amphenolltw.com/product-info/X-Lok/X-Lok.UltraHighDensity": {
-"assente": 0,
+"assente": 1,
 "t": "View Our X-Lok Ultra High-Density Mini Size Connector"
 },
 "https://amphenolltw.com/product-info/X-Lok/mini-size-connectors": {
-"assente": 0,
+"assente": 1,
 "t": "View Our X-Lok Mini Size Connector"
 }
 },
@@ -46686,7 +46686,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 84,
+"errori": 85,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46731,7 +46731,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 84,
+"errori": 85,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
