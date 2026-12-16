@@ -20239,7 +20239,7 @@
 "t": "1724750754-1325"
 },
 "https://www.fsp-group.com/en/product/CHARGER/1765250115-1495.html": {
-"assente": 0,
+"assente": 1,
 "t": "1765250115-1495"
 },
 "https://www.fsp-group.com/en/product/CRPS.html": {
@@ -37309,6 +37309,8 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "neosid-prodotti": {
+"errore_dal": "2026-12-16T09:31:14+00:00",
+"errori": 1,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -46711,12 +46713,12 @@
 "t": "SM-E-8-8 · 30-12000-H"
 }
 },
-"msg": "URLError: <urlopen error timed out>",
+"msg": "sitemap senza elementi per questo schema",
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 89,
+"errori": 90,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46761,7 +46763,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 89,
+"errori": 90,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
