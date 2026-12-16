@@ -23389,23 +23389,23 @@
 "t": "ASD-05PMMS-QC8AA0 X-Lok, Mini Size, Metal Shielded, 5A, 05 pins, Male Connector, Male Contact, Hexagonal, PG9, Push Lock, Solder, Receptacle With Wires, Front F"
 },
 "https://amphenolltw.com/product-info/X-Lok/X-Lok.LargeSize": {
-"assente": 0,
+"assente": 1,
 "t": "View Our X-Lok Large Size Connector"
 },
 "https://amphenolltw.com/product-info/X-Lok/X-Lok.MiddleSize": {
-"assente": 0,
+"assente": 1,
 "t": "View Our X-Lok Middle Size Connector"
 },
 "https://amphenolltw.com/product-info/X-Lok/X-Lok.StandardSize": {
-"assente": 0,
+"assente": 1,
 "t": "View Our X-Lok Standard Size Connector"
 },
 "https://amphenolltw.com/product-info/X-Lok/X-Lok.UltraHighDensity": {
-"assente": 0,
+"assente": 1,
 "t": "View Our X-Lok Ultra High-Density Mini Size Connector"
 },
 "https://amphenolltw.com/product-info/X-Lok/mini-size-connectors": {
-"assente": 0,
+"assente": 1,
 "t": "View Our X-Lok Mini Size Connector"
 }
 },
@@ -23475,11 +23475,11 @@
 "t": "IP67 RJ45"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit-1.html": {
-"assente": 0,
+"assente": 1,
 "t": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic blue"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit.html": {
-"assente": 2,
+"assente": 0,
 "t": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic black"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb.html": {
@@ -23623,7 +23623,7 @@
 "t": "Male connector axial • single ended • M12x1 • 5- pos. • 2 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-10-k1-075-a1090.html": {
-"assente": 2,
+"assente": 0,
 "t": "Male connector angled • single ended • M12x1 • 4- pos. • 10 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-2-k1-075-a1090-03.html": {
@@ -23631,7 +23631,7 @@
 "t": "Male connector angled • single ended • M12x1 • 4- pos. • 2 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-5-k1-075-a1090.html": {
-"assente": 0,
+"assente": 1,
 "t": "Male connector angled • single ended • M12x1 • 4- pos. • 5 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk5-1-10-k1-075-a1090.html": {
@@ -37310,7 +37310,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 10,
+"errori": 11,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -46718,7 +46718,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 99,
+"errori": 100,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46763,7 +46763,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 99,
+"errori": 100,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
