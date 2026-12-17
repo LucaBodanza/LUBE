@@ -2,6 +2,46 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "377c9e92b90e",
+"marchio": "E-SWITCH",
+"quando": "2026-12-17T18:01:37+00:00",
+"tipo": "nuovo",
+"titolo": "mechanical life vs electrical life in electro mechanical switches",
+"url": "https://www.e-switch.com/news-events/blog/switches-simplified/mechanical-life-vs-electrical-life-in-electro-mechanical-switches"
+},
+{
+"cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "fe5508128a70",
+"marchio": "E-SWITCH",
+"quando": "2026-12-17T18:01:37+00:00",
+"tipo": "nuovo",
+"titolo": "poles throws explained spst vs spdt vs dpst vs dpdt switches",
+"url": "https://www.e-switch.com/news-events/blog/switches-simplified/poles-throws-explained-spst-vs-spdt-vs-dpst-vs-dpdt-switches"
+},
+{
+"cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "4e1167de4631",
+"marchio": "E-SWITCH",
+"quando": "2026-12-17T18:01:37+00:00",
+"tipo": "nuovo",
+"titolo": "what are right angle switches",
+"url": "https://www.e-switch.com/news-events/blog/switches-simplified/what-are-right-angle-switches"
+},
+{
+"cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "93d7baae41f1",
+"marchio": "E-SWITCH",
+"quando": "2026-12-17T18:01:37+00:00",
+"tipo": "nuovo",
+"titolo": "rocker vs toggle switches comparing two popular designs",
+"url": "https://www.e-switch.com/news-events/blog/switches-simplified/rocker-vs-toggle-switches-comparing-two-popular-designs"
+},
+{
+"cat": null,
 "fonte": "https://www.friwo-shop.de/sitemap.xml",
 "id": "08e7eaed0456",
 "marchio": "FRIWO",
@@ -16759,13 +16799,25 @@
 "assente": 0,
 "t": "j lead vs gull wing leads on a tact switch"
 },
+"https://www.e-switch.com/news-events/blog/switches-simplified/mechanical-life-vs-electrical-life-in-electro-mechanical-switches": {
+"assente": 0,
+"t": "mechanical life vs electrical life in electro mechanical switches"
+},
 "https://www.e-switch.com/news-events/blog/switches-simplified/normally-closed-vs-normally-open-switch": {
 "assente": 0,
 "t": "normally closed vs normally open switch"
 },
+"https://www.e-switch.com/news-events/blog/switches-simplified/poles-throws-explained-spst-vs-spdt-vs-dpst-vs-dpdt-switches": {
+"assente": 0,
+"t": "poles throws explained spst vs spdt vs dpst vs dpdt switches"
+},
 "https://www.e-switch.com/news-events/blog/switches-simplified/radial-lead-vs-axial-lead-components-tact-switch-packaging": {
 "assente": 0,
 "t": "radial lead vs axial lead components tact switch packaging"
+},
+"https://www.e-switch.com/news-events/blog/switches-simplified/rocker-vs-toggle-switches-comparing-two-popular-designs": {
+"assente": 0,
+"t": "rocker vs toggle switches comparing two popular designs"
 },
 "https://www.e-switch.com/news-events/blog/switches-simplified/silver-vs-gold-contacts-on-switch-which-is-better": {
 "assente": 0,
@@ -16802,6 +16854,10 @@
 "https://www.e-switch.com/news-events/blog/switches-simplified/what-are-pushbutton-switches-vs-tactile-switches": {
 "assente": 0,
 "t": "what are pushbutton switches vs tactile switches"
+},
+"https://www.e-switch.com/news-events/blog/switches-simplified/what-are-right-angle-switches": {
+"assente": 0,
+"t": "what are right angle switches"
 },
 "https://www.e-switch.com/news-events/blog/switches-simplified/what-are-snap-action-switches-used-for": {
 "assente": 0,
@@ -17477,7 +17533,7 @@
 "t": "TL3313-SERIES-SUBMINIATURE-SMT-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3330-series-smt-right-angle-tactile-switch": {
-"assente": 0,
+"assente": 1,
 "t": "TL3330-SERIES-SMT-RIGHT-ANGLE-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3340-series-subminiature-smt-right-angle-tactile-switch": {
@@ -37440,7 +37496,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 72,
+"errori": 73,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -46849,7 +46905,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 161,
+"errori": 162,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46894,7 +46950,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 161,
+"errori": 162,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
