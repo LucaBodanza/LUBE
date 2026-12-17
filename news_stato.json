@@ -2,6 +2,16 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://neosid.de/sitemap.xml",
+"id": "bd04a2b1e765",
+"marchio": "NEOSID",
+"quando": "2026-12-17T09:31:16+00:00",
+"tipo": "famiglia",
+"titolo": "Pagina non più raggiungibile (sitemap senza elementi per questo schema)",
+"url": "https://neosid.de/sitemap.xml"
+},
+{
+"cat": null,
 "fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "id": "7272ced0d2fb",
 "marchio": "CONEC",
@@ -37424,7 +37434,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 54,
+"errori": 55,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -46828,11 +46838,12 @@
 }
 },
 "msg": "sitemap senza elementi per questo schema",
+"segnalato": true,
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 143,
+"errori": 144,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46877,7 +46888,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 143,
+"errori": 144,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
