@@ -3,6 +3,16 @@
 {
 "cat": null,
 "fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "9e8fcb09879d",
+"marchio": "E-SWITCH",
+"quando": "2026-12-17T19:01:30+00:00",
+"tipo": "tolto",
+"titolo": "TL3330-SERIES-SMT-RIGHT-ANGLE-TACTILE-SWITCH",
+"url": "https://www.e-switch.com/product/tl3330-series-smt-right-angle-tactile-switch"
+},
+{
+"cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
 "id": "377c9e92b90e",
 "marchio": "E-SWITCH",
 "quando": "2026-12-17T18:01:37+00:00",
@@ -17531,10 +17541,6 @@
 "https://www.e-switch.com/product/tl3313-series-subminiature-smt-tactile-switch": {
 "assente": 0,
 "t": "TL3313-SERIES-SUBMINIATURE-SMT-TACTILE-SWITCH"
-},
-"https://www.e-switch.com/product/tl3330-series-smt-right-angle-tactile-switch": {
-"assente": 2,
-"t": "TL3330-SERIES-SMT-RIGHT-ANGLE-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3340-series-subminiature-smt-right-angle-tactile-switch": {
 "assente": 0,
@@ -37496,7 +37502,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 74,
+"errori": 75,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -46905,7 +46911,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 163,
+"errori": 164,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46950,7 +46956,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 163,
+"errori": 164,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
