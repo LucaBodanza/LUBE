@@ -24594,15 +24594,15 @@
 "t": "Power Connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fkh4-x10.html": {
-"assente": 1,
+"assente": 2,
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 10 mm • D-coded • Printanschluss • Shielded  M12x1 • Female connector axial • Socket two-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fkh4-x6.html": {
-"assente": 1,
+"assente": 2,
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 6 mm • D-coded • Printanschluss • Shielded  M12x1 • Female connector axial • Socket two-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fkhw4-x8.html": {
-"assente": 1,
+"assente": 2,
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 8 mm • D-coded • Printanschluss • Shielded  M12x1 • Female connector angled • Socket two-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fk4-x9.html": {
@@ -24610,11 +24610,11 @@
 "t": "Sockets • Front panel mounting • M8x1 • 4- pos. • 9 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket two-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fkh4-p10-10.html": {
-"assente": 1,
+"assente": 2,
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 10 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket One-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fkh4-p6-10.html": {
-"assente": 1,
+"assente": 2,
 "t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 6 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket One-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fkh4-x10.html": {
@@ -31319,8 +31319,6 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "https://www.micronel.com/feed/": {
-"errore_dal": "2026-12-17T04:31:18+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error timed out>",
 "visti": [
 "https://www.micronel.com/blowers-are-oxygen-fire-tested/",
@@ -37396,7 +37394,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 43,
+"errori": 44,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -46804,7 +46802,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 132,
+"errori": 133,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46849,7 +46847,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 132,
+"errori": 133,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
