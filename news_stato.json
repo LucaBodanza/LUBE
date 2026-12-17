@@ -17533,7 +17533,7 @@
 "t": "TL3313-SERIES-SUBMINIATURE-SMT-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3330-series-smt-right-angle-tactile-switch": {
-"assente": 1,
+"assente": 2,
 "t": "TL3330-SERIES-SMT-RIGHT-ANGLE-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3340-series-subminiature-smt-right-angle-tactile-switch": {
@@ -37496,7 +37496,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 73,
+"errori": 74,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -46905,7 +46905,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 162,
+"errori": 163,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -46950,7 +46950,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 162,
+"errori": 163,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
