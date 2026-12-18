@@ -2,6 +2,26 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "3bc038398988",
+"marchio": "FRIWO",
+"quando": "2026-12-18T15:31:19+00:00",
+"tipo": "nuovo",
+"titolo": "HERC175 · 1899059",
+"url": "https://www.friwo-shop.de/HERC175/1899059"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "8b7a90bfd956",
+"marchio": "FRIWO",
+"quando": "2026-12-18T15:31:19+00:00",
+"tipo": "nuovo",
+"titolo": "FOX12-X-USB · 1897730",
+"url": "https://www.friwo-shop.de/FOX12-X-USB/1897730"
+},
+{
+"cat": null,
 "fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "id": "2f78fcb4743d",
 "marchio": "CONEC",
@@ -19314,6 +19334,10 @@
 "assente": 0,
 "t": "FOX12-FM · 1898792"
 },
+"https://www.friwo-shop.de/FOX12-X-USB/1897730": {
+"assente": 0,
+"t": "FOX12-X-USB · 1897730"
+},
 "https://www.friwo-shop.de/FOX12-X/1897510": {
 "assente": 0,
 "t": "FOX12-X · 1897510"
@@ -19713,6 +19737,10 @@
 "https://www.friwo-shop.de/GPP36-LiFeP04-Ladegeraet/1834058": {
 "assente": 0,
 "t": "GPP36-LIFEP04-LADEGERAET · 1834058"
+},
+"https://www.friwo-shop.de/HERC175/1899059": {
+"assente": 0,
+"t": "HERC175 · 1899059"
 },
 "https://www.friwo-shop.de/HERC175/1899208": {
 "assente": 0,
@@ -33175,7 +33203,6 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-news": {
-"g_lv0": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/company/news/news-entry/battery-contacts": {
 "assente": 0,
@@ -33250,7 +33277,6 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-prodotti": {
-"g_lv0": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/products/battery-contacts": {
 "assente": 0,
@@ -37606,7 +37632,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 120,
+"errori": 121,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47015,7 +47041,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 209,
+"errori": 210,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47060,7 +47086,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 209,
+"errori": 210,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
