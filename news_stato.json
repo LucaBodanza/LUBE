@@ -3,6 +3,76 @@
 {
 "cat": null,
 "fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "2f78fcb4743d",
+"marchio": "CONEC",
+"quando": "2026-12-18T08:44:12+00:00",
+"tipo": "tolto",
+"titolo": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic blue",
+"url": "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit-1.html"
+},
+{
+"cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "f9e2fcd619ea",
+"marchio": "CONEC",
+"quando": "2026-12-18T08:44:12+00:00",
+"tipo": "tolto",
+"titolo": "Male connector angled • single ended • M12x1 • 4- pos. • 5 m • 0,75 mm²",
+"url": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-5-k1-075-a1090.html"
+},
+{
+"cat": 15,
+"fonte": "https://amphenolltw.com/product-info/X-Lok/",
+"id": "906c4741a52e",
+"marchio": "Amphenol LTW",
+"quando": "2026-12-18T08:44:12+00:00",
+"tipo": "tolto",
+"titolo": "View Our X-Lok Large Size Connector",
+"url": "https://amphenolltw.com/product-info/X-Lok/X-Lok.LargeSize"
+},
+{
+"cat": 15,
+"fonte": "https://amphenolltw.com/product-info/X-Lok/",
+"id": "19dd8b2e455d",
+"marchio": "Amphenol LTW",
+"quando": "2026-12-18T08:44:12+00:00",
+"tipo": "tolto",
+"titolo": "View Our X-Lok Middle Size Connector",
+"url": "https://amphenolltw.com/product-info/X-Lok/X-Lok.MiddleSize"
+},
+{
+"cat": 15,
+"fonte": "https://amphenolltw.com/product-info/X-Lok/",
+"id": "8203a48b2a68",
+"marchio": "Amphenol LTW",
+"quando": "2026-12-18T08:44:12+00:00",
+"tipo": "tolto",
+"titolo": "View Our X-Lok Standard Size Connector",
+"url": "https://amphenolltw.com/product-info/X-Lok/X-Lok.StandardSize"
+},
+{
+"cat": 15,
+"fonte": "https://amphenolltw.com/product-info/X-Lok/",
+"id": "32875eda7ab0",
+"marchio": "Amphenol LTW",
+"quando": "2026-12-18T08:44:12+00:00",
+"tipo": "tolto",
+"titolo": "View Our X-Lok Ultra High-Density Mini Size Connector",
+"url": "https://amphenolltw.com/product-info/X-Lok/X-Lok.UltraHighDensity"
+},
+{
+"cat": 15,
+"fonte": "https://amphenolltw.com/product-info/X-Lok/",
+"id": "94f21e5cf08c",
+"marchio": "Amphenol LTW",
+"quando": "2026-12-18T08:44:12+00:00",
+"tipo": "tolto",
+"titolo": "View Our X-Lok Mini Size Connector",
+"url": "https://amphenolltw.com/product-info/X-Lok/mini-size-connectors"
+},
+{
+"cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "id": "8af1739a32f8",
 "marchio": "CONEC",
 "quando": "2026-12-18T05:31:09+00:00",
@@ -23639,26 +23709,6 @@
 "https://amphenolltw.com/product-info/X-Lok/X-Lok-ReceptacleWithWires/ASD-05PMMS-QC8AA0.html": {
 "assente": 0,
 "t": "ASD-05PMMS-QC8AA0 X-Lok, Mini Size, Metal Shielded, 5A, 05 pins, Male Connector, Male Contact, Hexagonal, PG9, Push Lock, Solder, Receptacle With Wires, Front F"
-},
-"https://amphenolltw.com/product-info/X-Lok/X-Lok.LargeSize": {
-"assente": 2,
-"t": "View Our X-Lok Large Size Connector"
-},
-"https://amphenolltw.com/product-info/X-Lok/X-Lok.MiddleSize": {
-"assente": 2,
-"t": "View Our X-Lok Middle Size Connector"
-},
-"https://amphenolltw.com/product-info/X-Lok/X-Lok.StandardSize": {
-"assente": 2,
-"t": "View Our X-Lok Standard Size Connector"
-},
-"https://amphenolltw.com/product-info/X-Lok/X-Lok.UltraHighDensity": {
-"assente": 2,
-"t": "View Our X-Lok Ultra High-Density Mini Size Connector"
-},
-"https://amphenolltw.com/product-info/X-Lok/mini-size-connectors": {
-"assente": 2,
-"t": "View Our X-Lok Mini Size Connector"
 }
 },
 "finale": "https://amphenolltw.com/product-info/X-Lok",
@@ -23725,10 +23775,6 @@
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-rj45.html": {
 "assente": 0,
 "t": "IP67 RJ45"
-},
-"https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit-1.html": {
-"assente": 2,
-"t": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic blue"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit.html": {
 "assente": 0,
@@ -23881,10 +23927,6 @@
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-2-k1-075-a1090-03.html": {
 "assente": 0,
 "t": "Male connector angled • single ended • M12x1 • 4- pos. • 2 m • 0,75 mm²"
-},
-"https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk4-5-k1-075-a1090.html": {
-"assente": 2,
-"t": "Male connector angled • single ended • M12x1 • 4- pos. • 5 m • 0,75 mm²"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12-rswk5-1-10-k1-075-a1090.html": {
 "assente": 0,
@@ -37562,7 +37604,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 105,
+"errori": 106,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -46971,7 +47013,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 194,
+"errori": 195,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47016,7 +47058,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 194,
+"errori": 195,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
