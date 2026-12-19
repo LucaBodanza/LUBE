@@ -23000,8 +23000,6 @@
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "gruner-sito": {
-"errore_dal": "2026-12-19T03:31:52+00:00",
-"errori": 1,
 "lv0": {
 "https://www.gruner.de/datenschutzerklaerung": {
 "assente": 0,
@@ -37634,7 +37632,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 147,
+"errori": 148,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47043,7 +47041,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 236,
+"errori": 237,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47088,7 +47086,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 236,
+"errori": 237,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
