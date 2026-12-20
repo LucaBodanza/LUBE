@@ -23000,6 +23000,8 @@
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "gruner-sito": {
+"errore_dal": "2026-12-20T14:01:25+00:00",
+"errori": 1,
 "lv0": {
 "https://www.gruner.de/datenschutzerklaerung": {
 "assente": 0,
@@ -23118,7 +23120,7 @@
 "t": "kontakt"
 }
 },
-"msg": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>",
+"msg": "TimeoutError: The read operation timed out",
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "hanning-prodotti": {
@@ -37632,7 +37634,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 224,
+"errori": 225,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47041,7 +47043,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 313,
+"errori": 314,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47086,7 +47088,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 313,
+"errori": 314,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
