@@ -3,6 +3,16 @@
 {
 "cat": null,
 "fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "5aaa1c26ac2c",
+"marchio": "FRIWO",
+"quando": "2026-12-21T15:31:23+00:00",
+"tipo": "nuovo",
+"titolo": "FOX30-XM · 1898163",
+"url": "https://www.friwo-shop.de/FOX30-XM/1898163"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
 "id": "3bc038398988",
 "marchio": "FRIWO",
 "quando": "2026-12-18T15:31:19+00:00",
@@ -19546,6 +19556,10 @@
 "assente": 0,
 "t": "FOX30-XM · 1898161"
 },
+"https://www.friwo-shop.de/FOX30-XM/1898163": {
+"assente": 0,
+"t": "FOX30-XM · 1898163"
+},
 "https://www.friwo-shop.de/FOX30-XM/1898164": {
 "assente": 0,
 "t": "FOX30-XM · 1898164"
@@ -19739,7 +19753,7 @@
 "t": "GPP36-LIFEP04-LADEGERAET · 1834058"
 },
 "https://www.friwo-shop.de/HERC175/1899059": {
-"assente": 0,
+"assente": 1,
 "t": "HERC175 · 1899059"
 },
 "https://www.friwo-shop.de/HERC175/1899208": {
@@ -24806,7 +24820,7 @@
 }
 },
 "errore_dal": "2026-12-21T02:01:47+00:00",
-"errori": 29,
+"errori": 30,
 "finale": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "lv0": {
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet.html": {
@@ -37634,7 +37648,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 281,
+"errori": 282,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47043,7 +47057,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 370,
+"errori": 371,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47088,7 +47102,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 370,
+"errori": 371,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
