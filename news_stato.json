@@ -19055,8 +19055,6 @@
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "friwo-categorie": {
-"errore_dal": "2026-12-21T07:31:32+00:00",
-"errori": 2,
 "lv0": {
 "https://www.friwo-shop.de/Ladegeraete/IT-Audio-Ladegeraete": {
 "assente": 0,
@@ -19187,8 +19185,6 @@
 "visto": "2026-11-16T15:37:43+00:00"
 },
 "friwo-prodotti": {
-"errore_dal": "2026-12-21T07:31:32+00:00",
-"errori": 2,
 "lv0": {
 "https://www.friwo-shop.de/DT12-M/1960134": {
 "assente": 0,
@@ -24810,7 +24806,7 @@
 }
 },
 "errore_dal": "2026-12-21T02:01:47+00:00",
-"errori": 13,
+"errori": 14,
 "finale": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "lv0": {
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet.html": {
@@ -31551,8 +31547,6 @@
 "visto": "2026-11-16T15:37:43+00:00"
 },
 "https://www.lutronic.biz/en/news": {
-"errore_dal": "2026-12-21T07:56:37+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
 "visti": [
 "https://www.lutronic.biz/en/news/100-percent-quality-assurance-lutronic-offers-high-performance-measuring-cells",
@@ -31566,7 +31560,7 @@
 },
 "https://www.micronel.com/feed/": {
 "errore_dal": "2026-12-21T07:01:51+00:00",
-"errori": 3,
+"errori": 4,
 "msg": "URLError: <urlopen error timed out>",
 "visti": [
 "https://www.micronel.com/blowers-are-oxygen-fire-tested/",
@@ -32623,8 +32617,6 @@
 "t": "XSTO 1 RCA plug acc. to JEITA RC-5231, straight version, with bend protection and solder terminals"
 }
 },
-"errore_dal": "2026-12-21T07:56:37+00:00",
-"errori": 1,
 "finale": "https://www.lumberg.com/en/products/range/datacom",
 "lv0": {
 "https://www.lumberg.com/en/products/product/1501+02": {
@@ -33169,8 +33161,6 @@
 "visto": "2026-11-17T08:52:01+00:00"
 },
 "lumberg-news": {
-"errore_dal": "2026-12-21T07:56:37+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
 "visti": [
 "https://www.lumberg.com/en/news/a-first-in-shanghai-lumberg-rast-1-5-wins-its-first-international-award",
@@ -37646,7 +37636,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 265,
+"errori": 266,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47049,13 +47039,13 @@
 "t": "SM-E-8-8 · 30-12000-H"
 }
 },
-"msg": "URLError: <urlopen error timed out>",
+"msg": "sitemap senza elementi per questo schema",
 "segnalato": true,
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 354,
+"errori": 355,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47100,7 +47090,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 354,
+"errori": 355,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
