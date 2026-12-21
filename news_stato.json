@@ -3,6 +3,16 @@
 {
 "cat": null,
 "fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "ee5aca94568e",
+"marchio": "FRIWO",
+"quando": "2026-12-21T16:32:03+00:00",
+"tipo": "tolto",
+"titolo": "HERC175 · 1899059",
+"url": "https://www.friwo-shop.de/HERC175/1899059"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
 "id": "5aaa1c26ac2c",
 "marchio": "FRIWO",
 "quando": "2026-12-21T15:31:23+00:00",
@@ -19752,10 +19762,6 @@
 "assente": 0,
 "t": "GPP36-LIFEP04-LADEGERAET · 1834058"
 },
-"https://www.friwo-shop.de/HERC175/1899059": {
-"assente": 2,
-"t": "HERC175 · 1899059"
-},
 "https://www.friwo-shop.de/HERC175/1899208": {
 "assente": 0,
 "t": "HERC175 · 1899208"
@@ -24820,7 +24826,7 @@
 }
 },
 "errore_dal": "2026-12-21T02:01:47+00:00",
-"errori": 31,
+"errori": 32,
 "finale": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "lv0": {
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet.html": {
@@ -37648,7 +37654,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 283,
+"errori": 284,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47057,7 +47063,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 372,
+"errori": 373,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47102,7 +47108,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 372,
+"errori": 373,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
