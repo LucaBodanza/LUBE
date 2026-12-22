@@ -20143,8 +20143,6 @@
 "visto": "2026-11-16T15:37:43+00:00"
 },
 "fsp-prodotti": {
-"errore_dal": "2026-12-22T13:31:26+00:00",
-"errori": 1,
 "lv0": {
 "https://www.fsp-group.com/en/knowledge-app-1.html": {
 "assente": 0,
@@ -37655,7 +37653,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 330,
+"errori": 331,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47064,7 +47062,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 419,
+"errori": 420,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47109,7 +47107,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 419,
+"errori": 420,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
