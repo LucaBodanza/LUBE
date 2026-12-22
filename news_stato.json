@@ -3,6 +3,66 @@
 {
 "cat": 15,
 "fonte": "https://amphenolltw.com/product-info/X-Lok/",
+"id": "452c7ee8ea7b",
+"marchio": "Amphenol LTW",
+"quando": "2026-12-22T21:01:28+00:00",
+"tipo": "tolto",
+"titolo": "Accessory",
+"url": "https://amphenolltw.com/product-info/X-Lok/X-Lok-Accessory"
+},
+{
+"cat": 15,
+"fonte": "https://amphenolltw.com/product-info/X-Lok/",
+"id": "1c889e895e3a",
+"marchio": "Amphenol LTW",
+"quando": "2026-12-22T21:01:28+00:00",
+"tipo": "tolto",
+"titolo": "Field Installable",
+"url": "https://amphenolltw.com/product-info/X-Lok/X-Lok-FieldInstallable"
+},
+{
+"cat": 15,
+"fonte": "https://amphenolltw.com/product-info/X-Lok/",
+"id": "fd827537da2b",
+"marchio": "Amphenol LTW",
+"quando": "2026-12-22T21:01:28+00:00",
+"tipo": "tolto",
+"titolo": "Overmolded",
+"url": "https://amphenolltw.com/product-info/X-Lok/X-Lok-Overmolded"
+},
+{
+"cat": 15,
+"fonte": "https://amphenolltw.com/product-info/X-Lok/",
+"id": "99cda84c618d",
+"marchio": "Amphenol LTW",
+"quando": "2026-12-22T21:01:28+00:00",
+"tipo": "tolto",
+"titolo": "Receptacle",
+"url": "https://amphenolltw.com/product-info/X-Lok/X-Lok-Receptacle"
+},
+{
+"cat": 15,
+"fonte": "https://amphenolltw.com/product-info/X-Lok/",
+"id": "8fb8d9bfbc4a",
+"marchio": "Amphenol LTW",
+"quando": "2026-12-22T21:01:28+00:00",
+"tipo": "tolto",
+"titolo": "Receptacle With Wires",
+"url": "https://amphenolltw.com/product-info/X-Lok/X-Lok-ReceptacleWithWires"
+},
+{
+"cat": 14,
+"fonte": "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector/",
+"id": "fbe621ccb11e",
+"marchio": "Amphenol LTW",
+"quando": "2026-12-22T21:01:28+00:00",
+"tipo": "tolto",
+"titolo": "M12 Push Pull",
+"url": "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector/M12-Push-Pull"
+},
+{
+"cat": 15,
+"fonte": "https://amphenolltw.com/product-info/X-Lok/",
 "id": "b2b30b9fc964",
 "marchio": "Amphenol LTW",
 "quando": "2026-12-22T20:52:39+00:00",
@@ -23989,10 +24049,6 @@
 "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector#when-to-use-m12-circular-connectors": {
 "assente": 0,
 "t": "When to Use M12 Circular Connectors"
-},
-"https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector/M12-Push-Pull": {
-"assente": 2,
-"t": "M12 Push Pull"
 }
 },
 "msg": "TimeoutError: The read operation timed out",
@@ -24383,26 +24439,6 @@
 "https://amphenolltw.com/product-info/X-Lok#x-lok-ultra-high-density-mini-size": {
 "assente": 0,
 "t": "X-Lok Ultra High-Density Mini Size"
-},
-"https://amphenolltw.com/product-info/X-Lok/X-Lok-Accessory": {
-"assente": 2,
-"t": "Accessory"
-},
-"https://amphenolltw.com/product-info/X-Lok/X-Lok-FieldInstallable": {
-"assente": 2,
-"t": "Field Installable"
-},
-"https://amphenolltw.com/product-info/X-Lok/X-Lok-Overmolded": {
-"assente": 2,
-"t": "Overmolded"
-},
-"https://amphenolltw.com/product-info/X-Lok/X-Lok-Receptacle": {
-"assente": 2,
-"t": "Receptacle"
-},
-"https://amphenolltw.com/product-info/X-Lok/X-Lok-ReceptacleWithWires": {
-"assente": 2,
-"t": "Receptacle With Wires"
 }
 },
 "msg": "HTTP 502",
@@ -38275,7 +38311,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 346,
+"errori": 347,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47684,7 +47720,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 435,
+"errori": 436,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47729,7 +47765,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 435,
+"errori": 436,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
