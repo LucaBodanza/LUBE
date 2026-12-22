@@ -2,16 +2,6 @@
 "eventi": [
 {
 "cat": null,
-"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
-"id": "b52dce329822",
-"marchio": "CONEC",
-"quando": "2026-12-22T02:31:16+00:00",
-"tipo": "famiglia",
-"titolo": "Pagina non più raggiungibile (HTTP 500)",
-"url": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html"
-},
-{
-"cat": null,
 "fonte": "https://www.friwo-shop.de/sitemap.xml",
 "id": "ee5aca94568e",
 "marchio": "FRIWO",
@@ -24835,8 +24825,6 @@
 "t": "PCB Connectors"
 }
 },
-"errore_dal": "2026-12-21T02:01:47+00:00",
-"errori": 68,
 "finale": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "lv0": {
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet.html": {
@@ -24965,7 +24953,6 @@
 }
 },
 "msg": "HTTP 500",
-"segnalato": true,
 "titolo": "Circular Connectors Sensor Actor Line",
 "visto": "2026-11-16T15:37:43+00:00"
 },
@@ -37665,7 +37652,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 320,
+"errori": 321,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47074,7 +47061,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 409,
+"errori": 410,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47119,7 +47106,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 409,
+"errori": 410,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
