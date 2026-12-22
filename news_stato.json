@@ -17737,7 +17737,7 @@
 "t": "TL3313-SERIES-SUBMINIATURE-SMT-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3340-series-subminiature-smt-right-angle-tactile-switch": {
-"assente": 1,
+"assente": 2,
 "t": "TL3340-SERIES-SUBMINIATURE-SMT-RIGHT-ANGLE-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3342-series-low-profile-smt-tactile-switch": {
@@ -23517,7 +23517,7 @@
 "finale": "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector",
 "lv0": {
 "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector/M12-Push-Pull": {
-"assente": 0,
+"assente": 1,
 "t": "M12 Push Pull"
 }
 },
@@ -23791,23 +23791,23 @@
 "finale": "https://amphenolltw.com/product-info/X-Lok",
 "lv0": {
 "https://amphenolltw.com/product-info/X-Lok/X-Lok-Accessory": {
-"assente": 0,
+"assente": 1,
 "t": "Accessory"
 },
 "https://amphenolltw.com/product-info/X-Lok/X-Lok-FieldInstallable": {
-"assente": 0,
+"assente": 1,
 "t": "Field Installable"
 },
 "https://amphenolltw.com/product-info/X-Lok/X-Lok-Overmolded": {
-"assente": 0,
+"assente": 1,
 "t": "Overmolded"
 },
 "https://amphenolltw.com/product-info/X-Lok/X-Lok-Receptacle": {
-"assente": 0,
+"assente": 1,
 "t": "Receptacle"
 },
 "https://amphenolltw.com/product-info/X-Lok/X-Lok-ReceptacleWithWires": {
-"assente": 0,
+"assente": 1,
 "t": "Receptacle With Wires"
 }
 },
@@ -24854,8 +24854,6 @@
 "t": "PCB Connectors"
 }
 },
-"errore_dal": "2026-12-22T19:31:38+00:00",
-"errori": 2,
 "finale": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "lv0": {
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet.html": {
@@ -37683,7 +37681,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 344,
+"errori": 345,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47092,7 +47090,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 433,
+"errori": 434,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47137,7 +47135,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 433,
+"errori": 434,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
