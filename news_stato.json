@@ -3,6 +3,16 @@
 {
 "cat": null,
 "fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "3bc038398988",
+"marchio": "FRIWO",
+"quando": "2026-12-22T15:31:26+00:00",
+"tipo": "nuovo",
+"titolo": "HERC175 · 1899059",
+"url": "https://www.friwo-shop.de/HERC175/1899059"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
 "id": "ee5aca94568e",
 "marchio": "FRIWO",
 "quando": "2026-12-21T16:32:03+00:00",
@@ -19762,6 +19772,10 @@
 "assente": 0,
 "t": "GPP36-LIFEP04-LADEGERAET · 1834058"
 },
+"https://www.friwo-shop.de/HERC175/1899059": {
+"assente": 0,
+"t": "HERC175 · 1899059"
+},
 "https://www.friwo-shop.de/HERC175/1899208": {
 "assente": 0,
 "t": "HERC175 · 1899208"
@@ -37653,7 +37667,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 334,
+"errori": 335,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47062,7 +47076,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 423,
+"errori": 424,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47107,7 +47121,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 423,
+"errori": 424,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
