@@ -2,6 +2,16 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "eeeff6d53383",
+"marchio": "E-SWITCH",
+"quando": "2026-12-22T20:01:32+00:00",
+"tipo": "nuovo",
+"titolo": "HOW-E-PLUS-USES-PGNS-FOR-PROGRAMMABLE-NMEA-2000-CONTROL",
+"url": "https://www.e-switch.com/news-events/blog/how-e-plus-uses-pgns-for-programmable-nmea-2000-control"
+},
+{
+"cat": null,
 "fonte": "https://www.friwo-shop.de/sitemap.xml",
 "id": "3bc038398988",
 "marchio": "FRIWO",
@@ -16857,6 +16867,10 @@
 "assente": 0,
 "t": "switch for flashlight switches tail side tactile pushbutton led"
 },
+"https://www.e-switch.com/news-events/blog/how-e-plus-uses-pgns-for-programmable-nmea-2000-control": {
+"assente": 0,
+"t": "HOW-E-PLUS-USES-PGNS-FOR-PROGRAMMABLE-NMEA-2000-CONTROL"
+},
 "https://www.e-switch.com/news-events/blog/new-product/new-product-pba22-series-pushbutton-switch": {
 "assente": 0,
 "t": "NEW-PRODUCT-PBA22-SERIES-PUSHBUTTON-SWITCH"
@@ -17723,7 +17737,7 @@
 "t": "TL3313-SERIES-SUBMINIATURE-SMT-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3340-series-subminiature-smt-right-angle-tactile-switch": {
-"assente": 0,
+"assente": 1,
 "t": "TL3340-SERIES-SUBMINIATURE-SMT-RIGHT-ANGLE-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl3342-series-low-profile-smt-tactile-switch": {
@@ -24841,7 +24855,7 @@
 }
 },
 "errore_dal": "2026-12-22T19:31:38+00:00",
-"errori": 1,
+"errori": 2,
 "finale": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "lv0": {
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet.html": {
@@ -37669,7 +37683,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 343,
+"errori": 344,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47078,7 +47092,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 432,
+"errori": 433,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47123,7 +47137,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 432,
+"errori": 433,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
