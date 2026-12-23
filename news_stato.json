@@ -19595,6 +19595,8 @@
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "friwo-categorie": {
+"errore_dal": "2026-12-23T21:01:48+00:00",
+"errori": 1,
 "lv0": {
 "https://www.friwo-shop.de/Ladegeraete/IT-Audio-Ladegeraete": {
 "assente": 0,
@@ -19725,6 +19727,8 @@
 "visto": "2026-11-16T15:37:43+00:00"
 },
 "friwo-prodotti": {
+"errore_dal": "2026-12-23T21:01:48+00:00",
+"errori": 1,
 "lv0": {
 "https://www.friwo-shop.de/DT12-M/1960134": {
 "assente": 0,
@@ -32107,7 +32111,7 @@
 },
 "https://www.micronel.com/feed/": {
 "errore_dal": "2026-12-23T20:31:35+00:00",
-"errori": 1,
+"errori": 2,
 "msg": "URLError: <urlopen error timed out>",
 "visti": [
 "https://www.micronel.com/blowers-are-oxygen-fire-tested/",
@@ -33754,7 +33758,6 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-news": {
-"g_lv0": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/company/news/news-entry/battery-contacts": {
 "assente": 0,
@@ -33829,7 +33832,6 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-prodotti": {
-"g_lv0": 1,
 "lv0": {
 "https://www.mpe-connector.de/en/products/battery-contacts": {
 "assente": 0,
@@ -38185,7 +38187,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 398,
+"errori": 399,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47588,13 +47590,13 @@
 "t": "SM-E-8-8 · 30-12000-H"
 }
 },
-"msg": "sitemap senza elementi per questo schema",
+"msg": "URLError: <urlopen error timed out>",
 "segnalato": true,
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 487,
+"errori": 488,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47639,7 +47641,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 487,
+"errori": 488,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
