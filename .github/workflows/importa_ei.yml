@@ -1,0 +1,45 @@
+# NEXUS · import dei cataloghi EI 05-20. Vive solo nel ramo importa-ei. La chiave resta nei segreti: da qui esce solo la chiave PUBBLICA.
+name: Importa EI
+on:
+  push:
+    branches: [importa-ei]
+    paths: ["_importa/fase.txt"]
+permissions:
+  contents: write
+concurrency: { group: carica, cancel-in-progress: false }
+jobs:
+  importa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      ELSAP_CHIAVE: ${{ secrets.ELSAP_CHIAVE }}
+      IMPORTA: ${{ github.workspace }}/lavoro/_importa
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: lavoro, lfs: false }
+      - run: pip install -q cryptography
+      - id: f
+        run: |
+          F=$(cat lavoro/_importa/fase.txt); case "$F" in chiave|cifra|elenco) echo "fase=$F" >> "$GITHUB_OUTPUT" ;; *) exit 1 ;; esac
+      - name: Chiave pubblica o cifratura (ramo di lavoro)
+        if: steps.f.outputs.fase != 'elenco'
+        working-directory: lavoro
+        env: { SITO: "${{ github.workspace }}/lavoro" }
+        run: |
+          python3 _strumenti/sigillo.py "${{ steps.f.outputs.fase }}"
+          git config user.name "ELSAP DSGN"; git config user.email "elsap-dsgn@users.noreply.github.com"
+          rm -rf _strumenti/__pycache__; git add -A; git commit -q -m "Importa EI: ${{ steps.f.outputs.fase }}"; git push -q
+      - name: Scarico il sito
+        if: steps.f.outputs.fase == 'elenco'
+        uses: actions/checkout@v4
+        with: { ref: main, path: sito, lfs: false }
+      - name: Aggiorno l'elenco del sito
+        if: steps.f.outputs.fase == 'elenco'
+        env: { SITO: "${{ github.workspace }}/sito" }
+        run: |
+          python3 lavoro/_strumenti/sigillo.py elenco
+          cd sito
+          git config user.name "ELSAP DSGN"; git config user.email "elsap-dsgn@users.noreply.github.com"
+          git add dati/cataloghi.json dati/prodotti.json sw.js
+          git commit -q -m "Elettronica Industriale: cataloghi 05-20 (E-SWITCH, FILN) dal repository LUBE-EI"
+          git push -q
