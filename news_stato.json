@@ -22073,7 +22073,7 @@
 "t": "1711620074-1303"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1712048821-1305.html": {
-"assente": 1,
+"assente": 0,
 "t": "1712048821-1305"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1712050883-1306.html": {
@@ -22089,7 +22089,7 @@
 "t": "1719198596-1323"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1723168617-1324.html": {
-"assente": 1,
+"assente": 0,
 "t": "1723168617-1324"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1732527499-1347.html": {
@@ -22101,11 +22101,11 @@
 "t": "1732527637-1350"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1762939826-1473.html": {
-"assente": 1,
+"assente": 0,
 "t": "1762939826-1473"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1762940016-1474.html": {
-"assente": 1,
+"assente": 0,
 "t": "1762940016-1474"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1763010591-1476.html": {
@@ -33832,7 +33832,7 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-news": {
-"g_lv0": 1,
+"g_lv0": 2,
 "lv0": {
 "https://www.mpe-connector.de/en/company/news/news-entry/battery-contacts": {
 "assente": 0,
@@ -33907,7 +33907,7 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "mpe-prodotti": {
-"g_lv0": 1,
+"g_lv0": 2,
 "lv0": {
 "https://www.mpe-connector.de/en/products/battery-contacts": {
 "assente": 0,
@@ -38263,7 +38263,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 425,
+"errori": 426,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47672,7 +47672,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 514,
+"errori": 515,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47717,7 +47717,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 514,
+"errori": 515,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
