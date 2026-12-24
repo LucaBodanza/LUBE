@@ -3,6 +3,46 @@
 {
 "cat": null,
 "fonte": "https://www.fsp-group.com/sitemap.xml",
+"id": "d5ca0730c052",
+"marchio": "FSP",
+"quando": "2026-12-24T21:37:08+00:00",
+"tipo": "tolto",
+"titolo": "1712048821-1305",
+"url": "https://www.fsp-group.com/en/product/MedicalPSU/1712048821-1305.html"
+},
+{
+"cat": null,
+"fonte": "https://www.fsp-group.com/sitemap.xml",
+"id": "daa92059df50",
+"marchio": "FSP",
+"quando": "2026-12-24T21:37:08+00:00",
+"tipo": "tolto",
+"titolo": "1723168617-1324",
+"url": "https://www.fsp-group.com/en/product/MedicalPSU/1723168617-1324.html"
+},
+{
+"cat": null,
+"fonte": "https://www.fsp-group.com/sitemap.xml",
+"id": "77e79edfb315",
+"marchio": "FSP",
+"quando": "2026-12-24T21:37:08+00:00",
+"tipo": "tolto",
+"titolo": "1762939826-1473",
+"url": "https://www.fsp-group.com/en/product/MedicalPSU/1762939826-1473.html"
+},
+{
+"cat": null,
+"fonte": "https://www.fsp-group.com/sitemap.xml",
+"id": "d580805dfd85",
+"marchio": "FSP",
+"quando": "2026-12-24T21:37:08+00:00",
+"tipo": "tolto",
+"titolo": "1762940016-1474",
+"url": "https://www.fsp-group.com/en/product/MedicalPSU/1762940016-1474.html"
+},
+{
+"cat": null,
+"fonte": "https://www.fsp-group.com/sitemap.xml",
 "id": "38a7bc2cfe30",
 "marchio": "FSP",
 "quando": "2026-12-24T19:01:38+00:00",
@@ -22172,10 +22212,6 @@
 "assente": 0,
 "t": "1711620074-1303"
 },
-"https://www.fsp-group.com/en/product/MedicalPSU/1712048821-1305.html": {
-"assente": 2,
-"t": "1712048821-1305"
-},
 "https://www.fsp-group.com/en/product/MedicalPSU/1712050883-1306.html": {
 "assente": 0,
 "t": "1712050883-1306"
@@ -22188,10 +22224,6 @@
 "assente": 0,
 "t": "1719198596-1323"
 },
-"https://www.fsp-group.com/en/product/MedicalPSU/1723168617-1324.html": {
-"assente": 2,
-"t": "1723168617-1324"
-},
 "https://www.fsp-group.com/en/product/MedicalPSU/1732527499-1347.html": {
 "assente": 0,
 "t": "1732527499-1347"
@@ -22199,14 +22231,6 @@
 "https://www.fsp-group.com/en/product/MedicalPSU/1732527637-1350.html": {
 "assente": 0,
 "t": "1732527637-1350"
-},
-"https://www.fsp-group.com/en/product/MedicalPSU/1762939826-1473.html": {
-"assente": 2,
-"t": "1762939826-1473"
-},
-"https://www.fsp-group.com/en/product/MedicalPSU/1762940016-1474.html": {
-"assente": 2,
-"t": "1762940016-1474"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1763010591-1476.html": {
 "assente": 0,
@@ -32282,8 +32306,6 @@
 "visto": "2026-11-16T15:37:43+00:00"
 },
 "https://www.lutronic.biz/en/news": {
-"errore_dal": "2026-12-24T20:31:16+00:00",
-"errori": 3,
 "msg": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
 "visti": [
 "https://www.lutronic.biz/en/news/100-percent-quality-assurance-lutronic-offers-high-performance-measuring-cells",
@@ -32296,8 +32318,6 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "https://www.micronel.com/feed/": {
-"errore_dal": "2026-12-24T21:31:20+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error timed out>",
 "visti": [
 "https://www.micronel.com/blowers-are-oxygen-fire-tested/",
@@ -38373,7 +38393,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 453,
+"errori": 454,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47782,7 +47802,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 542,
+"errori": 543,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47827,7 +47847,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 542,
+"errori": 543,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
