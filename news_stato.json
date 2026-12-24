@@ -3,6 +3,46 @@
 {
 "cat": null,
 "fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "502478c94cb9",
+"marchio": "CONEC",
+"quando": "2026-12-24T05:31:14+00:00",
+"tipo": "tolto",
+"titolo": "Sockets • Back panel mounting • M8x1 • 4- pos. • 6 mm • D-coded • Printanschluss • Shielded  M12x1 • Female connector axial • Socket two-piece • Shielded",
+"url": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fkh4-x6.html"
+},
+{
+"cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "fcb947b1b293",
+"marchio": "CONEC",
+"quando": "2026-12-24T05:31:14+00:00",
+"tipo": "tolto",
+"titolo": "Sockets • Front panel mounting • M8x1 • 4- pos. • 9 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket two-piece • Shielded",
+"url": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fk4-x9.html"
+},
+{
+"cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "d95f7e04c3ab",
+"marchio": "CONEC",
+"quando": "2026-12-24T05:31:14+00:00",
+"tipo": "tolto",
+"titolo": "Sockets • Back panel mounting • M8x1 • 4- pos. • 10 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket One-piece • Shielded",
+"url": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fkh4-p10-10.html"
+},
+{
+"cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "06f81dc9f18d",
+"marchio": "CONEC",
+"quando": "2026-12-24T05:31:14+00:00",
+"tipo": "tolto",
+"titolo": "Sockets • Back panel mounting • M8x1 • 4- pos. • 6 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket One-piece • Shielded",
+"url": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fkh4-p6-10.html"
+},
+{
+"cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "id": "700887c62686",
 "marchio": "CONEC",
 "quando": "2026-12-24T04:01:31+00:00",
@@ -22033,7 +22073,7 @@
 "t": "1711620074-1303"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1712048821-1305.html": {
-"assente": 1,
+"assente": 2,
 "t": "1712048821-1305"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1712050883-1306.html": {
@@ -22049,7 +22089,7 @@
 "t": "1719198596-1323"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1723168617-1324.html": {
-"assente": 1,
+"assente": 2,
 "t": "1723168617-1324"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1732527499-1347.html": {
@@ -22061,11 +22101,11 @@
 "t": "1732527637-1350"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1762939826-1473.html": {
-"assente": 1,
+"assente": 2,
 "t": "1762939826-1473"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1762940016-1474.html": {
-"assente": 1,
+"assente": 2,
 "t": "1762940016-1474"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1763010591-1476.html": {
@@ -25440,25 +25480,9 @@
 "assente": 0,
 "t": "Power Connectors"
 },
-"https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8d-fkh4-x6.html": {
-"assente": 2,
-"t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 6 mm • D-coded • Printanschluss • Shielded  M12x1 • Female connector axial • Socket two-piece • Shielded"
-},
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fk4-x13.html": {
 "assente": 0,
 "t": "Sockets • Front panel mounting • M8x1 • 4- pos. • 13 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket two-piece • Shielded"
-},
-"https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fk4-x9.html": {
-"assente": 2,
-"t": "Sockets • Front panel mounting • M8x1 • 4- pos. • 9 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket two-piece • Shielded"
-},
-"https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fkh4-p10-10.html": {
-"assente": 2,
-"t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 10 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket One-piece • Shielded"
-},
-"https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fkh4-p6-10.html": {
-"assente": 2,
-"t": "Sockets • Back panel mounting • M8x1 • 4- pos. • 6 mm • P-coded • Printanschluss • Shielded  M10x1 • Female connector axial • Socket One-piece • Shielded"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-8p-fkh4-x10.html": {
 "assente": 0,
@@ -38237,7 +38261,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 417,
+"errori": 418,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47646,7 +47670,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 506,
+"errori": 507,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47691,7 +47715,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 506,
+"errori": 507,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
