@@ -22093,7 +22093,7 @@
 "t": "1711620074-1303"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1712048821-1305.html": {
-"assente": 1,
+"assente": 0,
 "t": "1712048821-1305"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1712050883-1306.html": {
@@ -22109,7 +22109,7 @@
 "t": "1719198596-1323"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1723168617-1324.html": {
-"assente": 1,
+"assente": 0,
 "t": "1723168617-1324"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1732527499-1347.html": {
@@ -22121,11 +22121,11 @@
 "t": "1732527637-1350"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1762939826-1473.html": {
-"assente": 1,
+"assente": 0,
 "t": "1762939826-1473"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1762940016-1474.html": {
-"assente": 1,
+"assente": 0,
 "t": "1762940016-1474"
 },
 "https://www.fsp-group.com/en/product/MedicalPSU/1763010591-1476.html": {
@@ -38289,7 +38289,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 428,
+"errori": 429,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47698,7 +47698,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 517,
+"errori": 518,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47743,7 +47743,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 517,
+"errori": 518,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
