@@ -24654,7 +24654,7 @@
 "t": "IP67 RJ45"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit-1.html": {
-"assente": 1,
+"assente": 2,
 "t": "IP67 USB • Panel mounted receptacle • USB 3.0 Type A Bayonet (IP67) • Plastic blue"
 },
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet/ip67-usb-recep-assembly-kit.html": {
@@ -24878,7 +24878,7 @@
 "t": "Male connector axial • L-coded • single ended • M12x1 • 4-pos+FE • 5 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4-10-k1.html": {
-"assente": 0,
+"assente": 1,
 "t": "Male connector angled • L-coded • single ended • M12x1 • 4- pos. • 10 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4-2-k1.html": {
@@ -24890,7 +24890,7 @@
 "t": "Male connector angled • L-coded • single ended • M12x1 • 4- pos. • 3 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4-5-k1.html": {
-"assente": 1,
+"assente": 0,
 "t": "Male connector angled • L-coded • single ended • M12x1 • 4- pos. • 5 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4fe-10-k2.html": {
@@ -25518,11 +25518,11 @@
 "t": "Socket, 90° angled • 4- pos. • DT • without protection circuit • 1 m"
 },
 "https://conec.com/catalog/en/heavy-equipment-connectors/ydt06-4sw2-a-k1-0-75-1m-k1-0-75-1m.html": {
-"assente": 1,
+"assente": 0,
 "t": "Socket, 90° angled • 4- pos. • DT • without protection circuit • 1 m"
 },
 "https://conec.com/catalog/en/heavy-equipment-connectors/ydt06-4sw3-a-k1-0-75-1m-k1-0-75-1m.html": {
-"assente": 0,
+"assente": 1,
 "t": "Socket, 90° angled • 4- pos. • DT • without protection circuit • 1 m"
 },
 "https://conec.com/catalog/en/heavy-equipment-connectors/ydt06-6s-a-k1-0-75-1m-k1-0-75-1m.html": {
@@ -32418,8 +32418,6 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "https://www.micronel.com/feed/": {
-"errore_dal": "2026-12-25T09:05:54+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error timed out>",
 "visti": [
 "https://www.micronel.com/blowers-are-oxygen-fire-tested/",
@@ -38495,7 +38493,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 479,
+"errori": 480,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -47904,7 +47902,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 568,
+"errori": 569,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -47949,7 +47947,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 568,
+"errori": 569,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
