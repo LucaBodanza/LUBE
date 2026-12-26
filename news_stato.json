@@ -25554,6 +25554,8 @@
 "visto": "2026-11-16T16:22:45+00:00"
 },
 "https://amphenolltw.com/news-events/": {
+"errore_dal": "2026-12-26T21:31:13+00:00",
+"errori": 1,
 "msg": "TimeoutError: The read operation timed out",
 "visti": [
 "https://amphenolltw.com/news-events/Amphenol-LTW-IPCS-for-large-scale-projects.html",
@@ -25585,7 +25587,7 @@
 }
 },
 "finale": "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector",
-"g_lv0": 3,
+"g_lv0": 4,
 "lv0": {
 "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector#are-circular-connectors-better-than-rectangular-connectors": {
 "assente": 0,
@@ -25907,6 +25909,8 @@
 "t": "ASD-05PMMS-QC8AA0 X-Lok, Mini Size, Metal Shielded, 5A, 05 pins, Male Connector, Male Contact, Hexagonal, PG9, Push Lock, Solder, Receptacle With Wires, Front F"
 }
 },
+"errore_dal": "2026-12-26T21:31:13+00:00",
+"errori": 1,
 "finale": "https://amphenolltw.com/product-info/X-Lok",
 "g_lv0": 3,
 "lv0": {
@@ -26051,7 +26055,7 @@
 "t": "Receptacle With Wires"
 }
 },
-"msg": "HTTP 502",
+"msg": "TimeoutError: The read operation timed out",
 "titolo": "X-Lok Connector for Fast and Reliable Connections",
 "visto": "2026-11-16T15:37:43+00:00"
 },
@@ -33854,8 +33858,6 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "https://www.micronel.com/feed/": {
-"errore_dal": "2026-12-26T21:01:30+00:00",
-"errori": 1,
 "msg": "URLError: <urlopen error timed out>",
 "visti": [
 "https://www.micronel.com/blowers-are-oxygen-fire-tested/",
@@ -39931,7 +39933,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 559,
+"errori": 560,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -49340,7 +49342,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 648,
+"errori": 649,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -49385,7 +49387,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 648,
+"errori": 649,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
