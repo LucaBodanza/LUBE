@@ -26005,6 +26005,7 @@
 }
 },
 "finale": "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector",
+"g_lv0": 1,
 "lv0": {
 "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector#are-circular-connectors-better-than-rectangular-connectors": {
 "assente": 0,
@@ -26327,6 +26328,7 @@
 }
 },
 "finale": "https://amphenolltw.com/product-info/X-Lok",
+"g_lv0": 1,
 "lv0": {
 "https://amphenolltw.com/product-info/X-Lok#are-x-lok-connectors-a-good-option-for-outdoor-applications": {
 "assente": 0,
@@ -27521,7 +27523,7 @@
 }
 },
 "errore_dal": "2026-12-27T08:31:18+00:00",
-"errori": 1,
+"errori": 2,
 "finale": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "lv0": {
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet.html": {
@@ -27649,7 +27651,7 @@
 "t": "PCB Connectors"
 }
 },
-"msg": "TimeoutError: The read operation timed out",
+"msg": "HTTP 502",
 "titolo": "Circular Connectors Sensor Actor Line",
 "visto": "2026-11-16T15:37:43+00:00"
 },
@@ -40349,7 +40351,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 584,
+"errori": 585,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -49758,7 +49760,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 673,
+"errori": 674,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -49803,7 +49805,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 673,
+"errori": 674,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
