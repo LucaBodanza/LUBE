@@ -1,6 +1,26 @@
 {
 "eventi": [
 {
+"cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "a18954ef1290",
+"marchio": "CONEC",
+"quando": "2026-12-27T09:24:36+00:00",
+"tipo": "tolto",
+"titolo": "Male connector angled • L-coded • single ended • M12x1 • 4- pos. • 10 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors",
+"url": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4-10-k1.html"
+},
+{
+"cat": null,
+"fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
+"id": "19d96a6d173b",
+"marchio": "CONEC",
+"quando": "2026-12-27T09:24:36+00:00",
+"tipo": "tolto",
+"titolo": "Socket, 90° angled • 4- pos. • DT • without protection circuit • 1 m",
+"url": "https://conec.com/catalog/en/heavy-equipment-connectors/ydt06-4sw3-a-k1-0-75-1m-k1-0-75-1m.html"
+},
+{
 "cat": 15,
 "fonte": "https://amphenolltw.com/product-info/X-Lok/",
 "id": "b2b30b9fc964",
@@ -26005,7 +26025,7 @@
 }
 },
 "finale": "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector",
-"g_lv0": 1,
+"g_lv0": 2,
 "lv0": {
 "https://amphenolltw.com/product-info/MPronto12-M12-Push-Pull-Connector#are-circular-connectors-better-than-rectangular-connectors": {
 "assente": 0,
@@ -26328,7 +26348,7 @@
 }
 },
 "finale": "https://amphenolltw.com/product-info/X-Lok",
-"g_lv0": 1,
+"g_lv0": 2,
 "lv0": {
 "https://amphenolltw.com/product-info/X-Lok#are-x-lok-connectors-a-good-option-for-outdoor-applications": {
 "assente": 0,
@@ -26732,10 +26752,6 @@
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rs4fe-5-k2.html": {
 "assente": 0,
 "t": "Male connector axial • L-coded • single ended • M12x1 • 4-pos+FE • 5 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
-},
-"https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4-10-k1.html": {
-"assente": 2,
-"t": "Male connector angled • L-coded • single ended • M12x1 • 4- pos. • 10 m • 2,5 mm² • PUR/PVC • Unshielded • Power connectors"
 },
 "https://conec.com/catalog/en/circular-connectors-sensor-actor-line/sal-12l-rsw4-2-k1.html": {
 "assente": 0,
@@ -27377,10 +27393,6 @@
 "assente": 0,
 "t": "Socket, 90° angled • 4- pos. • DT • without protection circuit • 1 m"
 },
-"https://conec.com/catalog/en/heavy-equipment-connectors/ydt06-4sw3-a-k1-0-75-1m-k1-0-75-1m.html": {
-"assente": 2,
-"t": "Socket, 90° angled • 4- pos. • DT • without protection circuit • 1 m"
-},
 "https://conec.com/catalog/en/heavy-equipment-connectors/ydt06-6s-a-k1-0-75-1m-k1-0-75-1m.html": {
 "assente": 0,
 "t": "Socket • 6-pos. • DT • without protection circuit • 1 m"
@@ -27522,8 +27534,6 @@
 "t": "PCB Connectors"
 }
 },
-"errore_dal": "2026-12-27T08:31:18+00:00",
-"errori": 2,
 "finale": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "lv0": {
 "https://conec.com/catalog/en/17-series-ip67-rj45-usb-fo-power-bayonet.html": {
@@ -34276,6 +34286,8 @@
 "visto": "2026-11-16T16:12:14+00:00"
 },
 "https://www.micronel.com/feed/": {
+"errore_dal": "2026-12-27T09:24:36+00:00",
+"errori": 1,
 "msg": "URLError: <urlopen error timed out>",
 "visti": [
 "https://www.micronel.com/blowers-are-oxygen-fire-tested/",
@@ -40351,7 +40363,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 585,
+"errori": 586,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -49760,7 +49772,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 674,
+"errori": 675,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -49805,7 +49817,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 674,
+"errori": 675,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
