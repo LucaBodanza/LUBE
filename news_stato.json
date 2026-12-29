@@ -3,6 +3,16 @@
 {
 "cat": null,
 "fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "0fb822833729",
+"marchio": "E-SWITCH",
+"quando": "2026-12-29T11:31:22+00:00",
+"tipo": "tolto",
+"titolo": "TL4100-SERIES-MINIATURE-SMT-EDGE-MOUNT-RIGHT-ANGLE-TACTILE-SWITCH",
+"url": "https://www.e-switch.com/product/tl4100-series-miniature-smt-edge-mount-right-angle-tactile-switch"
+},
+{
+"cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
 "id": "0a51a6e48005",
 "marchio": "E-SWITCH",
 "quando": "2026-12-29T10:31:18+00:00",
@@ -20300,10 +20310,6 @@
 "assente": 0,
 "t": "TL3780-SERIES-ULTRAMINIATURE-LOW-PROFILE-SMT-TACTILE-SWITCH"
 },
-"https://www.e-switch.com/product/tl4100-series-miniature-smt-edge-mount-right-angle-tactile-switch": {
-"assente": 2,
-"t": "TL4100-SERIES-MINIATURE-SMT-EDGE-MOUNT-RIGHT-ANGLE-TACTILE-SWITCH"
-},
 "https://www.e-switch.com/product/tl4105-series-ultraminiature-smt-edge-mount-right-angle-tactile-switch": {
 "assente": 0,
 "t": "TL4105-SERIES-ULTRAMINIATURE-SMT-EDGE-MOUNT-RIGHT-ANGLE-TACTILE-SWITCH"
@@ -40205,7 +40211,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 694,
+"errori": 695,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -49614,7 +49620,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 783,
+"errori": 784,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -49659,7 +49665,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 783,
+"errori": 784,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
