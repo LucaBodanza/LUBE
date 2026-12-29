@@ -2,6 +2,16 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.e-switch.com/sitemap.xml",
+"id": "0a51a6e48005",
+"marchio": "E-SWITCH",
+"quando": "2026-12-29T10:31:18+00:00",
+"tipo": "nuovo",
+"titolo": "ten best switches for marine market",
+"url": "https://www.e-switch.com/news-events/blog/ten-best-switches-for-marine-market"
+},
+{
+"cat": null,
 "fonte": "https://conec.com/catalog/en/circular-connectors-sensor-actor-line.html",
 "id": "a18954ef1290",
 "marchio": "CONEC",
@@ -19649,6 +19659,10 @@
 "assente": 0,
 "t": "ten best switches for audio visual market"
 },
+"https://www.e-switch.com/news-events/blog/ten-best-switches-for-marine-market": {
+"assente": 0,
+"t": "ten best switches for marine market"
+},
 "https://www.e-switch.com/news-events/blog/ten-best-switches-for-personal-care-market": {
 "assente": 0,
 "t": "ten best switches for personal care market"
@@ -20287,7 +20301,7 @@
 "t": "TL3780-SERIES-ULTRAMINIATURE-LOW-PROFILE-SMT-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl4100-series-miniature-smt-edge-mount-right-angle-tactile-switch": {
-"assente": 0,
+"assente": 1,
 "t": "TL4100-SERIES-MINIATURE-SMT-EDGE-MOUNT-RIGHT-ANGLE-TACTILE-SWITCH"
 },
 "https://www.e-switch.com/product/tl4105-series-ultraminiature-smt-edge-mount-right-angle-tactile-switch": {
@@ -40191,7 +40205,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 692,
+"errori": 693,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -49600,7 +49614,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 781,
+"errori": 782,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -49645,7 +49659,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 781,
+"errori": 782,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
