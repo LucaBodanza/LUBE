@@ -2,6 +2,26 @@
 "eventi": [
 {
 "cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "39684848ddfc",
+"marchio": "FRIWO",
+"quando": "2026-12-30T15:31:22+00:00",
+"tipo": "nuovo",
+"titolo": "DT50-M · 1825898",
+"url": "https://www.friwo-shop.de/DT50-M/1825898"
+},
+{
+"cat": null,
+"fonte": "https://www.friwo-shop.de/sitemap.xml",
+"id": "06542aa4bd4f",
+"marchio": "FRIWO",
+"quando": "2026-12-30T15:31:22+00:00",
+"tipo": "nuovo",
+"titolo": "FOX5-F-USB · 1897974",
+"url": "https://www.friwo-shop.de/FOX5-F-USB/1897974"
+},
+{
+"cat": null,
 "fonte": "https://www.e-switch.com/sitemap.xml",
 "id": "0fb822833729",
 "marchio": "E-SWITCH",
@@ -21792,6 +21812,10 @@
 "assente": 0,
 "t": "DT12 · 1961523"
 },
+"https://www.friwo-shop.de/DT50-M/1825898": {
+"assente": 0,
+"t": "DT50-M · 1825898"
+},
 "https://www.friwo-shop.de/DT50-M/1890649": {
 "assente": 0,
 "t": "DT50-M · 1890649"
@@ -22183,6 +22207,10 @@
 "https://www.friwo-shop.de/FOX40-C-Li-Ion-Ladegeraet/1960365": {
 "assente": 0,
 "t": "FOX40-C-LI-ION-LADEGERAET · 1960365"
+},
+"https://www.friwo-shop.de/FOX5-F-USB/1897974": {
+"assente": 0,
+"t": "FOX5-F-USB · 1897974"
 },
 "https://www.friwo-shop.de/FOX5-F-USB/1898333": {
 "assente": 0,
@@ -40211,7 +40239,7 @@
 },
 "neosid-prodotti": {
 "errore_dal": "2026-12-16T09:31:14+00:00",
-"errori": 755,
+"errori": 756,
 "lv0": {
 "https://neosid.de/loesungen-innovationen/anwendungen": {
 "assente": 0,
@@ -49620,7 +49648,7 @@
 },
 "stiebel-eltron-news": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 844,
+"errori": 845,
 "lv0": {
 "https://www.stiebel-eltron.it/it/servizi/News/Diconodinoi.html": {
 "assente": 0,
@@ -49665,7 +49693,7 @@
 },
 "stiebel-eltron-prodotti": {
 "errore_dal": "2026-12-14T15:31:13+00:00",
-"errori": 844,
+"errori": 845,
 "lv0": {
 "https://www.stiebel-eltron.it/it/prodotti-e-soluzioni/CampiApplicativi.html": {
 "assente": 0,
